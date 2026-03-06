@@ -1,11 +1,13 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { createYoga } from 'graphql-yoga';
+import { Scopes } from '../auth/token.js';
 
 // Mock only low-level deps to avoid splitting graphql module realm
 vi.mock('../config.js', () => ({
   config: {
     mspTenantId: 'msp-tenant-000',
     clientPortalKeys: new Map(),
+    serviceAccounts: new Map(),
   },
 }));
 
@@ -48,15 +50,14 @@ import type { AppContext } from '../context.js';
 function makeContext(overrides: Partial<AppContext> = {}): AppContext {
   return {
     currentUser: { sub: 'user-001', name: 'Test User', email: 'test@test.com' },
-    authProfile: 'msp_staff',
-    targetTenantId: 'msp-tenant-000',
-    roles: ['Admin'],
-    mappings: {
-      connectWiseCompanyId: 'test-cw',
-      cippDefaultDomainName: 'test.onmicrosoft.com',
-      huntressOrganizationId: 'hunt-test',
-      clientPortal: null,
-    },
+    authMethod: 'microsoft_sso',
+    scopes: [Scopes.ADMIN],
+    tenants: [{
+      companyId: 'test-cw',
+      microsoftTenantId: 'msp-tenant-000',
+      cippDomain: 'test.onmicrosoft.com',
+      huntressOrgId: 'hunt-test',
+    }],
     ...overrides,
   };
 }
@@ -163,7 +164,7 @@ describe('GraphQL Schema', () => {
   });
 
   describe('tickets', () => {
-    it('returns tickets for authenticated MSP staff with internalNotes', async () => {
+    it('returns tickets for admin user with internalNotes', async () => {
       const result = await executeQuery(
         `query {
           tickets {
@@ -173,7 +174,7 @@ describe('GraphQL Schema', () => {
             internalNotes
           }
         }`,
-        makeContext({ authProfile: 'msp_staff' }),
+        makeContext({ scopes: [Scopes.ADMIN] }),
       );
 
       expect(result.errors).toBeUndefined();
@@ -183,7 +184,7 @@ describe('GraphQL Schema', () => {
       expect(tickets[0].internalNotes).toBe('Internal: escalation pending');
     });
 
-    it('returns null for internalNotes when user is a client', async () => {
+    it('returns null for internalNotes when user only has tickets:read', async () => {
       const result = await executeQuery(
         `query {
           tickets {
@@ -192,41 +193,34 @@ describe('GraphQL Schema', () => {
             internalNotes
           }
         }`,
+        makeContext({ scopes: [Scopes.TICKETS_READ] }),
+      );
+
+      expect(result.errors).toBeUndefined();
+      const tickets = result.data?.tickets as Array<Record<string, unknown>>;
+      expect(tickets[0].internalNotes).toBeNull();
+    });
+
+    it('denies access when user lacks tickets:read scope', async () => {
+      const result = await executeQuery(
+        `query { tickets { id } }`,
+        makeContext({ scopes: [Scopes.ASSETS_READ] }),
+      );
+
+      expect(result.errors).toBeDefined();
+    });
+
+    it('includes user name in ticket summary', async () => {
+      const result = await executeQuery(
+        `query { tickets { summary } }`,
         makeContext({
-          authProfile: 'client',
-          targetTenantId: 'client-tenant-123',
+          currentUser: { sub: 'sam', name: 'Sam Staff' },
+          scopes: [Scopes.TICKETS_READ],
         }),
       );
 
-      expect(result.errors).toBeUndefined();
-      const tickets = result.data?.tickets as Array<Record<string, unknown>>;
-      expect(tickets[0].internalNotes).toBeNull();
-    });
-
-    it('returns null for internalNotes when user is automation', async () => {
-      const result = await executeQuery(
-        `query {
-          tickets {
-            id
-            internalNotes
-          }
-        }`,
-        makeContext({ authProfile: 'automation' }),
-      );
-
-      expect(result.errors).toBeUndefined();
-      const tickets = result.data?.tickets as Array<Record<string, unknown>>;
-      expect(tickets[0].internalNotes).toBeNull();
-    });
-
-    it('includes tenant ID in ticket summary', async () => {
-      const result = await executeQuery(
-        `query { tickets { summary } }`,
-        makeContext({ targetTenantId: 'my-tenant-abc' }),
-      );
-
       const tickets = result.data?.tickets as Array<Record<string, string>>;
-      expect(tickets[0].summary).toContain('my-tenant-abc');
+      expect(tickets[0].summary).toContain('Sam Staff');
     });
   });
 
@@ -245,6 +239,7 @@ describe('GraphQL Schema', () => {
       const fieldNames = fields.map((f) => f.name);
       expect(fieldNames).toContain('generateLoginUrl');
       expect(fieldNames).toContain('tickets');
+      expect(fieldNames).toContain('assets');
     });
 
     it('exposes ConnectWiseTicket type with expected fields', async () => {
@@ -268,10 +263,10 @@ describe('GraphQL Schema', () => {
       expect(fieldNames).toContain('internalNotes');
     });
 
-    it('exposes ClientLoginInfo type with expected fields', async () => {
+    it('exposes authenticateWithCertificate mutation', async () => {
       const result = await executeQuery(
         `query {
-          __type(name: "ClientLoginInfo") {
+          __type(name: "Mutation") {
             fields { name }
           }
         }`,
@@ -280,10 +275,8 @@ describe('GraphQL Schema', () => {
 
       const fields = (result.data?.__type as { fields: Array<{ name: string }> }).fields;
       const fieldNames = fields.map((f) => f.name);
-      expect(fieldNames).toContain('loginUrl');
-      expect(fieldNames).toContain('companyName');
-      expect(fieldNames).toContain('cippDomain');
-      expect(fieldNames).toContain('hasPortalRegistration');
+      expect(fieldNames).toContain('exchangeAuthCode');
+      expect(fieldNames).toContain('authenticateWithCertificate');
     });
   });
 });

@@ -5,6 +5,43 @@ import {
 } from './connectwise.js';
 import type { AssetWarning } from './asset-warnings.js';
 
+// CWM configuration types that represent physical assets.
+// Non-physical types (licenses, software, services) are excluded.
+const PHYSICAL_ASSET_TYPES = new Set([
+  'Drive External',
+  'Drive Internal',
+  'LED Monitor',
+  'Mako Hardware',
+  'Managed Server',
+  'Managed Workstation',
+  'NAS',
+  'Notebook Dock',
+  'Notebook PC',
+  'OM HyperV Parent Svr 2012',
+  'OM SBS Server 2008',
+  'OM Server 2003',
+  'OM Server 2008 R2',
+  'Printer',
+  'Router / Firewall / Network (Intl/Extl)',
+  'SAN',
+  'Switches',
+  'UPS',
+  'WatchGuard Firewall',
+  'Wireless',
+  'androidEnterprise',
+  'androidForWork',
+  'iPad',
+  'iPhone',
+  'macMDM',
+  'windowsRT',
+]);
+
+function isPhysicalAsset(cfg: ConnectWiseConfiguration): boolean {
+  const typeName = cfg.type?.name;
+  if (!typeName) return false;
+  return PHYSICAL_ASSET_TYPES.has(typeName);
+}
+
 export interface UnifiedAsset {
   id: string;
   source: 'intune' | 'cwm' | 'both';
@@ -54,11 +91,18 @@ export async function getUnifiedAssets(
     }),
   ]);
 
+  // Filter CWM configs to physical assets only
+  const physicalConfigs = cwmConfigs.filter(isPhysicalAsset);
+  const excludedCount = cwmConfigs.length - physicalConfigs.length;
+  if (excludedCount > 0) {
+    console.log(`[assets] Filtered out ${excludedCount} non-physical CWM configurations`);
+  }
+
   // Index CWM configs by serial number for matching
   const cwmBySerial = new Map<string, ConnectWiseConfiguration>();
   const unmatchedCwm = new Map<number, ConnectWiseConfiguration>();
 
-  for (const cfg of cwmConfigs) {
+  for (const cfg of physicalConfigs) {
     if (cfg.serialNumber) {
       cwmBySerial.set(cfg.serialNumber.toLowerCase().trim(), cfg);
     }
@@ -134,7 +178,7 @@ export async function getUnifiedAssets(
   // (e.g. a rules engine, external API, or admin-configured criteria)
 
   console.log(
-    `[assets] Merged: ${intuneDevices.length} Intune + ${cwmConfigs.length} CWM → ${assets.length} unified (${assets.filter(a => a.source === 'both').length} matched)`,
+    `[assets] Merged: ${intuneDevices.length} Intune + ${physicalConfigs.length} CWM (${excludedCount} non-physical excluded) → ${assets.length} unified (${assets.filter(a => a.source === 'both').length} matched)`,
   );
 
   return assets;

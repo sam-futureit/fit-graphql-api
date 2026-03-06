@@ -2,9 +2,15 @@ import { SignJWT, importPKCS8 } from 'jose';
 import { config } from '../config.js';
 import { tenantCache } from '../cache.js';
 import { resolveTenantMappings } from '../context.js';
+import {
+  issueToken,
+  DEFAULT_CLIENT_SCOPES,
+  DEFAULT_MSP_SCOPES,
+  type TenantGrant,
+} from '../auth/token.js';
 
 interface TokenExchangeResult {
-  accessToken: string;   // This is the Microsoft id_token (used as our portal bearer token)
+  accessToken: string;
   expiresIn: number;
   displayName: string;
 }
@@ -14,7 +20,6 @@ interface TokenExchangeResult {
  * via Microsoft's OpenID discovery endpoint. Result is cached for 24 hours.
  */
 async function resolveTenantGuid(tenantDomainOrGuid: string): Promise<string> {
-  // If it's already a GUID, return as-is
   if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(tenantDomainOrGuid)) {
     return tenantDomainOrGuid;
   }
@@ -30,9 +35,6 @@ async function resolveTenantGuid(tenantDomainOrGuid: string): Promise<string> {
   }
 
   const data = await response.json();
-  // Extract tenant GUID from token_endpoint which is always:
-  // https://login.microsoftonline.com/{guid}/oauth2/token
-  // (More reliable than issuer which varies between v1.0 and v2.0)
   const guid = data.token_endpoint?.match(
     /\/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\//i,
   )?.[1];
@@ -40,14 +42,15 @@ async function resolveTenantGuid(tenantDomainOrGuid: string): Promise<string> {
     throw new Error(`Could not extract tenant GUID from OpenID config for ${tenantDomainOrGuid}`);
   }
 
-  // Cache for 24 hours — tenant GUIDs don't change
   await tenantCache.set(cacheKey, guid, 24 * 60 * 60 * 1000);
   return guid;
 }
 
 /**
- * Exchange an OAuth authorization code for tokens using the client's
- * Entra app registration and our certificate-based client assertion.
+ * Exchange an OAuth authorization code for a FIT-issued JWT.
+ *
+ * Flow: auth code → Microsoft token endpoint → validate MS id_token →
+ * resolve tenant mappings → determine scopes → sign and return our own JWT.
  */
 export async function exchangeAuthCode(
   code: string,
@@ -76,11 +79,10 @@ export async function exchangeAuthCode(
     );
   }
 
-  // Resolve the expected tenant GUID before the exchange so we can validate
   const expectedTenantGuid = await resolveTenantGuid(tenantId);
   console.log(`[token-exchange] Expected tenant GUID for ${tenantId}: ${expectedTenantGuid}`);
 
-  // Build JWT client assertion (RFC 7523)
+  // Build JWT client assertion (RFC 7523) for Microsoft token endpoint
   const clientAssertion = await buildClientAssertion(
     clientId,
     tenantId,
@@ -116,15 +118,12 @@ export async function exchangeAuthCode(
 
   const data = await response.json();
 
-  // Decode the id_token to get user info and validate tenant
+  // Decode the MS id_token to get user info and validate tenant
   const idTokenPayload = JSON.parse(
     Buffer.from(data.id_token.split('.')[1], 'base64url').toString(),
   );
 
-  // Validate the user is a MEMBER of the expected tenant (not a guest).
-  // Guest users (e.g. MSP staff invited to client tenants) have an `idp`
-  // claim pointing to their home tenant. Members either have no `idp` or
-  // it matches the resource tenant.
+  // Validate user is a MEMBER of the expected tenant (not a guest)
   const userTid = idTokenPayload.tid;
   const identityProvider: string | undefined = idTokenPayload.idp;
 
@@ -142,8 +141,7 @@ export async function exchangeAuthCode(
     );
   }
 
-  // Check for guest users: if `idp` is present and differs from the
-  // expected tenant, the user is a guest (e.g. MSP staff). Block them.
+  // Block guest users (idp differs from resource tenant)
   if (identityProvider) {
     const idpTenantGuid = identityProvider.match(
       /([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/i,
@@ -152,8 +150,7 @@ export async function exchangeAuthCode(
     if (idpTenantGuid && idpTenantGuid !== expectedTenantGuid) {
       console.warn(
         `[token-exchange] BLOCKED GUEST: user ${idTokenPayload.preferred_username} ` +
-        `is a guest (home tenant: ${idpTenantGuid}, resource tenant: ${expectedTenantGuid}). ` +
-        `Only member accounts are allowed.`,
+        `is a guest (home tenant: ${idpTenantGuid}, resource tenant: ${expectedTenantGuid}).`,
       );
       throw new Error(
         'Access denied: guest accounts are not permitted on the client portal',
@@ -161,15 +158,110 @@ export async function exchangeAuthCode(
     }
   }
 
-  console.log(`[token-exchange] Success for user: ${idTokenPayload.name ?? idTokenPayload.preferred_username} (tenant: ${userTid}, idp: ${identityProvider ?? 'same'})`);
+  console.log(
+    `[token-exchange] MS validation OK: ${idTokenPayload.name ?? idTokenPayload.preferred_username} ` +
+    `(tenant: ${userTid}, idp: ${identityProvider ?? 'same'})`,
+  );
 
-  // Return the Microsoft id_token as our portal bearer token.
-  // Unlike the access_token (which is opaque / meant for Graph), the id_token
-  // is a standard JWT signed by Microsoft that we can verify via their JWKS.
+  // Determine if this is an MSP staff member or a client user
+  const isMspStaff = userTid === config.mspTenantId;
+  const scopes = isMspStaff ? [...DEFAULT_MSP_SCOPES] : [...DEFAULT_CLIENT_SCOPES];
+
+  // Build tenant grant with non-sensitive mapping data embedded in the JWT
+  const tenantGrant: TenantGrant = {
+    companyId: connectWiseCompanyId,
+    microsoftTenantId: expectedTenantGuid,
+    cippDomain: mappings.cippDefaultDomainName,
+    huntressOrgId: mappings.huntressOrganizationId,
+  };
+
+  const displayName = idTokenPayload.name ?? idTokenPayload.preferred_username ?? '';
+  const email = idTokenPayload.preferred_username ?? idTokenPayload.email ?? '';
+
+  // Issue our own FIT JWT (replaces passing through the MS id_token)
+  const { token, expiresIn } = await issueToken({
+    sub: idTokenPayload.preferred_username ?? idTokenPayload.sub ?? 'unknown',
+    name: displayName,
+    email,
+    authMethod: 'microsoft_sso',
+    scopes,
+    tenants: [tenantGrant],
+    expiresIn: '1h',
+  });
+
+  console.log(
+    `[token-exchange] Issued FIT JWT for ${displayName} ` +
+    `(scopes: ${scopes.join(', ')}, tenant: ${connectWiseCompanyId})`,
+  );
+
   return {
-    accessToken: data.id_token,
-    expiresIn: data.expires_in,
-    displayName: idTokenPayload.name ?? idTokenPayload.preferred_username ?? '',
+    accessToken: token,
+    expiresIn,
+    displayName,
+  };
+}
+
+/**
+ * Authenticate a service account using a signed JWT assertion (certificate auth).
+ * The assertion must be signed with the service account's private key.
+ */
+export async function authenticateWithCertificate(
+  assertion: string,
+): Promise<TokenExchangeResult> {
+  // Decode the assertion header to get the key identifier
+  const headerB64 = assertion.split('.')[0];
+  const header = JSON.parse(Buffer.from(headerB64, 'base64url').toString());
+  const kid = header.kid || header.x5t;
+
+  if (!kid) {
+    throw new Error('Certificate assertion missing kid or x5t header');
+  }
+
+  // Find the matching service account
+  let matchedAccount: (typeof config.serviceAccounts extends Map<string, infer V> ? V : never) | undefined;
+  for (const account of config.serviceAccounts.values()) {
+    // Match by name (kid should be the service account name)
+    if (account.name === kid) {
+      matchedAccount = account;
+      break;
+    }
+  }
+
+  if (!matchedAccount) {
+    throw new Error(`Unknown service account: ${kid}`);
+  }
+
+  // Verify the assertion signature using the service account's public key
+  const { importSPKI, jwtVerify } = await import('jose');
+  const publicKey = await importSPKI(matchedAccount.publicKey, 'RS256');
+
+  const { payload } = await jwtVerify(assertion, publicKey, {
+    algorithms: ['RS256'],
+  });
+
+  if (!payload.sub) {
+    throw new Error('Certificate assertion missing sub claim');
+  }
+
+  // Issue our FIT JWT for this service account
+  const { token, expiresIn } = await issueToken({
+    sub: `svc:${matchedAccount.name}`,
+    name: matchedAccount.name,
+    authMethod: 'certificate',
+    scopes: matchedAccount.scopes,
+    tenants: matchedAccount.tenants,
+    expiresIn: '24h',
+  });
+
+  console.log(
+    `[cert-auth] Issued FIT JWT for service account: ${matchedAccount.name} ` +
+    `(scopes: ${matchedAccount.scopes.join(', ')})`,
+  );
+
+  return {
+    accessToken: token,
+    expiresIn,
+    displayName: matchedAccount.name,
   };
 }
 
@@ -179,12 +271,9 @@ async function buildClientAssertion(
   thumbprint: string,
   privateKeyBase64: string,
 ): Promise<string> {
-  // The private key is stored base64-encoded in the env var
   const pemString = Buffer.from(privateKeyBase64, 'base64').toString('utf-8');
   const privateKey = await importPKCS8(pemString, 'RS256');
 
-  // x5t is the base64url-encoded SHA-1 thumbprint of the certificate
-  // The thumbprint from CIPP is already hex — convert to base64url
   const thumbprintBytes = Buffer.from(thumbprint, 'hex');
   const x5t = thumbprintBytes.toString('base64url');
 

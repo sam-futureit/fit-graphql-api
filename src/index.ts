@@ -3,10 +3,17 @@ import { createYoga } from 'graphql-yoga';
 import { useResponseCache } from '@envelop/response-cache';
 import { schema } from './schema/index.js';
 import { createContext, type AppContext } from './context.js';
+import { initSigningKeys } from './auth/keys.js';
+
+// Initialize JWT signing keys before handling any requests
+const keysReady = initSigningKeys();
 
 const yoga = createYoga<{ req: HttpRequest }>({
   schema,
-  context: ({ req }) => createContext(req as unknown as Request),
+  context: async ({ req }) => {
+    await keysReady; // Ensure keys are loaded on first request
+    return createContext(req as unknown as Request);
+  },
   cors: {
     origin: process.env.NODE_ENV === 'production'
       ? []
@@ -18,8 +25,10 @@ const yoga = createYoga<{ req: HttpRequest }>({
     useResponseCache({
       session: (context) => {
         const ctx = context as unknown as AppContext;
-        if (!ctx.targetTenantId) return null;
-        return `${ctx.targetTenantId}-${ctx.authProfile}-${ctx.roles.join(',')}`;
+        if (ctx.authMethod === 'anonymous') return null;
+        // Session key: user identity + scopes + tenant access
+        const tenantIds = ctx.tenants.map(t => t.companyId).join(',');
+        return `${ctx.currentUser.sub}-${ctx.scopes.join(',')}-${tenantIds}`;
       },
       ttl: 60_000,
     }),

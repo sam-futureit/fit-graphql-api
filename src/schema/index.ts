@@ -1,12 +1,13 @@
 import { GraphQLError } from 'graphql';
 import { builder } from '../builder.js';
 import { config } from '../config.js';
-import { resolveTenantMappings } from '../context.js';
-import { exchangeAuthCode } from '../services/token-exchange.js';
+import { resolveTenantMappings, requireTenantAccess } from '../context.js';
+import { exchangeAuthCode, authenticateWithCertificate } from '../services/token-exchange.js';
 import { getUnifiedAssets, type UnifiedAsset } from '../services/assets.js';
 import type { AssetWarning as AssetWarningShape } from '../services/asset-warnings.js';
+import { Scopes } from '../auth/token.js';
 
-// -- ConnectWise Ticket type (extending what Mesh will generate) --
+// -- ConnectWise Ticket type --
 
 const ConnectWiseTicket = builder.objectRef<{
   id: number;
@@ -22,7 +23,7 @@ ConnectWiseTicket.implement({
     status: t.exposeString('status'),
     internalNotes: t.string({
       nullable: true,
-      authScopes: { isMspStaff: true },
+      authScopes: { hasScope: Scopes.ADMIN },
       unauthorizedResolver: () => null,
       resolve: (parent) => parent.internalNotes,
     }),
@@ -119,13 +120,8 @@ builder.queryType({
         connectWiseCompanyId: t.arg.string({ required: true }),
       },
       resolve: async (_root, args) => {
-        // Resolve the full mapping chain: CW company -> CIPP domain -> app registration
-        const mappings = await resolveTenantMappings(
-          args.connectWiseCompanyId,
-        );
+        const mappings = await resolveTenantMappings(args.connectWiseCompanyId);
 
-        // Client portal login requires the client's own Entra app registration.
-        // The MSP app registration is NOT used here — that's for the admin portal.
         if (!mappings.clientPortal) {
           throw new GraphQLError(
             `No client portal app registration found for company: ${args.connectWiseCompanyId}`,
@@ -153,13 +149,13 @@ builder.queryType({
 
     tickets: t.field({
       type: [ConnectWiseTicket],
-      authScopes: { isAuthenticated: true },
+      authScopes: { hasScope: Scopes.TICKETS_READ },
       resolve: (_root, _args, context) => {
-        // TODO: Replace with real Mesh/ConnectWise data source
+        // TODO: Replace with real ConnectWise data source
         return [
           {
             id: 1001,
-            summary: `Mock ticket for tenant ${context.targetTenantId}`,
+            summary: `Mock ticket for ${context.currentUser.name ?? context.currentUser.sub}`,
             status: 'Open',
             internalNotes: 'Internal: escalation pending',
           },
@@ -169,10 +165,20 @@ builder.queryType({
 
     assets: t.field({
       type: [Asset],
+      authScopes: { hasScope: Scopes.ASSETS_READ },
       args: {
         connectWiseCompanyId: t.arg.string({ required: true }),
       },
-      resolve: async (_root, args) => {
+      resolve: async (_root, args, context) => {
+        // Check tenant access — returns grant with cached data, or null for admin
+        const grant = requireTenantAccess(context, args.connectWiseCompanyId);
+
+        // Use tenant data from JWT if available, otherwise resolve from source
+        if (grant?.cippDomain) {
+          return getUnifiedAssets(grant.cippDomain, args.connectWiseCompanyId);
+        }
+
+        // Admin users or missing data in token: resolve from source
         const mappings = await resolveTenantMappings(args.connectWiseCompanyId);
         return getUnifiedAssets(mappings.cippDefaultDomainName, args.connectWiseCompanyId);
       },
@@ -195,6 +201,21 @@ builder.mutationType({
           return await exchangeAuthCode(args.code, args.connectWiseCompanyId);
         } catch (err) {
           const message = err instanceof Error ? err.message : 'Token exchange failed';
+          throw new GraphQLError(message);
+        }
+      },
+    }),
+
+    authenticateWithCertificate: t.field({
+      type: AuthResult,
+      args: {
+        assertion: t.arg.string({ required: true }),
+      },
+      resolve: async (_root, args) => {
+        try {
+          return await authenticateWithCertificate(args.assertion);
+        } catch (err) {
+          const message = err instanceof Error ? err.message : 'Certificate authentication failed';
           throw new GraphQLError(message);
         }
       },

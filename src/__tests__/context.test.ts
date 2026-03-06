@@ -1,9 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import * as jose from 'jose';
 
 // Use vi.hoisted so the cache is available inside vi.mock factories
 const { testCache } = vi.hoisted(() => {
-  // Inline a minimal cache for test use (avoids importing MemoryCache in hoisted scope)
   const store = new Map<string, { value: unknown; expiresAt: number }>();
   return {
     testCache: {
@@ -30,6 +28,7 @@ vi.mock('../config.js', () => ({
     mspTenantId: 'msp-tenant-000',
     clientPortalKeys: new Map([['THUMB1', 'cert-data']]),
     mspEntra: { clientId: 'msp-client-id', tenantId: 'msp-tenant-000' },
+    serviceAccounts: new Map(),
   },
 }));
 
@@ -41,24 +40,32 @@ vi.mock('../services/cipp.js', () => ({
   getClientAppRegistration: vi.fn(),
 }));
 
-// Mock jose - we can't verify real JWTs in tests
-vi.mock('jose', async () => {
-  const actual = await vi.importActual<typeof jose>('jose');
+// Mock our own token verification
+vi.mock('../auth/token.js', async () => {
+  const actual = await vi.importActual<typeof import('../auth/token.js')>('../auth/token.js');
   return {
     ...actual,
-    createRemoteJWKSet: vi.fn(() => vi.fn()),
-    jwtVerify: vi.fn(),
+    verifyToken: vi.fn(),
   };
 });
 
-vi.mock('../cache.js', () => ({
-  MemoryCache: vi.fn(),
-  tenantCache: testCache,
-}));
+vi.mock('../cache.js', () => {
+  // MemoryCache needs to be a constructor — use a class that delegates to testCache
+  class MockMemoryCache {
+    get = testCache.get;
+    set = testCache.set;
+  }
+  return {
+    MemoryCache: MockMemoryCache,
+    tenantCache: testCache,
+  };
+});
 
-import { createContext, resolveTenantMappings } from '../context.js';
+import { createContext, resolveTenantMappings, requireTenantAccess, type AppContext } from '../context.js';
+import { verifyToken } from '../auth/token.js';
 import { getCippDefaultDomainName } from '../services/connectwise.js';
 import { getClientAppRegistration } from '../services/cipp.js';
+import type { FitTokenClaims } from '../auth/token.js';
 
 describe('context', () => {
   beforeEach(() => {
@@ -67,11 +74,18 @@ describe('context', () => {
   });
 
   describe('createContext', () => {
-    function mockJwtVerify(claims: Record<string, unknown>) {
-      vi.mocked(jose.jwtVerify).mockResolvedValueOnce({
-        payload: claims,
-        protectedHeader: { alg: 'RS256' },
-      } as jose.JWTVerifyResult & jose.ResolvedKey);
+    function mockVerifyToken(claims: Partial<FitTokenClaims>) {
+      vi.mocked(verifyToken).mockResolvedValueOnce({
+        sub: 'user-001',
+        iss: 'fit-api',
+        aud: 'fit-portal',
+        iat: Math.floor(Date.now() / 1000),
+        exp: Math.floor(Date.now() / 1000) + 3600,
+        authMethod: 'microsoft_sso',
+        scopes: [],
+        tenants: [],
+        ...claims,
+      } as FitTokenClaims);
     }
 
     function makeRequest(token?: string): Request {
@@ -81,11 +95,11 @@ describe('context', () => {
     }
 
     it('returns anonymous context when Authorization header is missing', async () => {
-      const req = makeRequest();
-      const ctx = await createContext(req);
+      const ctx = await createContext(makeRequest());
       expect(ctx.currentUser.sub).toBe('');
-      expect(ctx.targetTenantId).toBe('');
-      expect(ctx.roles).toEqual([]);
+      expect(ctx.authMethod).toBe('anonymous');
+      expect(ctx.scopes).toEqual([]);
+      expect(ctx.tenants).toEqual([]);
     });
 
     it('returns anonymous context when Authorization header is not Bearer', async () => {
@@ -93,112 +107,97 @@ describe('context', () => {
         headers: { authorization: 'Basic abc123' },
       });
       const ctx = await createContext(req);
-      expect(ctx.currentUser.sub).toBe('');
-      expect(ctx.targetTenantId).toBe('');
+      expect(ctx.authMethod).toBe('anonymous');
     });
 
-    it('identifies automation profile for service principals', async () => {
-      mockJwtVerify({
-        sub: 'sp-001',
-        tid: 'some-other-tenant',
-        idtyp: 'app',
-        roles: ['Tickets.Read', 'Companies.Read'],
+    it('extracts auth method from verified token', async () => {
+      mockVerifyToken({
+        sub: 'svc:monitoring',
+        authMethod: 'certificate',
+        scopes: ['assets:read'],
       });
 
       const ctx = await createContext(makeRequest('fake-token'));
-
-      expect(ctx.authProfile).toBe('automation');
-      expect(ctx.currentUser.sub).toBe('sp-001');
-      expect(ctx.roles).toEqual(['Tickets.Read', 'Companies.Read']);
+      expect(ctx.authMethod).toBe('certificate');
+      expect(ctx.scopes).toEqual(['assets:read']);
     });
 
-    it('identifies MSP staff when tid matches MSP tenant', async () => {
-      mockJwtVerify({
-        sub: 'user-001',
-        tid: 'msp-tenant-000',
+    it('extracts user info from verified token', async () => {
+      mockVerifyToken({
+        sub: 'sam@futureit.co.nz',
         name: 'Sam Staff',
-        preferred_username: 'sam@futureit.co.nz',
-        roles: ['Admin', 'Financials.Read'],
+        email: 'sam@futureit.co.nz',
+        authMethod: 'microsoft_sso',
+        scopes: ['admin:*'],
       });
 
       const ctx = await createContext(makeRequest('fake-token'));
-
-      expect(ctx.authProfile).toBe('msp_staff');
+      expect(ctx.currentUser.sub).toBe('sam@futureit.co.nz');
       expect(ctx.currentUser.name).toBe('Sam Staff');
       expect(ctx.currentUser.email).toBe('sam@futureit.co.nz');
-      expect(ctx.targetTenantId).toBe('msp-tenant-000');
     });
 
-    it('identifies client profile for external tenant users', async () => {
-      mockJwtVerify({
-        sub: 'client-user-001',
-        tid: 'client-tenant-123',
-        name: 'Client User',
-        preferred_username: 'user@contoso.com',
-        roles: [],
+    it('extracts tenant grants from verified token', async () => {
+      const tenants = [{
+        companyId: 'FutureIT',
+        microsoftTenantId: 'tenant-guid-123',
+        cippDomain: 'futureit.onmicrosoft.com',
+        huntressOrgId: 'hunt-futureit',
+      }];
+
+      mockVerifyToken({
+        sub: 'user@futureit.co.nz',
+        tenants,
+        scopes: ['assets:read', 'tickets:read'],
       });
 
       const ctx = await createContext(makeRequest('fake-token'));
-
-      expect(ctx.authProfile).toBe('client');
-      expect(ctx.targetTenantId).toBe('client-tenant-123');
-      expect(ctx.roles).toEqual([]);
+      expect(ctx.tenants).toEqual(tenants);
+      expect(ctx.scopes).toEqual(['assets:read', 'tickets:read']);
     });
 
-    it('defaults sub to "unknown" when missing', async () => {
-      mockJwtVerify({ tid: 'msp-tenant-000' });
+    it('defaults sub to empty when missing in token', async () => {
+      mockVerifyToken({ sub: undefined });
       const ctx = await createContext(makeRequest('fake-token'));
-      expect(ctx.currentUser.sub).toBe('unknown');
+      expect(ctx.currentUser.sub).toBe('');
+    });
+  });
+
+  describe('requireTenantAccess', () => {
+    it('returns grant for matching tenant', () => {
+      const ctx: AppContext = {
+        currentUser: { sub: 'user' },
+        authMethod: 'microsoft_sso',
+        scopes: ['assets:read'],
+        tenants: [{ companyId: 'acme', microsoftTenantId: 't1', cippDomain: 'd1', huntressOrgId: 'h1' }],
+      };
+
+      const grant = requireTenantAccess(ctx, 'acme');
+      expect(grant?.companyId).toBe('acme');
     });
 
-    it('defaults roles to empty array when missing', async () => {
-      mockJwtVerify({ sub: 'user', tid: 'msp-tenant-000' });
-      const ctx = await createContext(makeRequest('fake-token'));
-      expect(ctx.roles).toEqual([]);
+    it('throws for non-matching tenant when user is not admin', () => {
+      const ctx: AppContext = {
+        currentUser: { sub: 'user' },
+        authMethod: 'microsoft_sso',
+        scopes: ['assets:read'],
+        tenants: [{ companyId: 'acme', microsoftTenantId: 't1', cippDomain: 'd1', huntressOrgId: 'h1' }],
+      };
+
+      expect(() => requireTenantAccess(ctx, 'other-co')).toThrow('Access denied');
     });
 
-    it('uses cached tenant mappings when available', async () => {
-      await testCache.set('tenant-by-tid:client-tenant-456', {
-        connectWiseCompanyId: 'cached-cw',
-        cippDefaultDomainName: 'cached.onmicrosoft.com',
-        huntressOrganizationId: 'cached-hunt',
-        clientPortal: null,
-      });
+    it('allows admin:* scope to access any tenant', () => {
+      const ctx: AppContext = {
+        currentUser: { sub: 'admin' },
+        authMethod: 'microsoft_sso',
+        scopes: ['admin:*'],
+        tenants: [],
+      };
 
-      mockJwtVerify({
-        sub: 'user',
-        tid: 'client-tenant-456',
-        name: 'Cached User',
-      });
-
-      const ctx = await createContext(makeRequest('fake-token'));
-
-      expect(ctx.mappings.connectWiseCompanyId).toBe('cached-cw');
-      expect(ctx.mappings.cippDefaultDomainName).toBe('cached.onmicrosoft.com');
-    });
-
-    it('returns empty mappings when no cache entry exists', async () => {
-      mockJwtVerify({
-        sub: 'user',
-        tid: 'unknown-tenant',
-      });
-
-      const ctx = await createContext(makeRequest('fake-token'));
-
-      expect(ctx.mappings.connectWiseCompanyId).toBe('');
-      expect(ctx.mappings.clientPortal).toBeNull();
-    });
-
-    it('automation profile with idtyp=app takes precedence over MSP tid match', async () => {
-      mockJwtVerify({
-        sub: 'sp-in-msp',
-        tid: 'msp-tenant-000',
-        idtyp: 'app',
-        roles: ['Automation.Role'],
-      });
-
-      const ctx = await createContext(makeRequest('fake-token'));
-      expect(ctx.authProfile).toBe('automation');
+      // Admin without matching grant returns null (resolver falls back)
+      const grant = requireTenantAccess(ctx, 'any-company');
+      expect(grant).toBeNull();
     });
   });
 
@@ -306,7 +305,6 @@ describe('context', () => {
       await resolveTenantMappings('acme');
       await resolveTenantMappings('acme');
 
-      // Should only call CW once - second call uses cache
       expect(getCippDefaultDomainName).toHaveBeenCalledTimes(1);
     });
 

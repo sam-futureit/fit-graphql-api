@@ -26,6 +26,38 @@ function loadClientPortalCertificates(): Map<string, string> {
   return certs;
 }
 
+// Service accounts for certificate-based authentication (automations).
+// Env var format: SERVICE_ACCOUNT_<NAME>=<base64-encoded JSON>
+// JSON shape: { publicKey: string (PEM), scopes: string[], tenants: TenantGrantConfig[] }
+export interface ServiceAccountConfig {
+  name: string;
+  publicKey: string;  // PEM-encoded public key
+  scopes: string[];
+  tenants: Array<{
+    companyId: string;
+    microsoftTenantId: string;
+    cippDomain: string;
+    huntressOrgId: string;
+  }>;
+}
+
+function loadServiceAccounts(): Map<string, ServiceAccountConfig> {
+  const prefix = 'SERVICE_ACCOUNT_';
+  const accounts = new Map<string, ServiceAccountConfig>();
+  for (const [key, value] of Object.entries(process.env)) {
+    if (key.startsWith(prefix) && value) {
+      const name = key.slice(prefix.length).toLowerCase();
+      try {
+        const parsed = JSON.parse(Buffer.from(value, 'base64').toString());
+        accounts.set(name, { name, ...parsed });
+      } catch (err) {
+        console.warn(`[config] Failed to parse service account ${name}:`, err);
+      }
+    }
+  }
+  return accounts;
+}
+
 export const config = {
   mspTenantId: optional('MSP_TENANT_ID', 'MSP_TENANT_ID_HERE'),
 
@@ -70,4 +102,7 @@ export const config = {
 
   // Client portal certificates keyed by thumbprint
   clientPortalKeys: loadClientPortalCertificates(),
+
+  // Service accounts for certificate-based automation auth
+  serviceAccounts: loadServiceAccounts(),
 } as const;
