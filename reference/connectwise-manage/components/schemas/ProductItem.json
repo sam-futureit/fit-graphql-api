@@ -1,0 +1,348 @@
+{
+  "required": [
+    "catalogItem",
+    "billableOption"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "catalogItem": {
+      "$ref": "#/components/schemas/CatalogItemReference"
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 2000;"
+    },
+    "sequenceNumber": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "quantity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "unitOfMeasure": {
+      "$ref": "#/components/schemas/UnitOfMeasureReference"
+    },
+    "price": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "cost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "extPrice": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "extCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "discount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "margin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "agreementAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "priceMethod": {
+      "enum": [
+        "FlatRateForRange",
+        "PercentMarkupFromCost",
+        "PercentMarkdownFromPrice",
+        "PricePerUnit"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billableOption": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "locationId": {
+      "type": "integer",
+      "description": " Required On Updates;",
+      "format": "int32",
+      "nullable": true
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "businessUnitId": {
+      "type": "integer",
+      "description": " Required On Updates;",
+      "format": "int32",
+      "nullable": true
+    },
+    "businessUnit": {
+      "$ref": "#/components/schemas/BillingUnitReference"
+    },
+    "vendor": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "vendorSku": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "taxableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "dropshipFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "specialOrderFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "phaseProductFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "cancelledFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "quantityCancelled": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "cancelledReason": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "customerDescription": {
+      "type": "string",
+      "description": " Max length: 6000; Required On Updates;"
+    },
+    "internalNotes": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "productSuppliedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "subContractorShipToId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "subContractorAmountLimit": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "recurring": {
+      "$ref": "#/components/schemas/ProductRecurring"
+    },
+    "sla": {
+      "$ref": "#/components/schemas/SLAReference"
+    },
+    "entityType": {
+      "$ref": "#/components/schemas/EntityTypeReference"
+    },
+    "ticket": {
+      "$ref": "#/components/schemas/TicketReference"
+    },
+    "project": {
+      "$ref": "#/components/schemas/ProjectReference"
+    },
+    "phase": {
+      "$ref": "#/components/schemas/ProjectPhaseReference"
+    },
+    "salesOrder": {
+      "$ref": "#/components/schemas/SalesOrderReference"
+    },
+    "opportunity": {
+      "$ref": "#/components/schemas/OpportunityReference"
+    },
+    "invoice": {
+      "$ref": "#/components/schemas/InvoiceReference"
+    },
+    "warehouseId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "warehouseIdObject": {
+      "$ref": "#/components/schemas/WarehouseReference"
+    },
+    "warehouseBinId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "warehouseBinIdObject": {
+      "$ref": "#/components/schemas/WarehouseBinReference"
+    },
+    "calculatedPriceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "calculatedCostFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "forecastDetailId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "cancelledBy": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "cancelledDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "warehouse": {
+      "type": "string"
+    },
+    "warehouseBin": {
+      "type": "string"
+    },
+    "purchaseDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "integrationXRef": {
+      "type": "string"
+    },
+    "listPrice": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "serialNumberIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "serialNumbers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "forecastStatus": {
+      "$ref": "#/components/schemas/OpportunityStatusReference"
+    },
+    "productClass": {
+      "enum": [
+        "Agreement",
+        "Bundle",
+        "Inventory",
+        "NonInventory",
+        "Service"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "needToPurchaseFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "needToOrderQuantity": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "minimumStockFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "shipSet": {
+      "type": "string",
+      "description": " Max length: 10;"
+    },
+    "calculatedPrice": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "calculatedCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "invoiceGrouping": {
+      "$ref": "#/components/schemas/InvoiceGroupingReference"
+    },
+    "poApprovedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "uom": {
+      "type": "string"
+    },
+    "addComponentsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "ignorePricingSchedulesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "asioSubscriptionsID": {
+      "type": "string",
+      "format": "uuid",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "bypassForecastUpdate": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

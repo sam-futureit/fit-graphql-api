@@ -1,0 +1,16 @@
+{
+  "required": [
+    "referenceId"
+  ],
+  "type": "object",
+  "properties": {
+    "referenceId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "url": {
+      "type": "string"
+    }
+  }
+}

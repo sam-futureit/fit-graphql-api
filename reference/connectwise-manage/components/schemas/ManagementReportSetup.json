@@ -1,0 +1,21 @@
+{
+  "required": [
+    "scheduledReportDisabledFlag"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "scheduledReportDisabledFlag": {
+      "type": "boolean"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

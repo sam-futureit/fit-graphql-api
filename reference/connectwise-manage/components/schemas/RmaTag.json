@@ -1,0 +1,337 @@
+{
+  "required": [
+    "product",
+    "productDescription",
+    "status",
+    "location",
+    "department",
+    "returnedCompany",
+    "rmaDisposition"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "serviceTicket": {
+      "$ref": "#/components/schemas/TicketReference"
+    },
+    "salesOrder": {
+      "$ref": "#/components/schemas/SalesOrderReference"
+    },
+    "invoice": {
+      "$ref": "#/components/schemas/InvoiceReference"
+    },
+    "project": {
+      "$ref": "#/components/schemas/ProjectReference"
+    },
+    "summary": {
+      "type": "string",
+      "description": " Max length: 150;"
+    },
+    "product": {
+      "$ref": "#/components/schemas/IvItemReference"
+    },
+    "ivDescription": {
+      "type": "string"
+    },
+    "productDescription": {
+      "type": "string",
+      "description": " Max length: 200;"
+    },
+    "serialNumber": {
+      "type": "string"
+    },
+    "mfgItemID": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "status": {
+      "$ref": "#/components/schemas/RmaStatusReference"
+    },
+    "listPrice": {
+      "type": "number",
+      "format": "double"
+    },
+    "unitPrice": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "problemDescription": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "returnedCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "returnedContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "returnedContactType": {
+      "type": "string"
+    },
+    "returnedContactPhone": {
+      "type": "string"
+    },
+    "returnedContactExtension": {
+      "type": "string"
+    },
+    "returnedContactEmail": {
+      "type": "string"
+    },
+    "returnedContactAddressLine1": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "returnedContactAddressLine2": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "returnedContactCity": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "returnedContactState": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "returnedContactZip": {
+      "type": "string",
+      "description": " Max length: 12;"
+    },
+    "returnedContactCountry": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "rmaDisposition": {
+      "$ref": "#/components/schemas/RmaDispositionReference"
+    },
+    "returnedSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "purchasedCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "purchasedContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "purchasedContactType": {
+      "type": "string"
+    },
+    "purchasedContactPhone": {
+      "type": "string"
+    },
+    "purchasedContactExtension": {
+      "type": "string"
+    },
+    "purchasedContactEmail": {
+      "type": "string"
+    },
+    "purchasedContactAddressLine1": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "purchasedContactAddressLine2": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "purchasedContactCity": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "purchasedContactState": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "purchasedContactZip": {
+      "type": "string",
+      "description": " Max length: 12;"
+    },
+    "purchasedContactCountry": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "purchasedInvoiceNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "purchasedInvoiceDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "purchasedOrderNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "purchasedVendorAction": {
+      "$ref": "#/components/schemas/RmaActionReference"
+    },
+    "purchasedVendorRmaNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "purchasedSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "purchasedNotes": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "warrantyCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "warrantyContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "warrantyContactType": {
+      "type": "string"
+    },
+    "warrantyContactPhone": {
+      "type": "string"
+    },
+    "warrantyContactEmail": {
+      "type": "string"
+    },
+    "warrantyContactExtension": {
+      "type": "string"
+    },
+    "warrantyContactAddressLine1": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "warrantyContactAddressLine2": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "warrantyContactCity": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "warrantyContactState": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "warrantyContactZip": {
+      "type": "string",
+      "description": " Max length: 12;"
+    },
+    "warrantyContactCountry": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "warrantySite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "warrantyNotes": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "repairCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "repairContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "repairContactType": {
+      "type": "string"
+    },
+    "repairContactPhone": {
+      "type": "string"
+    },
+    "repairContactExtension": {
+      "type": "string"
+    },
+    "repairContactEmail": {
+      "type": "string"
+    },
+    "repairContactAddressLine1": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "repairContactAddressLine2": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "repairContactCity": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "repairContactState": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "repairContactZip": {
+      "type": "string",
+      "description": " Max length: 12;"
+    },
+    "repairContactCountry": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "repairOrderNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "repairSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "repairNotes": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "dropShipFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "shipMethod": {
+      "$ref": "#/components/schemas/ShipmentMethodReference"
+    },
+    "shippingDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "shippingTrackingNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "internalNotes": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "closingNotes": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "dateClosed": {
+      "type": "string"
+    },
+    "accountManager": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "technicalContact": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "closedBy": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

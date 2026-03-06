@@ -1,0 +1,99 @@
+{
+  "required": [
+    "fiscalYearStart",
+    "locationCaption",
+    "groupCaption",
+    "baseCurrency"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "levelCount": {
+      "enum": [
+        "Level1",
+        "Level2",
+        "Level3",
+        "Level4",
+        "Level5"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "level1Name": {
+      "type": "string",
+      "description": " Max length: 20;"
+    },
+    "level2Name": {
+      "type": "string",
+      "description": " Max length: 20;"
+    },
+    "level3Name": {
+      "type": "string",
+      "description": " Max length: 20;"
+    },
+    "level4Name": {
+      "type": "string",
+      "description": " Max length: 20;"
+    },
+    "level5Name": {
+      "type": "string",
+      "description": " Max length: 20;"
+    },
+    "fiscalYearStart": {
+      "enum": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "locationCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "groupCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "baseCurrency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "president": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "chiefOperatingOfficer": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "controller": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "dispatcher": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "serviceManager": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "dutyManager": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

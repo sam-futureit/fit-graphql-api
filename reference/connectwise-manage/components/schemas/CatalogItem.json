@@ -1,0 +1,224 @@
+{
+  "required": [
+    "identifier",
+    "description",
+    "subcategory",
+    "type",
+    "customerDescription"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "identifier": {
+      "type": "string",
+      "description": " Max length: 75;"
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 60;"
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "subcategory": {
+      "$ref": "#/components/schemas/ProductSubCategoryReference"
+    },
+    "type": {
+      "$ref": "#/components/schemas/ProductTypeReference"
+    },
+    "productClass": {
+      "enum": [
+        "Agreement",
+        "Bundle",
+        "Inventory",
+        "NonInventory",
+        "Service"
+      ],
+      "type": "string",
+      "description": "Defaults to Non-Inventory.",
+      "nullable": true
+    },
+    "serializedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serializedCostFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "phaseProductFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "unitOfMeasure": {
+      "$ref": "#/components/schemas/UnitOfMeasureReference"
+    },
+    "minStockLevel": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "price": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "cost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "priceAttribute": {
+      "enum": [
+        "FixedFee",
+        "NotToExceed",
+        "OverrideRate",
+        "TimeAndMaterials"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "taxableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "dropShipFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "specialOrderFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "customerDescription": {
+      "type": "string",
+      "description": " Max length: 6000;"
+    },
+    "manufacturer": {
+      "$ref": "#/components/schemas/ManufacturerReference"
+    },
+    "manufacturerPartNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "vendor": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "vendorSku": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "integrationXRef": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "sla": {
+      "$ref": "#/components/schemas/SLAReference"
+    },
+    "entityType": {
+      "$ref": "#/components/schemas/EntityTypeReference"
+    },
+    "recurringFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "recurringRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "recurringCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "recurringOneTimeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "recurringBillCycle": {
+      "$ref": "#/components/schemas/BillingCycleReference"
+    },
+    "recurringCycleType": {
+      "enum": [
+        "ContractYear",
+        "CalendarYear"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "calculatedPriceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "calculatedCostFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "category": {
+      "$ref": "#/components/schemas/ProductCategoryReference"
+    },
+    "calculatedPrice": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "calculatedCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "billableOption": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "connectWiseID": {
+      "type": "string"
+    },
+    "agreementType": {
+      "$ref": "#/components/schemas/AgreementTypeReference"
+    },
+    "markupPercentage": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "markupFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "autoUpdateUnitCostFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "autoUpdateUnitPriceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "headerColor": {
+      "type": "string"
+    },
+    "memberColor": {
+      "type": "string"
+    },
+    "contactColor": {
+      "type": "string"
+    },
+    "unknownColor": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

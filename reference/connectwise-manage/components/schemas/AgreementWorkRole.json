@@ -1,0 +1,64 @@
+{
+  "required": [
+    "rateType"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "workRole": {
+      "$ref": "#/components/schemas/WorkRoleReference"
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "location": {
+      "$ref": "#/components/schemas/OwnerLevelReference"
+    },
+    "rateType": {
+      "enum": [
+        "AdjAmount",
+        "Custom",
+        "Multiplier"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "rate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "limitTo": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "effectiveDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "endingDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "agreementId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

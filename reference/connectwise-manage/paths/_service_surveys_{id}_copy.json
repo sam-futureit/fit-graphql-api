@@ -1,0 +1,42 @@
+{
+  "post": {
+    "tags": [
+      "ServiceSurveys"
+    ],
+    "summary": "Post ServiceSurvey",
+    "operationId": "postServiceSurveysByIdCopy",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "surveyId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "ServiceSurvey",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/ServiceSurvey"
+            }
+          }
+        }
+      }
+    }
+  }
+}

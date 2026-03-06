@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "text": {
+      "type": "string"
+    },
+    "enteredDate": {
+      "type": "string"
+    },
+    "enteredBy": {
+      "type": "string"
+    },
+    "auditType": {
+      "type": "string"
+    },
+    "auditSubType": {
+      "type": "string"
+    },
+    "auditSource": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "post": {
+    "tags": [
+      "TeamMembers"
+    ],
+    "summary": "Post TeamMember",
+    "operationId": "postServiceTeamMembers",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "teamMember",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/TeamMember"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "201": {
+        "description": "TeamMember",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/TeamMember"
+            }
+          }
+        }
+      }
+    }
+  }
+}

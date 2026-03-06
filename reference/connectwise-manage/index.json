@@ -1,0 +1,26 @@
+{
+  "_sections": {
+    "servers": {
+      "type": "direct",
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\servers.json"
+    },
+    "paths": {
+      "type": "index",
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\paths.json"
+    },
+    "components": {
+      "type": "index",
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components.json"
+    },
+    "info": {
+      "type": "direct",
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\info.json"
+    }
+  },
+  "_schema_info": {
+    "title": "Connectwise Manage Public Endpoints",
+    "openapi": "3.0.1",
+    "version": "2025.8"
+  },
+  "_type": "main_index"
+}

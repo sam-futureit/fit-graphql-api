@@ -1,0 +1,43 @@
+{
+  "post": {
+    "tags": [
+      "Agreements"
+    ],
+    "summary": "Post AgreementInvoice",
+    "operationId": "postFinanceAgreementsByIdInvoice",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "id",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "201": {
+        "description": "Agreement",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        }
+      }
+    }
+  }
+}

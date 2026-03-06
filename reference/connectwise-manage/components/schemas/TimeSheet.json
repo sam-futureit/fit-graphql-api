@@ -1,0 +1,60 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "year": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "period": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "dateStart": {
+      "type": "string"
+    },
+    "dateEnd": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "Open",
+        "Rejected",
+        "PendingApproval",
+        "ErrorsCorrected",
+        "PendingProjectApproval",
+        "ApprovedByTierOne",
+        "RejectBySecondTier",
+        "ApprovedByTierTwo",
+        "ReadyToBill",
+        "Billed",
+        "WrittenOff",
+        "BilledAgreement"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "hours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "deadline": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

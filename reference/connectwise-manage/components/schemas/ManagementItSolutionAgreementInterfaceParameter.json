@@ -1,0 +1,33 @@
+{
+  "required": [
+    "agreementType"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "managedDevicesIntegration": {
+      "$ref": "#/components/schemas/ManagedDevicesIntegrationReference"
+    },
+    "agreementType": {
+      "$ref": "#/components/schemas/AgreementTypeReference"
+    },
+    "serverProduct": {
+      "$ref": "#/components/schemas/IvItemReference"
+    },
+    "workstationProduct": {
+      "$ref": "#/components/schemas/IvItemReference"
+    },
+    "spamStatsProduct": {
+      "$ref": "#/components/schemas/IvItemReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

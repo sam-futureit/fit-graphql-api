@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//e/futureitconz/fit-graphql-api/reference/**)",
+      "Bash(npm view @graphql-mesh/cli@latest version)",
+      "Bash(npm view @graphql-mesh/openapi@latest version)",
+      "Bash(npm view @graphql-mesh/transform-filter-schema@latest version)",
+      "Bash(npm view @pothos/plugin-scope-auth versions --json)",
+      "Bash(npx vitest run src/__tests__/schema.test.ts)",
+      "Bash(npx tsc -b)",
+      "Bash(npx vite build)"
+    ],
+    "additionalDirectories": [
+      "E:\\futureitconz\\fit-client-portal"
+    ]
+  }
+}

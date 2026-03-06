@@ -1,0 +1,108 @@
+{
+  "required": [
+    "structureLevel",
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "ownerLevelId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "structureLevel": {
+      "$ref": "#/components/schemas/CorporateStructureLevelReference"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "manager": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "reportsTo": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "salesRep": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "timeZoneSetup": {
+      "$ref": "#/components/schemas/TimeZoneSetupReference"
+    },
+    "calendar": {
+      "$ref": "#/components/schemas/CalendarReference"
+    },
+    "overrideAddressLine1": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "overrideAddressLine2": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "overrideCity": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "overrideState": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "overrideZip": {
+      "type": "string",
+      "description": " Max length: 12;"
+    },
+    "overrideCountry": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "overridePhoneNumber": {
+      "type": "string",
+      "description": " Max length: 15;"
+    },
+    "overrideFaxNumber": {
+      "type": "string",
+      "description": " Max length: 15;"
+    },
+    "owaUrl": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "payrollXref": {
+      "type": "string",
+      "description": " Max length: 10;"
+    },
+    "locationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "clientFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "workRoleIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "departmentIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

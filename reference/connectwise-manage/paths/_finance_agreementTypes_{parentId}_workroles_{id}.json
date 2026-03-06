@@ -1,0 +1,290 @@
+{
+  "get": {
+    "tags": [
+      "AgreementTypeWorkRoles"
+    ],
+    "summary": "Get AgreementTypeWorkRole",
+    "operationId": "getFinanceAgreementTypesByParentIdWorkrolesById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "workroleId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "agreementTypeId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "conditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "childConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "customFieldConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "orderBy",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "fields",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "page",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageSize",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageId",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "AgreementTypeWorkRole",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/AgreementTypeWorkRole"
+            }
+          }
+        }
+      }
+    }
+  },
+  "delete": {
+    "tags": [
+      "AgreementTypeWorkRoles"
+    ],
+    "summary": "Delete AgreementTypeWorkRole",
+    "operationId": "deleteFinanceAgreementTypesByParentIdWorkrolesById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "workroleId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "agreementTypeId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "No Content"
+      }
+    }
+  },
+  "put": {
+    "tags": [
+      "AgreementTypeWorkRoles"
+    ],
+    "summary": "Put AgreementTypeWorkRole",
+    "operationId": "putFinanceAgreementTypesByParentIdWorkrolesById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "workroleId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "agreementTypeId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "workRole",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/AgreementTypeWorkRole"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "AgreementTypeWorkRole",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/AgreementTypeWorkRole"
+            }
+          }
+        }
+      }
+    }
+  },
+  "patch": {
+    "tags": [
+      "AgreementTypeWorkRoles"
+    ],
+    "summary": "Patch AgreementTypeWorkRole",
+    "operationId": "patchFinanceAgreementTypesByParentIdWorkrolesById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "workroleId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "agreementTypeId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "List of PatchOperation",
+      "content": {
+        "application/json": {
+          "schema": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PatchOperation"
+            }
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "AgreementTypeWorkRole",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/AgreementTypeWorkRole"
+            }
+          }
+        }
+      }
+    }
+  }
+}

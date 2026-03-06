@@ -1,0 +1,146 @@
+{
+  "get": {
+    "tags": [
+      "ActivityStopwatches"
+    ],
+    "summary": "Get List of ActivityStopwatch",
+    "operationId": "getTimeActivitystopwatches",
+    "parameters": [
+      {
+        "name": "conditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "childConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "customFieldConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "orderBy",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "fields",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "page",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageSize",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageId",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "List of ActivityStopwatch",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/ActivityStopwatch"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "post": {
+    "tags": [
+      "ActivityStopwatches"
+    ],
+    "summary": "Post ActivityStopwatch",
+    "operationId": "postTimeActivitystopwatches",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "activityStopwatch",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/ActivityStopwatch"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "201": {
+        "description": "ActivityStopwatch",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/ActivityStopwatch"
+            }
+          }
+        }
+      }
+    }
+  }
+}

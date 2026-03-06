@@ -1,0 +1,248 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "firstName": {
+      "type": "string"
+    },
+    "lastName": {
+      "type": "string"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "site": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "addressLine1": {
+      "type": "string"
+    },
+    "addressLine2": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string"
+    },
+    "zip": {
+      "type": "string"
+    },
+    "country": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "relationship": {
+      "$ref": "#/components/schemas/RelationshipReference"
+    },
+    "relationshipOverride": {
+      "type": "string"
+    },
+    "department": {
+      "$ref": "#/components/schemas/ContactDepartmentReference"
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "defaultMergeContactId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "securityIdentifier": {
+      "type": "string"
+    },
+    "managerContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "assistantContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "title": {
+      "type": "string"
+    },
+    "school": {
+      "type": "string"
+    },
+    "nickName": {
+      "type": "string"
+    },
+    "marriedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "childrenFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "children": {
+      "type": "string"
+    },
+    "significantOther": {
+      "type": "string"
+    },
+    "portalPassword": {
+      "type": "string"
+    },
+    "portalSecurityLevel": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "disablePortalLoginFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "unsubscribeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "gender": {
+      "enum": [
+        "Female",
+        "Male"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "birthDay": {
+      "type": "string"
+    },
+    "anniversary": {
+      "type": "string"
+    },
+    "presence": {
+      "enum": [
+        "NoAgent",
+        "Online",
+        "DoNotDisturb",
+        "Away",
+        "Offline"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "mobileGuid": {
+      "type": "string",
+      "format": "uuid",
+      "nullable": true
+    },
+    "facebookUrl": {
+      "type": "string"
+    },
+    "twitterUrl": {
+      "type": "string"
+    },
+    "linkedInUrl": {
+      "type": "string"
+    },
+    "defaultPhoneType": {
+      "type": "string"
+    },
+    "defaultPhoneNbr": {
+      "type": "string"
+    },
+    "defaultPhoneExtension": {
+      "type": "string"
+    },
+    "defaultBillingFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "userDefinedField1": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField2": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField3": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField4": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField5": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField6": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField7": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField8": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField9": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField10": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "companyLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "communicationItems": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/ContactCommunicationItem"
+      }
+    },
+    "types": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/ContactTypeReference"
+      }
+    },
+    "integratorTags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    },
+    "photo": {
+      "$ref": "#/components/schemas/DocumentReference"
+    },
+    "ignoreDuplicates": {
+      "type": "boolean"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "typeIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      },
+      "description": "Gets or sets integrer array of Contact_Type_Recids to be assigned to contact that can be passed in only during new contact creation (post)\n            To update existing contacts type, use the /company/contactTypeAssociations or /company/contacts/{ID}/typeAssociations endpoints."
+    }
+  }
+}

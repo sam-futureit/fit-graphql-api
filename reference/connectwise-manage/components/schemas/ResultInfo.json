@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "success": {
+      "type": "boolean"
+    },
+    "originalIndex": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "statusCode": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "data": {
+      "$ref": "#/components/schemas/IRestIdentifiedItem"
+    },
+    "error": {
+      "$ref": "#/components/schemas/ErrorResponseMessage"
+    }
+  }
+}

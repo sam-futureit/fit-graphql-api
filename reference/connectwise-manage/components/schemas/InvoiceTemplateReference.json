@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "description": "Gets or sets invoice Template Setup Id.",
+      "format": "int32",
+      "nullable": true
+    },
+    "name": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

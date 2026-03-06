@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "templateRecId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "parentPhase": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "description": {
+      "type": "string"
+    },
+    "budgetHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "notes": {
+      "type": "string"
+    },
+    "markAsMilestone": {
+      "type": "boolean"
+    },
+    "phaseBilledSeparately": {
+      "type": "boolean"
+    },
+    "wbsCode": {
+      "type": "string"
+    },
+    "connectWiseId": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

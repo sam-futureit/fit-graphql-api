@@ -1,0 +1,129 @@
+{
+  "required": [
+    "description"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "projectTemplateId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "projectTemplatePhaseId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "lineNumber": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "connectWiseId": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "projectTemplatePhaseCwId": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "internalAnalysis": {
+      "type": "string"
+    },
+    "resolution": {
+      "type": "string"
+    },
+    "budgetHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "duration": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "wbsCode": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "billSeparatelyFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "markAsMilestoneFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "recordType": {
+      "type": "string",
+      "description": " Max length: 1;"
+    },
+    "pmTmpProjectRecID": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "predecessorType": {
+      "enum": [
+        "Ticket",
+        "Phase"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "predecessorId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "predecessorClosedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "lagDays": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "lagNonworkingDaysFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "priority": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "source": {
+      "$ref": "#/components/schemas/ServiceSourceReference"
+    },
+    "workRole": {
+      "$ref": "#/components/schemas/WorkRoleReference"
+    },
+    "workType": {
+      "$ref": "#/components/schemas/WorkTypeReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

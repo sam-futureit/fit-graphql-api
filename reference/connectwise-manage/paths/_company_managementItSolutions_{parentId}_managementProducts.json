@@ -1,0 +1,166 @@
+{
+  "get": {
+    "tags": [
+      "ManagementItSolutionAgreementInterfaceParameters"
+    ],
+    "summary": "Get List of ManagementItSolutionAgreementInterfaceParameter",
+    "operationId": "getCompanyManagementItSolutionsByParentIdManagementProducts",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "managementItSolutionId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "conditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "childConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "customFieldConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "orderBy",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "fields",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "page",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageSize",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageId",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "List of ManagementItSolutionAgreementInterfaceParameter",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/ManagementItSolutionAgreementInterfaceParameter"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "post": {
+    "tags": [
+      "ManagementItSolutionAgreementInterfaceParameters"
+    ],
+    "summary": "Post ManagementItSolutionAgreementInterfaceParameter",
+    "operationId": "postCompanyManagementItSolutionsByParentIdManagementProducts",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "managementItSolutionId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "managementProduct",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/ManagementItSolutionAgreementInterfaceParameter"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "ManagementItSolutionAgreementInterfaceParameter",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/ManagementItSolutionAgreementInterfaceParameter"
+            }
+          }
+        }
+      }
+    }
+  }
+}

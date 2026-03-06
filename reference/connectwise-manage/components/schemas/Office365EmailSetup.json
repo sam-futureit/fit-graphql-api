@@ -1,0 +1,75 @@
+{
+  "required": [
+    "name",
+    "inboxFolder",
+    "processedFolder",
+    "failedFolder"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 200;"
+    },
+    "username": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "inboxFolder": {
+      "type": "string",
+      "description": " Max length: 40;"
+    },
+    "processedFolder": {
+      "type": "string",
+      "description": " Max length: 40;"
+    },
+    "failedFolder": {
+      "type": "string",
+      "description": " Max length: 40;"
+    },
+    "tenantId": {
+      "type": "string",
+      "description": " Max length: 36;"
+    },
+    "clientId": {
+      "type": "string",
+      "description": " Max length: 36;"
+    },
+    "clientSecret": {
+      "type": "string",
+      "description": " Max length: 4000;"
+    },
+    "authorizedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "source": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "useExistingTenantFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "existingTenant": {
+      "$ref": "#/components/schemas/ExistingTenantReference"
+    },
+    "emailConnector": {
+      "$ref": "#/components/schemas/EmailConnectorReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

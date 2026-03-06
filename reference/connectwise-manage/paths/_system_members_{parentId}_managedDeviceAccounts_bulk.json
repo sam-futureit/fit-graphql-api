@@ -1,0 +1,107 @@
+{
+  "delete": {
+    "tags": [
+      "ManagedDeviceAccounts"
+    ],
+    "summary": "Delete BulkResult",
+    "operationId": "deleteSystemMembersByParentIdManagedDeviceAccountsBulk",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "memberId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "managedDeviceAccounts",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/IdCollection"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "207": {
+        "description": "BulkResult",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/BulkResult"
+            }
+          }
+        }
+      }
+    }
+  },
+  "put": {
+    "tags": [
+      "ManagedDeviceAccounts"
+    ],
+    "summary": "Put BulkResult",
+    "operationId": "putSystemMembersByParentIdManagedDeviceAccountsBulk",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "memberId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "List of ManagedDeviceAccount",
+      "content": {
+        "application/json": {
+          "schema": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ManagedDeviceAccount"
+            }
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "207": {
+        "description": "BulkResult",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/BulkResult"
+            }
+          }
+        }
+      }
+    }
+  }
+}

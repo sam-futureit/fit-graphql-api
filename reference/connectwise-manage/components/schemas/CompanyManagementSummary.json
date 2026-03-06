@@ -1,0 +1,178 @@
+{
+  "required": [
+    "groupIdentifier"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "managementSolution": {
+      "$ref": "#/components/schemas/ManagementSolutionReference"
+    },
+    "groupIdentifier": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "deviceType": {
+      "enum": [
+        "WorkstationsAndServers",
+        "BackupStats",
+        "Servers",
+        "Workstations"
+      ],
+      "type": "string",
+      "description": "Gets or sets deviceType is required if the managementSolution is Legacy.",
+      "nullable": true
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "snmpMachines": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "totalWorkstations": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "totalServers": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "totalWindowsServers": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "totalWindowsWorkstations": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "totalManagedMachines": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "serversOffline": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "serversDiskSpaceLow": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "failedBackupJobs": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "totalNotifications": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "successfulBackupJobs": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "serverAvailability": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "virusesRemoved": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "spywareItemsRemoved": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "windowsPatchesInstalled": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "diskCleanups": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "diskDefragmentations": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "fullyPatchedMachines": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "missingOneTwoPatchesMachines": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "missingThreeFivePatchesMachines": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "missingMoreFivePatchesMachines": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "missingUnscannedPatchesMachines": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "alertsGenerated": {
+      "type": "string"
+    },
+    "internetConnectivity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "diskSpaceCleanedMb": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "missingSecurityPatches": {
+      "type": "string"
+    },
+    "cpuUtilization": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "memoryUtilization": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

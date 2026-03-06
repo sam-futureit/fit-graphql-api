@@ -1,0 +1,24 @@
+{
+  "required": [
+    "workType"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "type": {
+      "$ref": "#/components/schemas/AgreementTypeReference"
+    },
+    "workType": {
+      "$ref": "#/components/schemas/WorkTypeReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

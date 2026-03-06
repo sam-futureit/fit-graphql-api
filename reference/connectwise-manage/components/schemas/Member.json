@@ -1,0 +1,560 @@
+{
+  "required": [
+    "identifier",
+    "licenseClass",
+    "firstName",
+    "lastName",
+    "hireDate",
+    "defaultEmail",
+    "defaultPhone",
+    "securityRole"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "identifier": {
+      "type": "string",
+      "description": " Max length: 15;"
+    },
+    "password": {
+      "type": "string",
+      "description": "ConditionallyRequired. API Member will get random password generated Max length: 60;"
+    },
+    "disableOnlineFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "licenseClass": {
+      "enum": [
+        "A",
+        "C",
+        "F",
+        "X"
+      ],
+      "type": "string",
+      "description": "F = Full Member, A = API Member, C = StreamlineIT Member, X = Subcontractor Member",
+      "nullable": true
+    },
+    "notes": {
+      "type": "string"
+    },
+    "employeeIdentifer": {
+      "type": "string",
+      "description": " Max length: 10;"
+    },
+    "vendorNumber": {
+      "type": "string"
+    },
+    "enableMobileGpsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "lastLogin": {
+      "type": "string"
+    },
+    "clientId": {
+      "type": "string"
+    },
+    "token": {
+      "type": "string"
+    },
+    "firstName": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "middleInitial": {
+      "type": "string",
+      "description": " Max length: 1;"
+    },
+    "lastName": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "hireDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "country": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "photo": {
+      "$ref": "#/components/schemas/DocumentReference"
+    },
+    "officeEmail": {
+      "type": "string",
+      "description": " Max length: 250;"
+    },
+    "mobileEmail": {
+      "type": "string",
+      "description": " Max length: 250;"
+    },
+    "homeEmail": {
+      "type": "string",
+      "description": " Max length: 250;"
+    },
+    "defaultEmail": {
+      "enum": [
+        "Office",
+        "Mobile",
+        "Home"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "primaryEmail": {
+      "type": "string",
+      "description": " Max length: 250;"
+    },
+    "officePhone": {
+      "type": "string",
+      "description": " Max length: 15;"
+    },
+    "officeExtension": {
+      "type": "string",
+      "description": " Max length: 10;"
+    },
+    "mobilePhone": {
+      "type": "string",
+      "description": " Max length: 15;"
+    },
+    "mobileExtension": {
+      "type": "string",
+      "description": " Max length: 10;"
+    },
+    "homePhone": {
+      "type": "string",
+      "description": " Max length: 15;"
+    },
+    "homeExtension": {
+      "type": "string",
+      "description": " Max length: 10;"
+    },
+    "defaultPhone": {
+      "enum": [
+        "Office",
+        "Mobile",
+        "Home"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "securityRole": {
+      "$ref": "#/components/schemas/SecurityRoleReference"
+    },
+    "office365": {
+      "$ref": "#/components/schemas/MemberOffice365"
+    },
+    "mapiName": {
+      "type": "string"
+    },
+    "calendarSyncIntegrationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "authenticationServiceType": {
+      "enum": [
+        "AuthAnvil",
+        "GoogleAuthenticator",
+        "Email"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "timebasedOneTimePasswordActivated": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "enableLdapAuthenticationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "ldapConfiguration": {
+      "$ref": "#/components/schemas/LdapConfigurationReference"
+    },
+    "ldapUserName": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "directionalSync": {
+      "$ref": "#/components/schemas/DirectionalSyncReference"
+    },
+    "ssoSettings": {
+      "$ref": "#/components/schemas/MemberSsoSettingsReference"
+    },
+    "signature": {
+      "type": "string"
+    },
+    "phoneIntegrationType": {
+      "enum": [
+        "TAPI",
+        "SKYPE",
+        "TEL",
+        "CALLTO",
+        "NONE"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "useBrowserLanguageFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "reportCard": {
+      "$ref": "#/components/schemas/ReportCardReference"
+    },
+    "enableMobileFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "type": {
+      "$ref": "#/components/schemas/MemberTypeReference"
+    },
+    "timeZone": {
+      "$ref": "#/components/schemas/TimeZoneSetupReference"
+    },
+    "partnerPortalFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "stsUserAdminUrl": {
+      "type": "string"
+    },
+    "toastNotificationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "memberPersonas": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "adminFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "structureLevel": {
+      "$ref": "#/components/schemas/StructureReference"
+    },
+    "securityLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "defaultLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "defaultDepartment": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "reportsTo": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "restrictLocationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictDepartmentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "workRole": {
+      "$ref": "#/components/schemas/WorkRoleReference"
+    },
+    "workType": {
+      "$ref": "#/components/schemas/WorkTypeReference"
+    },
+    "timeApprover": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "expenseApprover": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "billableForecast": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "dailyCapacity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "hourlyCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "hourlyRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "includeInUtilizationReportingFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "requireExpenseEntryFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "requireTimeSheetEntryFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "requireStartAndEndTimeOnTimeEntryFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "allowInCellEntryOnTimeSheet": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "enterTimeAgainstCompanyFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "allowExpensesEnteredAgainstCompaniesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeReminderEmailFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "daysTolerance": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "minimumHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "timeSheetStartDate": {
+      "type": "string"
+    },
+    "serviceDefaultLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "serviceDefaultDepartment": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "serviceDefaultBoard": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "restrictServiceDefaultLocationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictServiceDefaultDepartmentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "excludedServiceBoardIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "teams": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "serviceBoardTeamIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "projectDefaultLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "projectDefaultDepartment": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "projectDefaultBoard": {
+      "$ref": "#/components/schemas/ProjectBoardReference"
+    },
+    "restrictProjectDefaultLocationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictProjectDefaultDepartmentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "excludedProjectBoardIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "scheduleDefaultLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "scheduleDefaultDepartment": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "scheduleCapacity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "serviceLocation": {
+      "$ref": "#/components/schemas/ServiceLocationReference"
+    },
+    "restrictScheduleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "hideMemberInDispatchPortalFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "calendar": {
+      "$ref": "#/components/schemas/CalendarReference"
+    },
+    "salesDefaultLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "restrictDefaultSalesTerritoryFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "warehouse": {
+      "$ref": "#/components/schemas/WarehouseReference"
+    },
+    "warehouseBin": {
+      "$ref": "#/components/schemas/WarehouseBinReference"
+    },
+    "restrictDefaultWarehouseFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictDefaultWarehouseBinFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "companyActivityTabFormat": {
+      "enum": [
+        "SummaryList",
+        "DetailList"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "invoiceTimeTabFormat": {
+      "enum": [
+        "SummaryList",
+        "DetailList"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "invoiceScreenDefaultTabFormat": {
+      "enum": [
+        "ShowInvoicingTab",
+        "ShowAgreementInvoicingTab"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "invoicingDisplayOptions": {
+      "enum": [
+        "RemainOnInvoicingScreen",
+        "ShowRecentInvoices"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "agreementInvoicingDisplayOptions": {
+      "enum": [
+        "RemainOnInvoicingScreen",
+        "ShowRecentInvoices"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "autoStartStopwatch": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "autoPopupQuickNotesWithStopwatch": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "globalSearchDefaultTicketFilter": {
+      "enum": [
+        "OpenRecords",
+        "ClosedRecords",
+        "AllRecords"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "globalSearchDefaultSort": {
+      "enum": [
+        "None",
+        "LastUpdatedDesc",
+        "LastUpdatedAsc",
+        "CreatedDesc",
+        "CreatedAsc"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "phoneSource": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "copyPodLayouts": {
+      "type": "boolean"
+    },
+    "copySharedDefaultViews": {
+      "type": "boolean"
+    },
+    "copyColumnLayoutsAndFilters": {
+      "type": "boolean"
+    },
+    "fromMemberRecId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "fromMemberTemplateRecId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

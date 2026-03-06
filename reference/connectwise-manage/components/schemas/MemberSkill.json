@@ -1,0 +1,47 @@
+{
+  "required": [
+    "skill",
+    "skillLevel"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "skill": {
+      "$ref": "#/components/schemas/SkillReference"
+    },
+    "skillLevel": {
+      "enum": [
+        "Beginner",
+        "Intermediate",
+        "Advanced",
+        "Expert"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "certifiedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "yearsExperience": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "notes": {
+      "type": "string"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

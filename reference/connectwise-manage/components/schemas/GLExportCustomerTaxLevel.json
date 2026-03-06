@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "properties": {
+    "taxRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "taxCodeXref": {
+      "type": "string"
+    },
+    "agencyXref": {
+      "type": "string"
+    },
+    "taxLevel": {
+      "type": "integer",
+      "format": "int32"
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "required": [
+    "glType",
+    "mappedType",
+    "mappedRecord"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "glType": {
+      "enum": [
+        "AP",
+        "AR",
+        "EE",
+        "EI",
+        "EO",
+        "IA",
+        "IT",
+        "P",
+        "PF",
+        "R",
+        "RA",
+        "RD",
+        "RE",
+        "RP",
+        "ST",
+        "SD",
+        "ET",
+        "FT",
+        "PT",
+        "WP",
+        "WR"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "mappedType": {
+      "$ref": "#/components/schemas/MappedTypeReference"
+    },
+    "mappedRecord": {
+      "$ref": "#/components/schemas/MappedRecordReference"
+    },
+    "segment1": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment2": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment3": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment4": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment5": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment6": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment7": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment8": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment9": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment10": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs1": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs2": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs3": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs4": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs5": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs6": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs7": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs8": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs9": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs10": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "productId": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "inventory": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "salesCode": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

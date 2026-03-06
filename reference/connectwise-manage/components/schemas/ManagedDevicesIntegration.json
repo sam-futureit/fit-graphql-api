@@ -1,0 +1,81 @@
+{
+  "required": [
+    "name",
+    "solution",
+    "loginBy",
+    "defaultBillingLevel"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "solution": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "portalUrl": {
+      "type": "string",
+      "description": " Max length: 200;"
+    },
+    "loginBy": {
+      "enum": [
+        "Global",
+        "Member"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "globalLoginUsername": {
+      "type": "string",
+      "description": "Gets or sets\n            this is only required when globalLoginFlag = true. Max length: 50;"
+    },
+    "globalLoginPassword": {
+      "type": "string",
+      "description": "Gets or sets\n            this is only required when globalLoginFlag = true. Max length: 50;"
+    },
+    "defaultBillingLevel": {
+      "enum": [
+        "Detail",
+        "Summary"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "managementItSetupType": {
+      "type": "string"
+    },
+    "defaultLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "defaultDepartment": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "integratorLogin": {
+      "$ref": "#/components/schemas/IntegratorLoginReference"
+    },
+    "matchOnSerialNumberFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "disableNewCrossReferencesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "configBillCustomerFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

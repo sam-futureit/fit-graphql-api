@@ -1,0 +1,14 @@
+{
+  "required": [
+    "requests"
+  ],
+  "type": "object",
+  "properties": {
+    "requests": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/BundleRequest"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "$ref": "#/components/schemas/Version"
+    },
+    "content": {
+      "$ref": "#/components/schemas/HttpContent"
+    },
+    "method": {
+      "$ref": "#/components/schemas/HttpMethod"
+    },
+    "requestUri": {
+      "type": "string"
+    },
+    "headers": {
+      "type": "array",
+      "items": {}
+    },
+    "properties": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object"
+      }
+    }
+  }
+}

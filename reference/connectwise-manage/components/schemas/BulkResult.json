@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "properties": {
+    "payload": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/ResultInfo"
+      }
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

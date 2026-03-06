@@ -1,0 +1,85 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "forecastItems": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/ForecastItem"
+      }
+    },
+    "productRevenue": {
+      "$ref": "#/components/schemas/ProductRevenueReference"
+    },
+    "serviceRevenue": {
+      "$ref": "#/components/schemas/ServiceRevenueReference"
+    },
+    "agreementRevenue": {
+      "$ref": "#/components/schemas/AgreementRevenueReference"
+    },
+    "timeRevenue": {
+      "$ref": "#/components/schemas/TimeRevenueReference"
+    },
+    "expenseRevenue": {
+      "$ref": "#/components/schemas/ExpenseRevenueReference"
+    },
+    "forecastRevenueTotals": {
+      "$ref": "#/components/schemas/ForecastRevenueReference"
+    },
+    "inclusiveRevenueTotals": {
+      "$ref": "#/components/schemas/InclusiveRevenueReference"
+    },
+    "recurringTotal": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "wonRevenue": {
+      "$ref": "#/components/schemas/WonRevenueReference"
+    },
+    "lostRevenue": {
+      "$ref": "#/components/schemas/LostRevenueReference"
+    },
+    "openRevenue": {
+      "$ref": "#/components/schemas/OpenRevenueReference"
+    },
+    "otherRevenue1": {
+      "$ref": "#/components/schemas/Other1RevenueReference"
+    },
+    "otherRevenue2": {
+      "$ref": "#/components/schemas/Other2RevenueReference"
+    },
+    "salesTaxRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "forecastTotalWithTaxes": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "expectedProbability": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "billingTerms": {
+      "$ref": "#/components/schemas/BillingTermsReference"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

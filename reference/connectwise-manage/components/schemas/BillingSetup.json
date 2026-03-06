@@ -1,0 +1,247 @@
+{
+  "required": [
+    "remitName",
+    "location",
+    "invoiceTitle",
+    "payableName",
+    "overallInvoiceDefault",
+    "emailTemplate"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "remitName": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "addressOne": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "addressTwo": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "city": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "state": {
+      "$ref": "#/components/schemas/StateReference"
+    },
+    "zip": {
+      "type": "string",
+      "description": " Max length: 12;"
+    },
+    "country": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "phone": {
+      "type": "string",
+      "description": " Max length: 15;"
+    },
+    "invoiceTitle": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "payableName": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "topcomment": {
+      "type": "string",
+      "description": " Max length: 4000;"
+    },
+    "invoiceFooter": {
+      "type": "string",
+      "description": " Max length: 500;"
+    },
+    "quoteFooter": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "overallInvoiceDefault": {
+      "$ref": "#/components/schemas/InvoiceTemplateReference"
+    },
+    "standardInvoiceActual": {
+      "$ref": "#/components/schemas/InvoiceTemplateReference"
+    },
+    "standardInvoiceFixed": {
+      "$ref": "#/components/schemas/InvoiceTemplateReference"
+    },
+    "progressInvoice": {
+      "$ref": "#/components/schemas/InvoiceTemplateReference"
+    },
+    "agreementInvoice": {
+      "$ref": "#/components/schemas/InvoiceTemplateReference"
+    },
+    "creditMemoInvoice": {
+      "$ref": "#/components/schemas/InvoiceTemplateReference"
+    },
+    "downPaymentInvoice": {
+      "$ref": "#/components/schemas/InvoiceTemplateReference"
+    },
+    "miscInvoice": {
+      "$ref": "#/components/schemas/InvoiceTemplateReference"
+    },
+    "salesOrderInvoice": {
+      "$ref": "#/components/schemas/InvoiceTemplateReference"
+    },
+    "excludeDoNotBillTimeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "excludeDoNotBillExpenseFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "excludeDoNotBillProductFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "prefixSuffixFlag": {
+      "enum": [
+        "Prefix",
+        "Suffix"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "prefixSuffixText": {
+      "type": "string",
+      "description": " Max length: 5;"
+    },
+    "chargeAdjToFirmFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "noWatermarkFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "displayTaxFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "allowRestrictedDeptOnRoutingFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billTicketSeparatelyFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billTicketCompleteFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billTicketUnapprovedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billProjectCompleteFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billProjectUnapprovedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "progressTimeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictProjectDownpaymentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billSalesOrderCompleteFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billProductAfterShipFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictDownpaymentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "copyNonServiceProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "copyServiceProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "copyAgreementProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "printLogoFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "readReceiptFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "deliveryReceiptFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "attachXmlInvoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "disableRoutingEmailFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "emailTemplate": {
+      "$ref": "#/components/schemas/EmailTemplateReference"
+    },
+    "localizedCountry": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "businessNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "customLabel": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "customText": {
+      "type": "string",
+      "description": " Max length: 500;"
+    },
+    "companyCode": {
+      "type": "string",
+      "description": " Max length: 250;"
+    },
+    "excludeAvalaraFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "connectWiseId": {
+      "type": "string"
+    }
+  }
+}

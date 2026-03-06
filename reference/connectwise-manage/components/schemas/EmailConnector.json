@@ -1,0 +1,128 @@
+{
+  "required": [
+    "serviceBoard",
+    "defaultCompany",
+    "emailErrorsTo"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "emailServerType": {
+      "enum": [
+        "IMAP",
+        "Office365",
+        "Google",
+        "Asio365"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "imapSetup": {
+      "$ref": "#/components/schemas/ImapSetupReference"
+    },
+    "office365EmailSetup": {
+      "$ref": "#/components/schemas/Office365EmailSetupReference"
+    },
+    "asio365EmailSetup": {
+      "$ref": "#/components/schemas/Office365EmailSetupReference"
+    },
+    "googleEmailSetup": {
+      "$ref": "#/components/schemas/GoogleEmailSetupReference"
+    },
+    "serviceBoard": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "defaultCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "defaultMember": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "emailNotifyFrom": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "bccEmailTo": {
+      "type": "string",
+      "description": " Max length: 250;"
+    },
+    "emailErrorsTo": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "setEmailToDefaultContactFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "noResponseFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "neverRespondFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "discardDuplicatesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "postRepliesToTicketFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "createContactFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "responseEmailForNew": {
+      "type": "string"
+    },
+    "responseEmailForExisting": {
+      "type": "string"
+    },
+    "sourceOverride": {
+      "$ref": "#/components/schemas/ServiceSourceReference"
+    },
+    "priorityOverride": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "typeOverride": {
+      "$ref": "#/components/schemas/ServiceTypeReference"
+    },
+    "subTypeOverride": {
+      "$ref": "#/components/schemas/ServiceSubTypeReference"
+    },
+    "itemOverride": {
+      "$ref": "#/components/schemas/ServiceItemReference"
+    },
+    "statusOverride": {
+      "$ref": "#/components/schemas/ServiceStatusReference"
+    },
+    "addCcFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inboundTicketMailboxId": {
+      "type": "string"
+    },
+    "useEmailMessageIdFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

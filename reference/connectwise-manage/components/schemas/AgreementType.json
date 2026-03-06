@@ -1,0 +1,331 @@
+{
+  "required": [
+    "name",
+    "employeeCompRate",
+    "employeeCompNotExceed",
+    "invoicingCycle",
+    "billTime",
+    "billExpenses",
+    "billProducts"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "prefixSuffixOption": {
+      "enum": [
+        "Prefix",
+        "Suffix"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "prePaymentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "invoicePreSuffix": {
+      "type": "string",
+      "description": " Max length: 5;"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "restrictLocationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictDepartmentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "sla": {
+      "$ref": "#/components/schemas/SLAReference"
+    },
+    "applicationUnits": {
+      "enum": [
+        "Amount",
+        "Hours",
+        "Incidents"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "applicationLimit": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "applicationCycle": {
+      "enum": [
+        "Contract2Weeks",
+        "Contract4Weeks",
+        "ContractYear",
+        "CalendarMonth",
+        "CalendarQuarter",
+        "CalendarWeek",
+        "ContractQuarter",
+        "CalendarYear"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "applicationUnlimitedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "oneTimeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "coverAgreementTimeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "coverAgreementProductFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "coverAgreementExpenseFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "coverSalesTaxFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "carryOverUnusedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "allowOverrunsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expiredDays": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "limit": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "expireWhenZero": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "chargeToFirmFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "employeeCompRate": {
+      "enum": [
+        "Actual",
+        "Hourly"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "employeeCompNotExceed": {
+      "enum": [
+        "Billing",
+        "Amount",
+        "Percent"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "compHourlyRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "compLimitAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "billingCycle": {
+      "$ref": "#/components/schemas/BillingCycleReference"
+    },
+    "billOneTimeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billingTerms": {
+      "$ref": "#/components/schemas/BillingTermsReference"
+    },
+    "invoicingCycle": {
+      "enum": [
+        "ContractYear",
+        "CalendarYear"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "taxableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictDownPaymentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "invoiceDescription": {
+      "type": "string",
+      "description": " Max length: 4000;"
+    },
+    "topCommentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "bottomCommentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "workRole": {
+      "$ref": "#/components/schemas/WorkRoleReference"
+    },
+    "workType": {
+      "$ref": "#/components/schemas/WorkTypeReference"
+    },
+    "projectType": {
+      "$ref": "#/components/schemas/ProjectTypeReference"
+    },
+    "invoiceTemplate": {
+      "$ref": "#/components/schemas/InvoiceTemplateReference"
+    },
+    "billTime": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billExpenses": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billProducts": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billableTimeInvoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billableExpenseInvoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billableProductInvoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "copyWorkRolesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "copyWorkTypesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "exclusionWorkRoleIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "addAllWorkRoleExclusions": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "removeAllWorkRoleExclusions": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "exclusionWorkTypeIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "addAllWorkTypeExclusions": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "removeAllWorkTypeExclusions": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "integrationXRef": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "prorateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "emailTemplate": {
+      "$ref": "#/components/schemas/EmailTemplateReference"
+    },
+    "autoInvoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "invoiceProratedAdditionsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "connectWiseId": {
+      "type": "string"
+    }
+  }
+}

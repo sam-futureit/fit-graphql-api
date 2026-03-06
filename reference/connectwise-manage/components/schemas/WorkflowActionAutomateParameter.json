@@ -1,0 +1,36 @@
+{
+  "required": [
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    },
+    "connectWiseID": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "description": "WF_NotifyActions_RecID",
+      "format": "int32",
+      "nullable": true
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

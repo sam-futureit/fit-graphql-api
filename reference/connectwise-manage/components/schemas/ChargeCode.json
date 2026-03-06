@@ -1,0 +1,71 @@
+{
+  "required": [
+    "name",
+    "company"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "billTime": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "expenseEntryFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "allowAllExpenseTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeEntryFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "workType": {
+      "$ref": "#/components/schemas/WorkTypeReference"
+    },
+    "workRole": {
+      "$ref": "#/components/schemas/WorkRoleReference"
+    },
+    "integrationXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "expenseTypeIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

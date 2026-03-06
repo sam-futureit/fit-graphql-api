@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "column_definitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": {
+          "$ref": "#/components/schemas/ReportColumnDefinition"
+        }
+      }
+    },
+    "row_values": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}

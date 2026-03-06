@@ -1,0 +1,83 @@
+{
+  "required": [
+    "name",
+    "teamLeader"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "teamLeader": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "members": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "notifyOnTicketDelete": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "defaultRoundRobinFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "roundRobinFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "boardId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "businessUnitId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "connectWiseId": {
+      "type": "string"
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "grandParentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "grandParentConnectWiseId": {
+      "type": "string"
+    }
+  }
+}

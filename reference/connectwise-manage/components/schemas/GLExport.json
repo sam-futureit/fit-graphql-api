@@ -1,0 +1,56 @@
+{
+  "type": "object",
+  "properties": {
+    "exportSettings": {
+      "$ref": "#/components/schemas/GLExportSettings"
+    },
+    "vendors": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportVendor"
+      }
+    },
+    "customers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportCustomer"
+      }
+    },
+    "transactions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportTransaction"
+      }
+    },
+    "expenses": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportExpense"
+      }
+    },
+    "expenseBills": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportExpenseBill"
+      }
+    },
+    "purchaseTransactions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportPurchaseTransaction"
+      }
+    },
+    "adjustmentTransactions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportAdjustmentTransaction"
+      }
+    },
+    "inventoryTransfers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportInventoryTransfer"
+      }
+    }
+  }
+}

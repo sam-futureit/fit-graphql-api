@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "memberId": {
+      "type": "string"
+    },
+    "office365Id": {
+      "type": "string"
+    },
+    "mapiName": {
+      "type": "string"
+    },
+    "calendarSyncIntegrationFlag": {
+      "type": "boolean",
+      "nullable": true
+    }
+  }
+}

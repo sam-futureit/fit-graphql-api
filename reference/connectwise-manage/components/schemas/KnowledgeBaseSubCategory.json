@@ -1,0 +1,32 @@
+{
+  "required": [
+    "name",
+    "category"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "category": {
+      "$ref": "#/components/schemas/KBCategoryReference"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

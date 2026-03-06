@@ -1,0 +1,40 @@
+{
+  "required": [
+    "id"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "subTypeAssociationIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      },
+      "description": "If addAllSubTypesFlag and removeAllSubTypesFlag are both false, this field is required."
+    },
+    "addAllSubTypesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "removeAllSubTypesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "item": {
+      "$ref": "#/components/schemas/ServiceItemReference"
+    },
+    "board": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

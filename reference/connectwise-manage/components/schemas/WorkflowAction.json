@@ -1,0 +1,180 @@
+{
+  "required": [
+    "notifyType"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "notifyType": {
+      "$ref": "#/components/schemas/NotifyTypeReference"
+    },
+    "notifyWho": {
+      "$ref": "#/components/schemas/NotificationRecipientReference"
+    },
+    "specificMemberTo": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "emailRecipient": {
+      "type": "string",
+      "description": "Required when notifyWho is set to: \"Email Address\" Max length: 250;"
+    },
+    "notifyFrom": {
+      "$ref": "#/components/schemas/NotificationRecipientReference"
+    },
+    "specificMemberFrom": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "emailFrom": {
+      "type": "string",
+      "description": "Required when notifyFrom is set to: \"Email Address\" Max length: 250;"
+    },
+    "ccContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "bccContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "subject": {
+      "type": "string",
+      "description": "Required when notifyType is set to: \"Create Activity\", \"Send Email\", \"Assign Resource\" Max length: 100;"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "activityStatus": {
+      "$ref": "#/components/schemas/ActivityStatusReference"
+    },
+    "activityType": {
+      "$ref": "#/components/schemas/ActivityTypeReference"
+    },
+    "attachedTrack": {
+      "$ref": "#/components/schemas/TrackReference"
+    },
+    "daysToExecute": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "board": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "boardStatus": {
+      "$ref": "#/components/schemas/ServiceStatusReference"
+    },
+    "serviceType": {
+      "$ref": "#/components/schemas/ServiceTypeReference"
+    },
+    "serviceSubType": {
+      "$ref": "#/components/schemas/ServiceSubTypeReference"
+    },
+    "serviceItem": {
+      "$ref": "#/components/schemas/ServiceItemReference"
+    },
+    "group": {
+      "$ref": "#/components/schemas/GroupReference"
+    },
+    "serviceTemplate": {
+      "$ref": "#/components/schemas/ServiceTemplateReference"
+    },
+    "invoiceMinDays": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "automateScript": {
+      "$ref": "#/components/schemas/AutomateScriptReference"
+    },
+    "scriptSuccessStatus": {
+      "$ref": "#/components/schemas/ServiceStatusReference"
+    },
+    "scriptFailStatus": {
+      "$ref": "#/components/schemas/ServiceStatusReference"
+    },
+    "detailNotesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "internalNotesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "auditNotesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "servicePriority": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "updateOwnerFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "salesOrderStatus": {
+      "$ref": "#/components/schemas/OrderStatusReference"
+    },
+    "projectStatus": {
+      "$ref": "#/components/schemas/ProjectStatusReference"
+    },
+    "companyStatus": {
+      "$ref": "#/components/schemas/CompanyStatusReference"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "serviceSurvey": {
+      "$ref": "#/components/schemas/ServiceSurveyReference"
+    },
+    "specificTeamTo": {
+      "$ref": "#/components/schemas/GenericBoardTeamReference"
+    },
+    "attachConfigurationsFor": {
+      "enum": [
+        "Company",
+        "Contact"
+      ],
+      "type": "string",
+      "description": "Required when notifyType is set to: \"Attach Configuration\"",
+      "nullable": true
+    },
+    "configurationType": {
+      "$ref": "#/components/schemas/ConfigurationTypeReference"
+    },
+    "configurationStatus": {
+      "$ref": "#/components/schemas/ConfigurationStatusReference"
+    },
+    "connectWiseID": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "description": "WF_NotifyEvents_RecID",
+      "format": "int32",
+      "nullable": true
+    },
+    "grandParentId": {
+      "type": "integer",
+      "description": "WF_NotifyHeader_RecID",
+      "format": "int32",
+      "nullable": true
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "grandParentConnectWiseId": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "type": "object",
+  "properties": {
+    "billingCycle": {
+      "$ref": "#/components/schemas/GenericNameIdDTO"
+    },
+    "cycleBase": {
+      "$ref": "#/components/schemas/GenericNameIdDTO"
+    },
+    "aGRAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "taxable": {
+      "type": "boolean"
+    },
+    "childrenAmount": {
+      "type": "number",
+      "format": "double"
+    },
+    "additionsAmount": {
+      "type": "number",
+      "format": "double"
+    },
+    "totalAmount": {
+      "type": "number",
+      "format": "double"
+    },
+    "aGRProrate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "billStartDate": {
+      "type": "string"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/GenericNameIdDTO"
+    },
+    "terms": {
+      "$ref": "#/components/schemas/GenericNameIdDTO"
+    },
+    "prorateFlag": {
+      "type": "boolean"
+    },
+    "invoiceProratedAdditionsFlag": {
+      "type": "boolean"
+    },
+    "restrictDownpayment": {
+      "type": "boolean"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/GenericNameIdDTO"
+    },
+    "autoInvoiceFlag": {
+      "type": "boolean"
+    },
+    "userDefinedFieldValues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/UserDefinedFieldValueModel"
+      }
+    }
+  }
+}

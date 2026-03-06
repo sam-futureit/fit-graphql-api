@@ -1,0 +1,197 @@
+{
+  "required": [
+    "onlyDisplay"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "portalConfig": {
+      "$ref": "#/components/schemas/PortalConfigurationReference"
+    },
+    "projectNameFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "statusFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectManagerFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billingMethodFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "contactFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "estimatedStartFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "estimatedEndFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "descriptionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "lastUpdatedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "onlyDisplay": {
+      "enum": [
+        "DoNotDisplay",
+        "Closed30Days",
+        "Closed60Days",
+        "Closed90Days",
+        "Closed120Days",
+        "AllClosed"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "timeMaterialBudgetHrsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeMaterialScheduledStartFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeMaterialScheduledFinishFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeMaterialScheduledHrsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeMaterialActualStartFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeMaterialActualFinishFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeMaterialActualHrsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeMaterialBillFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeMaterialStatusFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeMaterialAssignedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "fixedFeeBudgetHrsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "fixedFeeScheduledStartFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "fixedFeeScheduledFinishFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "fixedFeeScheduledHrsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "fixedFeeActualStartFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "fixedFeeActualFinishFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "fixedFeeActualHrsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "fixedFeeBillFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "fixedFeeStatusFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "fixedFeeAssignedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectIssueBudgetHrsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectIssueScheduledStartFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectIssueScheduledFinishFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectIssueScheduledHrsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectIssueActualStartFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectIssueActualFinishFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectIssueActualHrsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectIssueBillFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectIssueStatusFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectIssueAssignedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectDetailTotalHoursFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "userPrincipalName": {
+      "type": "string"
+    },
+    "displayName": {
+      "type": "string"
+    },
+    "contactRecId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "tenantId": {
+      "type": "string"
+    },
+    "m365ContactId": {
+      "type": "string"
+    },
+    "department": {
+      "type": "string"
+    },
+    "employeeType": {
+      "type": "string"
+    },
+    "managerId": {
+      "type": "string"
+    },
+    "proxyAddresses": {
+      "type": "string"
+    },
+    "proxyAddressesPlain": {
+      "type": "string"
+    },
+    "groups": {
+      "type": "string"
+    },
+    "directoryRoles": {
+      "type": "string"
+    },
+    "assignedLicenses": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "accountManagerRole": {
+      "$ref": "#/components/schemas/TeamRoleReference"
+    },
+    "technicalContactRole": {
+      "$ref": "#/components/schemas/TeamRoleReference"
+    },
+    "salesRepRole": {
+      "$ref": "#/components/schemas/TeamRoleReference"
+    },
+    "field1Caption": {
+      "type": "string"
+    },
+    "field2Caption": {
+      "type": "string"
+    },
+    "field3Caption": {
+      "type": "string"
+    },
+    "field4Caption": {
+      "type": "string"
+    },
+    "field5Caption": {
+      "type": "string"
+    },
+    "field6Caption": {
+      "type": "string"
+    },
+    "field7Caption": {
+      "type": "string"
+    },
+    "field8Caption": {
+      "type": "string"
+    },
+    "field9Caption": {
+      "type": "string"
+    },
+    "field10Caption": {
+      "type": "string"
+    },
+    "primaryRepCaption": {
+      "type": "string"
+    },
+    "secondaryRepCaption": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

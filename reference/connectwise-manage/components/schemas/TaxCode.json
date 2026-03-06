@@ -1,0 +1,440 @@
+{
+  "required": [
+    "identifier",
+    "description",
+    "invoiceCaption",
+    "effectiveDate"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "identifier": {
+      "type": "string",
+      "description": " Max length: 8;"
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "invoiceCaption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "country": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "effectiveDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "displayOnInvoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "canadaCalculateGSTFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "cancelDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "levelOneRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelOneRateType": {
+      "enum": [
+        "Amount",
+        "Percent"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "levelOneTaxableMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelOneCaption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "levelOneTaxCodeXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "levelOneAgencyXref": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "levelOneServicesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelOneExpensesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelOneProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelOneApplySingleUnitFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelOneApplySingleUnitMin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelOneApplySingleUnitMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelTwoRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelTwoRateType": {
+      "enum": [
+        "Amount",
+        "Percent"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "levelTwoTaxableMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelTwoCaption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "levelTwoTaxCodeXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "levelTwoAgencyXref": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "levelTwoServicesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelTwoExpensesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelTwoProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelTwoApplySingleUnitFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelTwoApplySingleUnitMin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelTwoApplySingleUnitMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelThreeRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelThreeRateType": {
+      "enum": [
+        "Amount",
+        "Percent"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "levelThreeTaxableMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelThreeCaption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "levelThreeTaxCodeXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "levelThreeAgencyXref": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "levelThreeServicesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelThreeExpensesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelThreeProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelThreeApplySingleUnitFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelThreeApplySingleUnitMin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelThreeApplySingleUnitMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelFourRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelFourRateType": {
+      "enum": [
+        "Amount",
+        "Percent"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "levelFourTaxableMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelFourCaption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "levelFourTaxCodeXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "levelFourAgencyXref": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "levelFourServicesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelFourExpensesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelFourProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelFourApplySingleUnitFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelFourApplySingleUnitMin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelFourApplySingleUnitMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelFiveRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelFiveRateType": {
+      "enum": [
+        "Amount",
+        "Percent"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "levelFiveTaxableMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelFiveCaption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "levelFiveTaxCodeXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "levelFiveAgencyXref": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "levelFiveServicesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelFiveExpensesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelFiveProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelFiveApplySingleUnitFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelFiveApplySingleUnitMin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelFiveApplySingleUnitMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelSixRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelSixRateType": {
+      "enum": [
+        "Amount",
+        "Percent"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "levelSixTaxableMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelSixCaption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "levelSixTaxCodeXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "levelSixAgencyXref": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "levelSixServicesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelSixExpensesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelSixProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelSixApplySingleUnitFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelSixApplySingleUnitMin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelSixApplySingleUnitMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "workRoleIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      },
+      "description": "Array of work role exemptions for the tax code."
+    },
+    "addAllWorkRoles": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "removeAllWorkRoles": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseTypeIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      },
+      "description": "Array of expense type exemptions for the tax code."
+    },
+    "addAllExpenseTypes": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "removeAllExpenseTypes": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "productTypeIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      },
+      "description": "Array of product type exemptions for the tax code."
+    },
+    "addAllProductTypes": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "removeAllProductTypes": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

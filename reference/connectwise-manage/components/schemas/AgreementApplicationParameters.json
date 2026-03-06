@@ -1,0 +1,64 @@
+{
+  "type": "object",
+  "properties": {
+    "applicationUnit": {
+      "$ref": "#/components/schemas/AgreementApplicationUnit"
+    },
+    "applicationLimit": {
+      "$ref": "#/components/schemas/AgreementApplicationLimit"
+    },
+    "applicationLimitAmount": {
+      "type": "number",
+      "format": "double"
+    },
+    "availablePer": {
+      "$ref": "#/components/schemas/AgreementApplicationAviablePer"
+    },
+    "coversTimeFlag": {
+      "type": "boolean"
+    },
+    "coversExpensesFlag": {
+      "type": "boolean"
+    },
+    "coversProductsFlag": {
+      "type": "boolean"
+    },
+    "coversTaxFlag": {
+      "type": "boolean"
+    },
+    "carryoverUnusedFlag": {
+      "type": "boolean"
+    },
+    "carryOverDays": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "allowOverrunsFlag": {
+      "type": "boolean"
+    },
+    "overrunLimit": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "agreementExpiresFlag": {
+      "type": "boolean"
+    },
+    "chargeAdjustmentsFlag": {
+      "type": "boolean"
+    },
+    "prepayFlag": {
+      "type": "boolean"
+    },
+    "agrBillingCycle": {
+      "$ref": "#/components/schemas/AgreementApplicationBillingCycle"
+    },
+    "userDefinedFieldValues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/UserDefinedFieldValueModel"
+      }
+    }
+  }
+}

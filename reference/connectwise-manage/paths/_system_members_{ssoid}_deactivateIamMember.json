@@ -1,0 +1,34 @@
+{
+  "post": {
+    "tags": [
+      "Members"
+    ],
+    "summary": "Delete Member Via IAM",
+    "operationId": "postSystemMembersBySsoidDeactivateIamMember",
+    "parameters": [
+      {
+        "name": "ssoid",
+        "in": "path",
+        "description": "ssoId",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "No Content"
+      }
+    }
+  }
+}

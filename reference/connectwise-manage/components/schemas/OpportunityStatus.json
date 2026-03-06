@@ -1,0 +1,49 @@
+{
+  "required": [
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "wonFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "lostFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "closedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "enteredBy": {
+      "type": "string"
+    },
+    "dateEntered": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

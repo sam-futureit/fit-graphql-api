@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "hasOptionsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "hasOperatorFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "customField": {
+      "$ref": "#/components/schemas/UserDefinedFieldReference"
+    },
+    "expectedType": {
+      "type": "string"
+    },
+    "connectWiseID": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

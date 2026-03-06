@@ -1,0 +1,161 @@
+{
+  "required": [
+    "product",
+    "billCustomer"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "product": {
+      "$ref": "#/components/schemas/IvItemReference"
+    },
+    "quantity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "lessIncluded": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "unitPrice": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "unitCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "billCustomer": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "effectiveDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "cancelledDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "taxableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serialNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "invoiceDescription": {
+      "type": "string",
+      "description": " Max length: 6000;"
+    },
+    "purchaseItemFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "specialOrderFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "agreementId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "description": {
+      "type": "string"
+    },
+    "billedQuantity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "uom": {
+      "type": "string"
+    },
+    "extPrice": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "extCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "sequenceNumber": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "margin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "prorateCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "proratePrice": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "extendedProrateCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "extendedProratePrice": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "prorateCurrentPeriodFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "opportunity": {
+      "$ref": "#/components/schemas/OpportunityReference"
+    },
+    "agreementStatus": {
+      "enum": [
+        "Active",
+        "Cancelled",
+        "Expired",
+        "Inactive"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "invoiceGrouping": {
+      "$ref": "#/components/schemas/InvoiceGroupingReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

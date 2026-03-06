@@ -1,0 +1,106 @@
+{
+  "required": [
+    "accountManagerRole",
+    "technicalContactRole",
+    "salesRepRole"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "companyListCount": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "lockProbabilityFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "accountManagerRole": {
+      "$ref": "#/components/schemas/TeamRoleReference"
+    },
+    "technicalContactRole": {
+      "$ref": "#/components/schemas/TeamRoleReference"
+    },
+    "salesRepRole": {
+      "$ref": "#/components/schemas/TeamRoleReference"
+    },
+    "companyIdGenerationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "excludeSpacesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "field1Caption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "field2Caption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "field3Caption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "field4Caption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "field5Caption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "field6Caption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "field7Caption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "field8Caption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "field9Caption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "field10Caption": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "primaryRepCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "secondaryRepCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "other1Caption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "other2Caption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "defaultYear": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

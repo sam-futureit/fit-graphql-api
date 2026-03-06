@@ -1,0 +1,36 @@
+{
+  "required": [
+    "salesOrder"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "purchaseOrderNumber": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "salesOrder": {
+      "$ref": "#/components/schemas/SalesOrderReference"
+    },
+    "billStatus": {
+      "type": "string"
+    },
+    "quantity": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "quantityCancelled": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

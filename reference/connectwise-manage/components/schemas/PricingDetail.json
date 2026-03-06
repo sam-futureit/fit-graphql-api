@@ -1,0 +1,38 @@
+{
+  "required": [
+    "startDate"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "product": {
+      "$ref": "#/components/schemas/CatalogItemReference"
+    },
+    "category": {
+      "$ref": "#/components/schemas/ProductCategoryReference"
+    },
+    "subCategory": {
+      "$ref": "#/components/schemas/ProductSubCategoryReference"
+    },
+    "startDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "endDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "noEndDate": {
+      "type": "boolean"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

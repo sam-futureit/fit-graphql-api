@@ -1,0 +1,61 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "ticketId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "text": {
+      "type": "string"
+    },
+    "detailDescriptionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "internalAnalysisFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "resolutionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "issueFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "contact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "customerUpdatedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "processNotifications": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "internalFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "externalFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

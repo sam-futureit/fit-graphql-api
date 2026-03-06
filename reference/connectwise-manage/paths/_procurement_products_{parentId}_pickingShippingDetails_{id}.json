@@ -1,0 +1,299 @@
+{
+  "get": {
+    "tags": [
+      "ProductPickingShippingDetails"
+    ],
+    "summary": "Get List of ProductPickingShippingDetail",
+    "operationId": "getProcurementProductsByParentIdPickingShippingDetailsById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "pickingShippingDetailId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "productId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "conditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "childConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "customFieldConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "orderBy",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "fields",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "page",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageSize",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageId",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "List of ProductPickingShippingDetail",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/ProductPickingShippingDetail"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "delete": {
+    "tags": [
+      "ProductPickingShippingDetails"
+    ],
+    "summary": "Delete ProductPickingShippingDetail",
+    "operationId": "deleteProcurementProductsByParentIdPickingShippingDetailsById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "pickingShippingDetailId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "productId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "No Content"
+      }
+    }
+  },
+  "put": {
+    "tags": [
+      "ProductPickingShippingDetails"
+    ],
+    "summary": "Put List of ProductPickingShippingDetail",
+    "operationId": "putProcurementProductsByParentIdPickingShippingDetailsById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "pickingShippingDetailId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "productId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "productPickingShippingDetails",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/ProductPickingShippingDetail"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "List of ProductPickingShippingDetail",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/ProductPickingShippingDetail"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "patch": {
+    "tags": [
+      "ProductPickingShippingDetails"
+    ],
+    "summary": "Patch List of ProductPickingShippingDetail",
+    "operationId": "patchProcurementProductsByParentIdPickingShippingDetailsById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "pickingShippingDetailId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "productId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "List of PatchOperation",
+      "content": {
+        "application/json": {
+          "schema": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PatchOperation"
+            }
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "List of ProductPickingShippingDetail",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/ProductPickingShippingDetail"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "required": [
+    "url",
+    "objectId",
+    "type",
+    "level"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "url": {
+      "type": "string",
+      "description": " Required Reference"
+    },
+    "objectId": {
+      "type": "integer",
+      "description": " Required Reference",
+      "format": "int32",
+      "nullable": true
+    },
+    "type": {
+      "type": "string",
+      "description": " Required Reference"
+    },
+    "level": {
+      "type": "string",
+      "description": " Required Reference"
+    },
+    "memberId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "payloadVersion": {
+      "type": "string"
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "isSoapCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "isSelfSuppressedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "connectWiseID": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

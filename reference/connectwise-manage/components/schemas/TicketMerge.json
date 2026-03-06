@@ -1,0 +1,19 @@
+{
+  "required": [
+    "mergeTicketIds",
+    "status"
+  ],
+  "type": "object",
+  "properties": {
+    "mergeTicketIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "status": {
+      "$ref": "#/components/schemas/ServiceStatusReference"
+    }
+  }
+}

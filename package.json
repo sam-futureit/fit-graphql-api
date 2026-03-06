@@ -1,0 +1,41 @@
+{
+  "name": "fit-graphql-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-tenant GraphQL gateway aggregating ConnectWise, Huntress, CIPP, and MS Graph via Azure Functions",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "build:mesh": "graphql-mesh build",
+    "start": "func start",
+    "dev": "npm-run-all --parallel dev:*",
+    "dev:tsc": "tsc --watch --preserveWatchOutput",
+    "dev:func": "func start --verbose",
+    "prestart": "npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.5.0",
+    "@envelop/response-cache": "^6.2.0",
+    "@graphql-mesh/cli": "^0.100.0",
+    "@graphql-mesh/openapi": "^0.109.0",
+    "@graphql-mesh/transform-filter-schema": "^0.104.0",
+    "@pothos/core": "^4.3.0",
+    "@pothos/plugin-scope-auth": "^4.1.0",
+    "@whatwg-node/server": "^0.9.0",
+    "graphql": "^16.9.0",
+    "graphql-yoga": "^5.10.0",
+    "jose": "^5.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "npm-run-all": "^4.1.5",
+    "typescript": "^5.6.0",
+    "vitest": "^4.0.18"
+  }
+}

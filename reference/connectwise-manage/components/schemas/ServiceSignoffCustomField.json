@@ -1,0 +1,45 @@
+{
+  "required": [
+    "sequenceNumber",
+    "displaySection",
+    "userDefinedField"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "sequenceNumber": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "displaySection": {
+      "enum": [
+        "CustomerInformation",
+        "Detail",
+        "Expenses",
+        "Configurations",
+        "AdditionalSignOffFields",
+        "InternalNotes",
+        "Time",
+        "Products",
+        "Resolution",
+        "Summary",
+        "Tasks"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "userDefinedField": {
+      "$ref": "#/components/schemas/UserDefinedFieldReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

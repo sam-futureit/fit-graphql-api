@@ -1,0 +1,62 @@
+{
+  "post": {
+    "tags": [
+      "M365ContactSyncMonitorings"
+    ],
+    "summary": "Create Async",
+    "operationId": "postSystemContactsyncMonitoring",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "201": {
+        "description": "M365ContactSyncMonitoring",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/M365ContactSyncMonitoring"
+            }
+          }
+        }
+      }
+    }
+  },
+  "patch": {
+    "tags": [
+      "M365ContactSyncMonitorings"
+    ],
+    "summary": "Update Async",
+    "operationId": "patchSystemContactsyncMonitoring",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "201": {
+        "description": "M365ContactSyncMonitoring",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/M365ContactSyncMonitoring"
+            }
+          }
+        }
+      }
+    }
+  }
+}

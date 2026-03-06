@@ -1,0 +1,325 @@
+{
+  "required": [
+    "type",
+    "company"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "invoiceNumber": {
+      "type": "string",
+      "description": " Max length: 15; Required On Updates;"
+    },
+    "type": {
+      "enum": [
+        "Agreement",
+        "CreditMemo",
+        "DownPayment",
+        "Miscellaneous",
+        "Progress",
+        "Standard"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "status": {
+      "$ref": "#/components/schemas/BillingStatusReference"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "billToCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "shipToCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "applyToType": {
+      "enum": [
+        "All",
+        "Agreement",
+        "Project",
+        "ProjectPhase",
+        "SalesOrder",
+        "Ticket"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "applyToId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "attention": {
+      "type": "string",
+      "description": " Max length: 60;"
+    },
+    "shipToAttention": {
+      "type": "string",
+      "description": " Max length: 60;"
+    },
+    "billingSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "billingSiteAddressLine1": {
+      "type": "string"
+    },
+    "billingSiteAddressLine2": {
+      "type": "string"
+    },
+    "billingSiteCity": {
+      "type": "string"
+    },
+    "billingSiteState": {
+      "type": "string"
+    },
+    "billingSiteZip": {
+      "type": "string"
+    },
+    "billingSiteCountry": {
+      "type": "string"
+    },
+    "shippingSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "shippingSiteAddressLine1": {
+      "type": "string"
+    },
+    "shippingSiteAddressLine2": {
+      "type": "string"
+    },
+    "shippingSiteCity": {
+      "type": "string"
+    },
+    "shippingSiteState": {
+      "type": "string"
+    },
+    "shippingSiteZip": {
+      "type": "string"
+    },
+    "shippingSiteCountry": {
+      "type": "string"
+    },
+    "billingTerms": {
+      "$ref": "#/components/schemas/BillingTermsReference"
+    },
+    "reference": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "customerPO": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "templateSetupId": {
+      "type": "integer",
+      "description": "Can be obtained via InvoiceTemplate report.",
+      "format": "int32",
+      "nullable": true
+    },
+    "invoiceTemplate": {
+      "$ref": "#/components/schemas/InvoiceTemplateDetailReference"
+    },
+    "emailTemplateId": {
+      "type": "integer",
+      "description": "Can be obtained via InvoiceEmailTemplate report.",
+      "format": "int32",
+      "nullable": true
+    },
+    "addToBatchEmailList": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "restrictDownpaymentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "locationId": {
+      "type": "integer",
+      "description": " Required On Updates;",
+      "format": "int32",
+      "nullable": true
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "departmentId": {
+      "type": "integer",
+      "description": "departmentId is only required for special invoices.",
+      "format": "int32",
+      "nullable": true
+    },
+    "department": {
+      "$ref": "#/components/schemas/BillingUnitReference"
+    },
+    "territoryId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "territory": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "topComment": {
+      "type": "string"
+    },
+    "bottomComment": {
+      "type": "string"
+    },
+    "taxableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "internalNotes": {
+      "type": "string"
+    },
+    "downpaymentPreviouslyTaxedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceTotal": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "overrideDownPaymentAmountFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "dueDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expenseTotal": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "productTotal": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "previousProgressApplied": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "serviceAdjustmentAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "agreementAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "downpaymentApplied": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "subtotal": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "total": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "remainingDownpayment": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "salesTax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "adjustmentReason": {
+      "type": "string"
+    },
+    "adjustedBy": {
+      "type": "string"
+    },
+    "closedBy": {
+      "type": "string"
+    },
+    "payments": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "credits": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "balance": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "specialInvoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billingSetupReference": {
+      "$ref": "#/components/schemas/BillingSetupReference"
+    },
+    "ticket": {
+      "$ref": "#/components/schemas/TicketReference"
+    },
+    "project": {
+      "$ref": "#/components/schemas/ProjectReference"
+    },
+    "phase": {
+      "$ref": "#/components/schemas/ProjectPhaseReference"
+    },
+    "salesOrder": {
+      "$ref": "#/components/schemas/SalesOrderReference"
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "glBatch": {
+      "$ref": "#/components/schemas/BatchReference"
+    },
+    "unbatchedBatch": {
+      "$ref": "#/components/schemas/BatchReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

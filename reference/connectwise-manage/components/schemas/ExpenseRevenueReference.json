@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "revenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "cost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "margin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "percentage": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "properties": {
+    "salesOrderId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string"
+    },
+    "includeAllNotesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeAllDocumentsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeAllProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeNoteIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "includeDocumentIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "includeProductIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    }
+  }
+}

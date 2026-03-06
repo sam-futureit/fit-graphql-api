@@ -1,0 +1,162 @@
+{
+  "required": [
+    "member",
+    "location"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "forecastYear": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "category": {
+      "$ref": "#/components/schemas/ProductCategoryReference"
+    },
+    "subCategory": {
+      "$ref": "#/components/schemas/ProductSubCategoryReference"
+    },
+    "januaryRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "januaryMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "februaryRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "februaryMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "marchRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "marchMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "aprilRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "aprilMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "mayRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "mayMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "juneRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "juneMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "julyRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "julyMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "augustRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "augustMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "septemberRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "septemberMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "octoberRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "octoberMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "novemberRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "novemberMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "decemberRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "decemberMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

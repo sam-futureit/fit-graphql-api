@@ -1,0 +1,158 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "documentDate": {
+      "type": "string"
+    },
+    "documentNumber": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "memo": {
+      "type": "string"
+    },
+    "apAccountNumber": {
+      "type": "string"
+    },
+    "purchaseDate": {
+      "type": "string"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "companyType": {
+      "$ref": "#/components/schemas/CompanyTypeReference"
+    },
+    "contact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "site": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "purchaseClass": {
+      "type": "string"
+    },
+    "freightAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "freightPackingSlip": {
+      "type": "string"
+    },
+    "packingSlip": {
+      "type": "string"
+    },
+    "dropshipFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "total": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "billingTerms": {
+      "$ref": "#/components/schemas/BillingTermsReference"
+    },
+    "billingTermsXref": {
+      "type": "string"
+    },
+    "dueDays": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "vendorNumber": {
+      "type": "string"
+    },
+    "vendorAccountNumber": {
+      "type": "string"
+    },
+    "vendorInvoiceDate": {
+      "type": "string"
+    },
+    "vendorInvoiceNumber": {
+      "type": "string"
+    },
+    "taxAgencyXref": {
+      "type": "string"
+    },
+    "stateTaxXref": {
+      "type": "string"
+    },
+    "countyTaxXref": {
+      "type": "string"
+    },
+    "cityTaxXref": {
+      "type": "string"
+    },
+    "shipToCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "shipToCompanyAccountNumber": {
+      "type": "string"
+    },
+    "shipToCompanyType": {
+      "$ref": "#/components/schemas/CompanyTypeReference"
+    },
+    "shipToContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "shipToSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "shipToTaxGroup": {
+      "type": "string"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "taxGroupRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "useAvalaraTaxFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "purchaseHeaderTaxGroup": {
+      "type": "string"
+    },
+    "purchaseHeaderTaxableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "purchaseHeaderFreightTaxableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "taxLevels": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportPurchaseTransactionTaxLevel"
+      }
+    },
+    "purchaseDetail": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportPurchaseTransactionDetail"
+      }
+    },
+    "purchaseDetailTax": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportPurchaseTransactionDetailTax"
+      }
+    }
+  }
+}

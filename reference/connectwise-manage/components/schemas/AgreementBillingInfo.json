@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "agreementName": {
+      "type": "string"
+    },
+    "agreementType": {
+      "type": "string"
+    },
+    "agreementAmount": {
+      "type": "number",
+      "format": "double"
+    },
+    "agreementRecId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "parentRecId": {
+      "type": "integer",
+      "format": "int32"
+    }
+  }
+}

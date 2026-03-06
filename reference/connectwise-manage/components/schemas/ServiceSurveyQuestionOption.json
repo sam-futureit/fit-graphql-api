@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "properties": {
+    "includeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "caption": {
+      "type": "string"
+    },
+    "points": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    }
+  }
+}

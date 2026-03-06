@@ -1,0 +1,28 @@
+{
+  "required": [
+    "nextRunDate",
+    "daysInAdvance"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "nextRunDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "daysInAdvance": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

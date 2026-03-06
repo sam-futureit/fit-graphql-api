@@ -1,0 +1,36 @@
+{
+  "required": [
+    "name",
+    "linkText",
+    "url"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "enabledFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "linkText": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "url": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

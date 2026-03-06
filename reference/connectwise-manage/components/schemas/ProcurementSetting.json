@@ -1,0 +1,105 @@
+{
+  "required": [
+    "startingPurchaseOrderNum",
+    "costingMethod"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "startingPurchaseOrderNum": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "purchaseOrderPrefix": {
+      "type": "string",
+      "description": " Max length: 5;"
+    },
+    "purchaseOrderSuffix": {
+      "type": "string",
+      "description": " Max length: 5;"
+    },
+    "prefixSuffixType": {
+      "enum": [
+        "Prefix",
+        "Suffix"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "disableCostUpdatesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "disableNegativeInventoryFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "costingMethod": {
+      "enum": [
+        "FIFO",
+        "LIFO",
+        "AverageCosting"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "autoClosePurchaseOrderFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "autoClosePurchaseOrderItemFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "autoApprovePurchaseOrderFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "taxPurchaseOrderFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "taxFreightFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "useVendorTaxCodeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "numDecimalPlaces": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "disableAutoPickFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "defaultProductTaxableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "eoriNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "notificationForChangesInShippingInfoFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "shippingInfoNotificationEmail": {
+      "type": "string",
+      "description": " Max length: 250;"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "invoice": {
+      "$ref": "#/components/schemas/Invoice"
+    },
+    "invoiceTemplate": {
+      "$ref": "#/components/schemas/InvoiceTemplate"
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/ProductItem"
+      }
+    },
+    "bundledComponentsInfo": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/ProductComponent"
+      }
+    },
+    "expenses": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/ExpenseEntry"
+      }
+    },
+    "timeEntries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/TimeEntry"
+      }
+    },
+    "logo": {
+      "$ref": "#/components/schemas/DocumentInfo"
+    },
+    "billingSetup": {
+      "$ref": "#/components/schemas/BillingSetup"
+    },
+    "agreementBillingInfo": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/AgreementBillingInfo"
+      }
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

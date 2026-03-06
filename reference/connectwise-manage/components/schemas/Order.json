@@ -1,0 +1,169 @@
+{
+  "required": [
+    "company",
+    "status",
+    "salesRep"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "contact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "phoneExt": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "site": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "status": {
+      "$ref": "#/components/schemas/OrderStatusReference"
+    },
+    "opportunity": {
+      "$ref": "#/components/schemas/OpportunityReference"
+    },
+    "orderDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "dueDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "billingTerms": {
+      "$ref": "#/components/schemas/BillingTermsReference"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "poNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "salesRep": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "billClosedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billShippedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictDownpaymentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "description": {
+      "type": "string"
+    },
+    "topCommentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "bottomCommentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "shipToCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "shipToContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "shipToSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "billToCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "billToContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "billToSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "productIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "documentIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "invoiceIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "configIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "total": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "taxTotal": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "companyLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "subTotal": {
+      "type": "number",
+      "format": "double"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

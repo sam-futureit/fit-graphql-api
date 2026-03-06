@@ -1,0 +1,85 @@
+{
+  "required": [
+    "srNotify",
+    "scheduleSpan"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "srNotify": {
+      "enum": [
+        "All",
+        "NewAndClosedRequests",
+        "ClosedRequestsOnly",
+        "NewRequestsOnly",
+        "None"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "scheduleSpan": {
+      "enum": [
+        "Standard",
+        "OfficeHours",
+        "Overnight"
+      ],
+      "type": "string"
+    },
+    "hideDelimiterFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "allowCCFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "allowTOFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "headerColor": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "memberColor": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "contactColor": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "unknownColor": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "calendarSetup": {
+      "$ref": "#/components/schemas/CalendarSetupReference"
+    },
+    "headerColorDisableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "memberColorDisableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "contactColorDisableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "unknownColorDisableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

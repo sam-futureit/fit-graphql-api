@@ -1,0 +1,71 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "token": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "addressFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "agreementFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "companyFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "configFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "contactFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "invoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "purchaseOrderFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "purchaseOrderStatusFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "rmaFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "salesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "tracksFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "workflowFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "portalPasswordFlag": {
+      "type": "boolean",
+      "nullable": true
+    }
+  }
+}

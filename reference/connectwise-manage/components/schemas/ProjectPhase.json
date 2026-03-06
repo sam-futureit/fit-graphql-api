@@ -1,0 +1,247 @@
+{
+  "required": [
+    "description"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "projectId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "board": {
+      "$ref": "#/components/schemas/ProjectBoardReference"
+    },
+    "status": {
+      "$ref": "#/components/schemas/PhaseStatusReference"
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "opportunity": {
+      "$ref": "#/components/schemas/OpportunityReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/BillingUnitReference"
+    },
+    "parentPhase": {
+      "$ref": "#/components/schemas/ProjectPhaseReference"
+    },
+    "wbsCode": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "billTime": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "description": " Required On Updates;",
+      "nullable": true
+    },
+    "billExpenses": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "description": " Required On Updates;",
+      "nullable": true
+    },
+    "billProducts": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "description": " Required On Updates;",
+      "nullable": true
+    },
+    "markAsMilestoneFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "notes": {
+      "type": "string"
+    },
+    "deadlineDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "billSeparatelyFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billingMethod": {
+      "enum": [
+        "ActualRates",
+        "FixedFee",
+        "NotToExceed",
+        "OverrideRate"
+      ],
+      "type": "string",
+      "description": "billingMethod is required if the phase billSeparatelyFlag is true.",
+      "nullable": true
+    },
+    "scheduledHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "scheduledStart": {
+      "type": "string"
+    },
+    "scheduledEnd": {
+      "type": "string"
+    },
+    "actualHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "actualStart": {
+      "type": "string"
+    },
+    "actualEnd": {
+      "type": "string"
+    },
+    "budgetHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "startDate": {
+      "type": "string"
+    },
+    "endDate": {
+      "type": "string"
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "businessUnitId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "hourlyRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "billingStartDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "billPhaseClosedFlag": {
+      "type": "boolean",
+      "description": "This phase can only be billed after it has been closed.",
+      "nullable": true
+    },
+    "billProjectClosedFlag": {
+      "type": "boolean",
+      "description": "This phase can only be billed after the project has been closed.",
+      "nullable": true
+    },
+    "downpayment": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "poNumber": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "poAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "estimatedTimeCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "estimatedExpenseCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "estimatedProductCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "estimatedTimeRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "estimatedExpenseRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "estimatedProductRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "billToCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "billToContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "billToSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "shipToCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "shipToContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "shipToSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "billingTerms": {
+      "$ref": "#/components/schemas/BillingTermsReference"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

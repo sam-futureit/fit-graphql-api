@@ -1,0 +1,34 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "type": {
+      "$ref": "#/components/schemas/CommunicationTypeReference"
+    },
+    "value": {
+      "type": "string"
+    },
+    "extension": {
+      "type": "string"
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "domain": {
+      "type": "string"
+    },
+    "communicationType": {
+      "enum": [
+        "Email",
+        "Fax",
+        "Phone"
+      ],
+      "type": "string",
+      "nullable": true
+    }
+  }
+}

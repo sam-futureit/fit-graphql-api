@@ -1,0 +1,36 @@
+{
+  "required": [
+    "notifyWho"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "notifyWho": {
+      "$ref": "#/components/schemas/NotificationRecipientReference"
+    },
+    "status": {
+      "$ref": "#/components/schemas/OrderStatusReference"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "email": {
+      "type": "string",
+      "description": "Order Status Notification sendEmail must be entered if the notify type is \"Email Address\". Max length: 50;"
+    },
+    "workflowStep": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

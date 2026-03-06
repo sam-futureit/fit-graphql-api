@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "reportingUserName": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "reportingPassword": {
+      "type": "string",
+      "description": "To blank out the password, enter an empty string here. Max length: 50;"
+    },
+    "reportingDomain": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "reportingUrl": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

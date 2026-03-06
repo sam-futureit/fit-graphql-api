@@ -1,0 +1,101 @@
+{
+  "required": [
+    "screenId",
+    "description",
+    "url",
+    "type"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "screenId": {
+      "type": "integer",
+      "description": "Can be obtained via ConnectWiseHostedApiScreen report.",
+      "format": "int32",
+      "nullable": true
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "url": {
+      "type": "string",
+      "description": " Max length: 1024;"
+    },
+    "type": {
+      "enum": [
+        "Tab",
+        "Pod",
+        "ToolbarButton"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "clientId": {
+      "type": "string",
+      "description": "Only required if not already set. Max length: 36;"
+    },
+    "origin": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "podHeight": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "toolbarButtonDialogHeight": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "toolbarButtonDialogWidth": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "toolbarButtonText": {
+      "type": "string",
+      "description": "Only required for ToolbarButtons. Max length: 50;"
+    },
+    "toolbarButtonToolTip": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "toolbarButtonIconDocumentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "disabledFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "locationIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "locationsEnabledFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "createdBy": {
+      "type": "string"
+    },
+    "dateCreated": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

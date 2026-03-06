@@ -1,0 +1,41 @@
+{
+  "post": {
+    "tags": [
+      "Members"
+    ],
+    "summary": "Post Token",
+    "operationId": "postSystemMembersByMemberIdentifierTokens",
+    "parameters": [
+      {
+        "name": "memberIdentifier",
+        "in": "path",
+        "description": "memberIdentifier",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "Token",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/Token"
+            }
+          }
+        }
+      }
+    }
+  }
+}

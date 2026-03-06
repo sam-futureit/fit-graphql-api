@@ -1,0 +1,283 @@
+{
+  "required": [
+    "timeStart"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "companyType": {
+      "type": "string"
+    },
+    "chargeToId": {
+      "type": "integer",
+      "description": "If chargeToId is not specified, we asume you enter time against the company specified",
+      "format": "int32",
+      "nullable": true
+    },
+    "chargeToType": {
+      "enum": [
+        "Company",
+        "ServiceTicket",
+        "ProjectTicket",
+        "ChargeCode",
+        "Activity"
+      ],
+      "type": "string",
+      "description": "If chargeToId is not specified, we asume you enter time against the company specified",
+      "nullable": true
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "businessUnitId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "businessGroupDesc": {
+      "type": "string"
+    },
+    "location": {
+      "$ref": "#/components/schemas/OwnerLevelReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/BillingUnitReference"
+    },
+    "workType": {
+      "$ref": "#/components/schemas/WorkTypeReference"
+    },
+    "workRole": {
+      "$ref": "#/components/schemas/WorkRoleReference"
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "agreementType": {
+      "type": "string"
+    },
+    "activity": {
+      "$ref": "#/components/schemas/ActivityReference"
+    },
+    "opportunityRecid": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "projectActivity": {
+      "type": "string"
+    },
+    "territory": {
+      "type": "string"
+    },
+    "timeStart": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "timeEnd": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "hoursDeduct": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "actualHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "billableOption": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "description": " Required On Updates;",
+      "nullable": true
+    },
+    "notes": {
+      "type": "string"
+    },
+    "internalNotes": {
+      "type": "string"
+    },
+    "addToDetailDescriptionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "addToInternalAnalysisFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "addToResolutionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "emailResourceFlag": {
+      "type": "boolean",
+      "description": "This is an action flag. To update this value use the /service/tickets endpoint automaticEmailResourceFlag field",
+      "nullable": true
+    },
+    "emailContactFlag": {
+      "type": "boolean",
+      "description": "This is an action flag. To update this value use the /service/tickets endpoint automaticEmailContactFlag field",
+      "nullable": true
+    },
+    "emailCcFlag": {
+      "type": "boolean",
+      "description": "This is an action flag. To update this value use the /service/tickets endpoint automaticEmailCcFlag field",
+      "nullable": true
+    },
+    "emailCc": {
+      "type": "string",
+      "description": "To update this value use the /service/tickets endpoint automaticEmailCc field"
+    },
+    "hoursBilled": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "invoiceHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "hourlyCost": {
+      "type": "string"
+    },
+    "enteredBy": {
+      "type": "string"
+    },
+    "dateEntered": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "invoice": {
+      "$ref": "#/components/schemas/InvoiceReference"
+    },
+    "mobileGuid": {
+      "type": "string",
+      "format": "uuid",
+      "nullable": true
+    },
+    "hourlyRate": {
+      "type": "number",
+      "description": "This field may only be Updated, it is defaulted on Create",
+      "format": "double",
+      "nullable": true
+    },
+    "overageRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "agreementHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "agreementAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "agreementAdjustment": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "adjustment": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "invoiceReady": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "timeSheet": {
+      "$ref": "#/components/schemas/TimeSheetReference"
+    },
+    "status": {
+      "enum": [
+        "Open",
+        "Rejected",
+        "PendingApproval",
+        "ErrorsCorrected",
+        "PendingProjectApproval",
+        "ApprovedByTierOne",
+        "RejectBySecondTier",
+        "ApprovedByTierTwo",
+        "ReadyToBill",
+        "Billed",
+        "WrittenOff",
+        "BilledAgreement"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "ticket": {
+      "$ref": "#/components/schemas/TicketReference"
+    },
+    "project": {
+      "$ref": "#/components/schemas/ProjectReference"
+    },
+    "phase": {
+      "$ref": "#/components/schemas/ProjectPhaseReference"
+    },
+    "ticketBoard": {
+      "type": "string"
+    },
+    "ticketStatus": {
+      "type": "string"
+    },
+    "ticketType": {
+      "type": "string"
+    },
+    "ticketSubType": {
+      "type": "string"
+    },
+    "invoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "extendedInvoiceAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "locationName": {
+      "type": "string"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "required": [
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "board": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "displayOnBoard": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactive": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "closedStatus": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeEntryNotAllowed": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "roundRobinCatchall": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "escalationStatus": {
+      "enum": [
+        "NotResponded",
+        "Responded",
+        "ResolutionPlan",
+        "Resolved",
+        "NoEscalation"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "customerPortalDescription": {
+      "type": "string",
+      "description": " Max length: 500;"
+    },
+    "customerPortalFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "emailTemplate": {
+      "$ref": "#/components/schemas/ServiceEmailTemplateReference"
+    },
+    "statusIndicator": {
+      "$ref": "#/components/schemas/StatusIndicatorReference"
+    },
+    "customStatusIndicatorName": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "saveTimeAsNote": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "connectWiseId": {
+      "type": "string"
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "grandParentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "grandParentConnectWiseId": {
+      "type": "string"
+    }
+  }
+}

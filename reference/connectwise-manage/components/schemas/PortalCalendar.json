@@ -1,0 +1,64 @@
+{
+  "required": [
+    "weekStart"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "weekStart": {
+      "enum": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "adjust1Start": {
+      "type": "string"
+    },
+    "adjust1End": {
+      "type": "string"
+    },
+    "adjust1Hours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "adjust2Start": {
+      "type": "string"
+    },
+    "adjust2End": {
+      "type": "string"
+    },
+    "adjust2Hours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "adjust3Start": {
+      "type": "string"
+    },
+    "adjust3End": {
+      "type": "string"
+    },
+    "adjust3Hours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "type": "object",
+  "properties": {
+    "parentPhase": {
+      "$ref": "#/components/schemas/ProjectTemplatePhaseReference"
+    },
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "templateId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "description": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "markAsMilestoneFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billPhaseSeparately": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "wbsCode": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

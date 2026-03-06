@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "ssoUserId": {
+      "type": "string",
+      "description": " Max length: 100;"
+    }
+  }
+}

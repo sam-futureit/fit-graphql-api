@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "captionIdentifier": {
+      "type": "string"
+    },
+    "isDefaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "caption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

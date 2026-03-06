@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "properties": {
+    "get": {
+      "$ref": "#/components/schemas/HttpMethod"
+    },
+    "put": {
+      "$ref": "#/components/schemas/HttpMethod"
+    },
+    "post": {
+      "$ref": "#/components/schemas/HttpMethod"
+    },
+    "delete": {
+      "$ref": "#/components/schemas/HttpMethod"
+    },
+    "head": {
+      "$ref": "#/components/schemas/HttpMethod"
+    },
+    "options": {
+      "$ref": "#/components/schemas/HttpMethod"
+    },
+    "trace": {
+      "$ref": "#/components/schemas/HttpMethod"
+    },
+    "method": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "post": {
+    "tags": [
+      "Configurations"
+    ],
+    "summary": "Post Configuration",
+    "operationId": "postCompanyConfigurationsBulk",
+    "parameters": [
+      {
+        "name": "managedInformation",
+        "in": "query",
+        "description": "managedInformation",
+        "schema": {
+          "$ref": "#/components/schemas/ManagedInformation"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "List of Configuration",
+      "content": {
+        "application/json": {
+          "schema": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Company.Configuration"
+            }
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "207": {
+        "description": "Configuration",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/Company.Configuration"
+            }
+          }
+        }
+      }
+    }
+  },
+  "delete": {
+    "tags": [
+      "Configurations"
+    ],
+    "summary": "Delete BulkResult",
+    "operationId": "deleteCompanyConfigurationsBulk",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "207": {
+        "description": "BulkResult",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/BulkResult"
+            }
+          }
+        }
+      }
+    }
+  },
+  "put": {
+    "tags": [
+      "Configurations"
+    ],
+    "summary": "Put Configuration",
+    "operationId": "putCompanyConfigurationsBulk",
+    "parameters": [
+      {
+        "name": "managedInformation",
+        "in": "query",
+        "description": "managedInformation",
+        "schema": {
+          "$ref": "#/components/schemas/ManagedInformation"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "List of Configuration",
+      "content": {
+        "application/json": {
+          "schema": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Company.Configuration"
+            }
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "207": {
+        "description": "Configuration",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/Company.Configuration"
+            }
+          }
+        }
+      }
+    }
+  }
+}

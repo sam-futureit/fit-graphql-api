@@ -1,0 +1,47 @@
+{
+  "required": [
+    "accrualType",
+    "year",
+    "hours",
+    "reason"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "accrualType": {
+      "enum": [
+        "Holiday",
+        "PTO",
+        "Sick",
+        "Vacation"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "year": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "hours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "reason": {
+      "type": "string"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

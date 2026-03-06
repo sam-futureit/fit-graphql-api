@@ -1,0 +1,86 @@
+{
+  "type": "object",
+  "properties": {
+    "activity": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "serviceTeam": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "companyTeam": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/MemberDeactivationCompanyTeam"
+      },
+      "description": "A list of customers for which the member holds a team role"
+    },
+    "workflowEmail": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "serviceStatusWorkflow": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/MemberDeactivationStatusWorkflow"
+      }
+    },
+    "ticketTemplate": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "opportunity": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "salesTeam": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "projectManager": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "projectTimeApprover": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "projectExpenseApprover": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "knowledgeBaseArticle": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "myCompanyPresident": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "myCompanyCOO": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "myCompanyController": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "myCompanyDispatch": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "myCompanyServiceManager": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "myCompanyDutyManagerRole": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "departmentManager": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "dispatchMember": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "serviceManager": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "dutyManager": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "sendFromEmailNotify": {
+      "$ref": "#/components/schemas/MemberDeactivationItem"
+    },
+    "deleteOpenTimeSheetsFlag": {
+      "type": "boolean",
+      "description": "By default, this is set to false\n            If there is any open timesheets, system will return error message\n            that there is open timesheets still attached to this member\n            If user would like to delete member with open timesheets, they can set this boolean to TRUE\n            System will delete member and any associated open timesheets",
+      "nullable": true
+    }
+  }
+}

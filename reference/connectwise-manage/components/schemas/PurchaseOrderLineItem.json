@@ -1,0 +1,186 @@
+{
+  "required": [
+    "description",
+    "lineNumber",
+    "product",
+    "quantity",
+    "unitOfMeasure"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "backorderedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "canceledBy": {
+      "type": "string"
+    },
+    "canceledFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "canceledReason": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "closedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "dateCanceled": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "dateCanceledUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 6000;"
+    },
+    "displayInternalNotesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expectedShipDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "internalNotes": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "lineNumber": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "packingSlip": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "product": {
+      "$ref": "#/components/schemas/IvItemReference"
+    },
+    "purchaseOrderId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "purchaseOrderNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "quantity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "receivedQuantity": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "serialNumbers": {
+      "type": "string"
+    },
+    "shipDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "shipmentMethod": {
+      "$ref": "#/components/schemas/ShipmentMethodReference"
+    },
+    "tax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "trackingNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "unitCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "unitOfMeasure": {
+      "$ref": "#/components/schemas/UnitOfMeasureReference"
+    },
+    "vendorOrderNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "vendorSku": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "warehouse": {
+      "$ref": "#/components/schemas/WarehouseReference"
+    },
+    "warehouseBin": {
+      "$ref": "#/components/schemas/WarehouseBinReference"
+    },
+    "shipSet": {
+      "type": "string",
+      "description": " Max length: 10;"
+    },
+    "dateReceived": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "receivedStatus": {
+      "enum": [
+        "Waiting",
+        "FullyReceived",
+        "PartiallyReceiveCancelRest",
+        "PartiallyReceiveCloneRest"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "extCost": {
+      "type": "number",
+      "format": "double"
+    },
+    "expectedArrivalDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "isDetachAvailable": {
+      "type": "boolean"
+    },
+    "batchedFlag": {
+      "type": "boolean"
+    },
+    "unbatchedRecId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "salesOrder": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/SalesOrderReference"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "post": {
+    "tags": [
+      "PortalConfigurationsInvoiceSetups"
+    ],
+    "summary": "Post SuccessResponse",
+    "operationId": "postCompanyPortalConfigurationsByParentIdInvoiceSetupsByIdTestTransaction",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "invoiceSetupId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "portalConfigurationId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "portalConfigurationInvoiceSetup",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/PortalConfigurationInvoiceSetup"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "SuccessResponse",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/SuccessResponse"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "accountType": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "debit": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "credit": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "cost": {
+      "type": "number",
+      "format": "double"
+    },
+    "item": {
+      "type": "string"
+    },
+    "salesCode": {
+      "type": "string"
+    },
+    "costOfGoodsSoldAccountNumber": {
+      "type": "string"
+    },
+    "invoice": {
+      "$ref": "#/components/schemas/InvoiceReference"
+    },
+    "purchaseOrder": {
+      "$ref": "#/components/schemas/PurchaseOrderReference"
+    },
+    "lineItem": {
+      "$ref": "#/components/schemas/PurchaseOrderLineItemReference"
+    },
+    "transfer": {
+      "type": "string"
+    },
+    "expense": {
+      "$ref": "#/components/schemas/ExpenseDetailReference"
+    },
+    "adjustmentDetail": {
+      "$ref": "#/components/schemas/AdjustmentDetailReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

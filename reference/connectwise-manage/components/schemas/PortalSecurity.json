@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "identifier": {
+      "type": "string"
+    },
+    "enabled": {
+      "type": "boolean",
+      "nullable": true
+    }
+  }
+}

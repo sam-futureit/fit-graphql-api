@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "properties": {
+    "conditions": {
+      "type": "string"
+    },
+    "orderBy": {
+      "type": "string"
+    },
+    "childconditions": {
+      "type": "string"
+    },
+    "customfieldconditions": {
+      "type": "string"
+    }
+  }
+}

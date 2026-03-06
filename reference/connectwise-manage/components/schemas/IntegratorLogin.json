@@ -1,0 +1,248 @@
+{
+  "required": [
+    "username"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "username": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "password": {
+      "type": "string",
+      "description": "The password will never be returned in response. Max length: 50;"
+    },
+    "canAccessAllRecordsFlag": {
+      "type": "boolean",
+      "description": "This flag controls whether the integrator can access only the db records it created, or all system records.",
+      "nullable": true
+    },
+    "canAccessAllApisFlag": {
+      "type": "boolean",
+      "description": "Setting this flag to true will create an integrator that can access all of the available apis in the system.\n            If this field is set to true, both the member and board fields are required.",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "dateInactivated": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "inactivatedBy": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "serviceTicketApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "board": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "serviceBoardCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "serviceBoardLegacyCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeEntryApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "timeEntryCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "timeEntryLegacyCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "managedServicesApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "managedServicesAutoChildFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "managedServicesChildingFlag": {
+      "type": "boolean",
+      "description": "True if integrator is allowed to child configurations.",
+      "nullable": true
+    },
+    "contactApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "contactCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "contactLegacyCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "companyApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "companyCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "companyLegacyCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "activityApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "activityCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "activityLegacyCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "invoiceApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "productApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "productCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "productLegacyCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "opportunityApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "opportunityCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "opportunityLegacyCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "opportunityConversionApiFlag": {
+      "type": "boolean",
+      "description": "True if the member has access to the Opportunity Conversion Api.",
+      "nullable": true
+    },
+    "memberApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "marketingApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "purchasingApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "purchasingCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "purchasingLegacyCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "reportingApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "systemApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "projectLegacyCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "configurationApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "configurationAutoChildFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "configurationChildlingFlag": {
+      "type": "boolean",
+      "description": "True if integrator is allowed to child configurations.",
+      "nullable": true
+    },
+    "configurationCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "configurationLegacyCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "scheduleApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "scheduleCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "scheduleLegacyCallbackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "agreementApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "agreementCallbackUrl": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "agreementCallbackLegacyFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "documentApiFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

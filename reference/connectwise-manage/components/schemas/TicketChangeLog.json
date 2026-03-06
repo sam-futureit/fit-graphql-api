@@ -1,0 +1,156 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "description": "Ticket Change Log ID",
+      "format": "int32"
+    },
+    "partnerId": {
+      "type": "string",
+      "description": "Partner ID."
+    },
+    "productInstanceId": {
+      "type": "string",
+      "description": "Product Instance ID."
+    },
+    "action": {
+      "type": "string",
+      "description": "Action."
+    },
+    "boardId": {
+      "type": "integer",
+      "description": "Board ID.",
+      "format": "int32",
+      "nullable": true
+    },
+    "boardName": {
+      "type": "string",
+      "description": "Board Name."
+    },
+    "companyIdentifier": {
+      "type": "integer",
+      "description": "Company Identifier.",
+      "format": "int32",
+      "nullable": true
+    },
+    "companyName": {
+      "type": "string",
+      "description": "Company Name."
+    },
+    "contactId": {
+      "type": "integer",
+      "description": "Contact ID.",
+      "format": "int32",
+      "nullable": true
+    },
+    "contactName": {
+      "type": "string",
+      "description": "Contact Name."
+    },
+    "impact": {
+      "type": "string",
+      "description": "Impact."
+    },
+    "ownerIdentifier": {
+      "type": "integer",
+      "description": "Owner Identifier.",
+      "format": "int32",
+      "nullable": true
+    },
+    "priorityId": {
+      "type": "integer",
+      "description": "Priority ID.",
+      "format": "int32",
+      "nullable": true
+    },
+    "priorityLevel": {
+      "type": "string",
+      "description": "Priority Level."
+    },
+    "priorityName": {
+      "type": "string",
+      "description": "Priority Name."
+    },
+    "prioritySort": {
+      "type": "integer",
+      "description": "Priority Sort.",
+      "format": "int32",
+      "nullable": true
+    },
+    "resourceList": {
+      "type": "string",
+      "description": "Resource List."
+    },
+    "severity": {
+      "type": "string",
+      "description": "Severity."
+    },
+    "slaName": {
+      "type": "string",
+      "description": "SLA Name."
+    },
+    "slaStatus": {
+      "type": "string",
+      "description": "SLA Status."
+    },
+    "status": {
+      "type": "string",
+      "description": "Status."
+    },
+    "summary": {
+      "type": "string",
+      "description": "Summary."
+    },
+    "teamName": {
+      "type": "string",
+      "description": "Team Name."
+    },
+    "ticketNumber": {
+      "type": "integer",
+      "description": "Ticket Number.",
+      "format": "int32",
+      "nullable": true
+    },
+    "recordType": {
+      "type": "string",
+      "description": "Record Type."
+    },
+    "ticketOwner": {
+      "type": "string",
+      "description": "Ticket Owner."
+    },
+    "closedFlag": {
+      "type": "boolean",
+      "description": "Closed Flag.",
+      "nullable": true
+    },
+    "customerUpdatedFlag": {
+      "type": "boolean",
+      "description": "Customer Updated Flag.",
+      "nullable": true
+    },
+    "processingStatus": {
+      "type": "string",
+      "description": "Processing Status."
+    },
+    "parentTicketId": {
+      "type": "integer",
+      "description": "Parent Ticket ID.",
+      "format": "int32",
+      "nullable": true
+    },
+    "mergedParentTicketId": {
+      "type": "integer",
+      "description": "Merged Parent Ticket ID.",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

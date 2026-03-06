@@ -1,0 +1,34 @@
+{
+  "required": [
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "roleType": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "adminFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

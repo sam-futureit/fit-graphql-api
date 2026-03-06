@@ -1,0 +1,53 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "ticketId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "sequence": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "description": {
+      "type": "string"
+    },
+    "connectWiseId": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "grandParentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "grandParentConnectWiseId": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "code": {
+      "$ref": "#/components/schemas/ServiceCodeReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

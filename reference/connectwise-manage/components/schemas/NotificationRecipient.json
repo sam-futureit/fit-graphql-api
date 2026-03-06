@@ -1,0 +1,69 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "identifier": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "externalFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "salesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "invoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "agreementFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "memberFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "configFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "mspFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "trackFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "procurementFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "knowledgeBaseFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

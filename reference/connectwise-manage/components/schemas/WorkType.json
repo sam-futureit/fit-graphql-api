@@ -1,0 +1,103 @@
+{
+  "required": [
+    "name",
+    "billTime",
+    "rateType",
+    "rate"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "billTime": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "rateType": {
+      "enum": [
+        "AdjAmount",
+        "Custom",
+        "Multiplier"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "rate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "hoursMin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "hoursMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "roundBillHoursTo": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "accrualType": {
+      "enum": [
+        "Holiday",
+        "PTO",
+        "Sick",
+        "Vacation"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "overallDefaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "activityDefaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "utilizationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "costMultiplier": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "integrationXRef": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "addAllAgreementExclusions": {
+      "type": "boolean",
+      "description": "Used only on create to add the work type to all agreement and agreement type exclusion lists",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

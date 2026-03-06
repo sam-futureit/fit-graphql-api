@@ -1,0 +1,48 @@
+{
+  "required": [
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "noTimeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "closedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "statusIndicator": {
+      "$ref": "#/components/schemas/StatusIndicatorReference"
+    },
+    "customStatusIndicatorName": {
+      "type": "string",
+      "description": "Required when statusIndicator is Custom. Max length: 30;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "connectWiseId": {
+      "type": "string"
+    }
+  }
+}

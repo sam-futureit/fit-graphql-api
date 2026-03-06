@@ -1,0 +1,53 @@
+{
+  "post": {
+    "tags": [
+      "ExpenseReports"
+    ],
+    "summary": "Post SuccessResponse",
+    "operationId": "postExpenseReportsByIdApprove",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "reportId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "reportId",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/ExpenseReportTierUpdate"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "SuccessResponse",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/SuccessResponse"
+            }
+          }
+        }
+      }
+    }
+  }
+}

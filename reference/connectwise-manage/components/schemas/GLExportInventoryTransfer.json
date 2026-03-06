@@ -1,0 +1,137 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "documentType": {
+      "type": "string"
+    },
+    "documentDate": {
+      "type": "string"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "glClass": {
+      "type": "string"
+    },
+    "glTypeId": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "salesCode": {
+      "type": "string"
+    },
+    "memo": {
+      "type": "string"
+    },
+    "costAccountNumber": {
+      "type": "string"
+    },
+    "inventoryAccountNumber": {
+      "type": "string"
+    },
+    "transferId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "item": {
+      "$ref": "#/components/schemas/IvItemReference"
+    },
+    "glItemId": {
+      "type": "string"
+    },
+    "salesDescription": {
+      "type": "string"
+    },
+    "itemDescription": {
+      "type": "string"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "itemPrice": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "taxable": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "unitOfMeasure": {
+      "$ref": "#/components/schemas/UnitOfMeasureReference"
+    },
+    "quantity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "cost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "total": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "subCategory": {
+      "$ref": "#/components/schemas/ProductSubCategoryReference"
+    },
+    "serializedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serialNumbers": {
+      "type": "string"
+    },
+    "bin": {
+      "$ref": "#/components/schemas/WarehouseBinReference"
+    },
+    "warehouse": {
+      "$ref": "#/components/schemas/WarehouseReference"
+    },
+    "transferFromBin": {
+      "$ref": "#/components/schemas/WarehouseBinReference"
+    },
+    "transferFromLocationXref": {
+      "type": "string"
+    },
+    "transferToBin": {
+      "$ref": "#/components/schemas/WarehouseBinReference"
+    },
+    "transferToLocationXref": {
+      "type": "string"
+    },
+    "locationXref": {
+      "type": "string"
+    },
+    "priceLevelXref": {
+      "type": "string"
+    },
+    "uomScheduleXref": {
+      "type": "string"
+    },
+    "itemTypeXref": {
+      "type": "string"
+    },
+    "inventoryXref": {
+      "type": "string"
+    },
+    "cogsXref": {
+      "type": "string"
+    },
+    "taxNote": {
+      "type": "string"
+    },
+    "offset": {
+      "$ref": "#/components/schemas/GLExportInventoryTransferOffset"
+    }
+  }
+}

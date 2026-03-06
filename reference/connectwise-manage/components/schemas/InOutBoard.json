@@ -1,0 +1,34 @@
+{
+  "required": [
+    "member",
+    "inOutType",
+    "dateBack"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "inOutType": {
+      "$ref": "#/components/schemas/InOutTypeReference"
+    },
+    "additionalInfo": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "dateBack": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

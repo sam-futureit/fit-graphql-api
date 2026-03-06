@@ -1,0 +1,34 @@
+{
+  "required": [
+    "color"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "startPercent": {
+      "type": "integer",
+      "description": "A startPercent (0 or higher) is required if endPercent has value.",
+      "format": "int32",
+      "nullable": true
+    },
+    "endPercent": {
+      "type": "integer",
+      "description": "A endPercent is required if startPercent has value.",
+      "format": "int32",
+      "nullable": true
+    },
+    "color": {
+      "type": "string",
+      "description": "Must be a valid Hexadecimal Color Code."
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "post": {
+    "tags": [
+      "ServiceTemplates"
+    ],
+    "summary": "Post Count of ServiceTemplate",
+    "operationId": "postServiceTemplatesByIdGenerate",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "templateId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "TemplateGeneratedCountsModel",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/TemplateGeneratedCountsModel"
+            }
+          }
+        }
+      }
+    }
+  }
+}

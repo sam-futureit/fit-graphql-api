@@ -1,0 +1,43 @@
+{
+  "post": {
+    "tags": [
+      "PurchasingDemands"
+    ],
+    "summary": "Post PurchasingDemand",
+    "operationId": "postProcurementPurchasingDemands",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "purchasingDemand",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/PurchasingDemand"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "201": {
+        "description": "PurchasingDemand",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/PurchasingDemand"
+            }
+          }
+        }
+      }
+    }
+  }
+}

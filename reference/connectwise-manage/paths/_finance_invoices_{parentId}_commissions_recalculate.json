@@ -1,0 +1,35 @@
+{
+  "post": {
+    "tags": [
+      "InvoiceCommissions"
+    ],
+    "summary": "Recalculate InvoiceCommissions",
+    "operationId": "postFinanceInvoicesByParentIdCommissionsRecalculate",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "invoiceId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "required": [
+    "member",
+    "scheduleId",
+    "status"
+  ],
+  "type": "object",
+  "properties": {
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "billableOption": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "businessUnitId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "dateEntered": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "endTime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "internalNotes": {
+      "type": "string"
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "mobileGuid": {
+      "type": "string",
+      "format": "uuid",
+      "nullable": true
+    },
+    "notes": {
+      "type": "string",
+      "description": " Max length: 4000;"
+    },
+    "scheduleId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "scheduleMobileGuid": {
+      "type": "string",
+      "format": "uuid",
+      "nullable": true
+    },
+    "startTime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "enum": [
+        "Reset",
+        "Running",
+        "Paused",
+        "Stopped"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "totalPauseTime": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "workRole": {
+      "$ref": "#/components/schemas/WorkRoleReference"
+    },
+    "workType": {
+      "$ref": "#/components/schemas/WorkTypeReference"
+    }
+  }
+}

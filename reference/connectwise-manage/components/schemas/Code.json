@@ -1,0 +1,41 @@
+{
+  "required": [
+    "name",
+    "description"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "description": {
+      "type": "string"
+    },
+    "boardId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "businessUnitId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,728 @@
+{
+  "required": [
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "marginLeft": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "marginRight": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "marginTop": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "marginBottom": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "logoVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "headerLogoPosition": {
+      "enum": [
+        "Center",
+        "LeftSide",
+        "RightSide"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "remitToVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "headerAddressPosition": {
+      "enum": [
+        "Center",
+        "LeftSide",
+        "RightSide"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "headerTitleVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "headerTitleCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "headerTitlePosition": {
+      "enum": [
+        "Center",
+        "LeftSide",
+        "RightSide"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "headerTitleFont": {
+      "enum": [
+        "Regular",
+        "RegularBold",
+        "Large",
+        "LargeBold",
+        "ExtraLarge",
+        "ExtraLargeBold"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "headerTermsVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "headerTermsCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "headerDueDateVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "headerDueDateCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "headerPoNumberVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "headerPoNumberCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "headerReferenceVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "headerReferenceCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "headerAccountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "headerAccountCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "headerTaxIdVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "headerTaxIdCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "headerShipToVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "headerShipToCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "headerHoursBasedExtendedAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "payableCaption": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "serviceHeaderTicketNumberVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceHeaderTicketNumberCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "serviceHeaderCompanyNameVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceHeaderCompanyNameCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "serviceHeaderSummaryVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceHeaderSummaryCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "serviceHeaderContactNameVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceHeaderContactNameCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "serviceHeaderDetailDescriptionVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceHeaderDetailDescriptionCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "serviceHeaderResolutionVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceHeaderResolutionCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "serviceHeaderAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceHeaderAmountCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "serviceHeaderBillingMethodVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceHeaderBillingMethodCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "serviceHeaderClosedTasksVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceHeaderOpenTasksVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceHeaderBundledTicketsVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectHeaderProjectNameVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectHeaderProjectNameCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "projectHeaderCompanyNameVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectHeaderCompanyNameCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "projectHeaderOriginalDownpaymentVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectHeaderOriginalDownpaymentCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "projectHeaderContactNameVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectHeaderContactNameCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "projectHeaderAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectHeaderAmountCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "projectHeaderBillingMethodVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectHeaderBillingMethodCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "projectHeaderBillingTypeVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectHeaderBillingTypeCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "invoicePaymentAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "invoicePaymentAmountCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "invoiceCreditAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "invoiceCreditAmountCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "invoiceBalanceDueVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "invoiceBalanceDueCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "creditCreditAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "creditCreditAmountCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "creditRemainingAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "creditRemainingAmountCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "timeDetailVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailPrimarySortField": {
+      "type": "string"
+    },
+    "timeDetailPrimarySortDirection": {
+      "type": "string"
+    },
+    "timeDetailSecondarySortField": {
+      "type": "string"
+    },
+    "timeDetailSecondarySortDirection": {
+      "type": "string"
+    },
+    "timeDetailSubtotalVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailStartEndTimeVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailHoursVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailMembersVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailBillableVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailExtendedAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailDollarAmountsOnHourseBasedVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailHourlyRateVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailContactsVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailNotesVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailNonBillableCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "timeDetailAgreementVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailHoursBasedHoursVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailHoursBasedExtAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailHoursbasedHourlyRateVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailAmountBasedHoursVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailAmountBasedExtAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailAmountBasedHourlyRateVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailSRTicketSummaryVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailSRContactVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailSRAddressVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailPmPhaseVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailPmSummaryVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailTicketNumberVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDetailDatesVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "servicesStaffCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "servicesStaffVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "servicesAmountCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "servicesAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "servicesHoursCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "servicesHoursVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "servicesRateCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "servicesRateVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "servicesWorkRoleCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "servicesWorkRoleVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "servicesWorkTypeCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "servicesWorkTypeVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "servicesTotalVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "servicesMemberNameVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "servicesMemberNameCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "currencyIdVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "currencySymbolVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "portalFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "servicesCollapsedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expensesCollapsedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "otherChargesCollapsedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expensesTypeCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "expensesStaffCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "expensesAmountCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "expensesTypeVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expensesStaffVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expensesAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expensesTotalVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailSubtotalVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailMembersVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailContactsVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailBillableVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailExtAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailNotesVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailPrimarySortField": {
+      "type": "string"
+    },
+    "expenseDetailPrimarySortDirection": {
+      "type": "string"
+    },
+    "expenseDetailSecondarySortField": {
+      "type": "string"
+    },
+    "expenseDetailSecondarySortDirection": {
+      "type": "string"
+    },
+    "expenseDetailNonbillableCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "expenseDetailVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailAgreementVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailAgreementExtAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailTicketNumberVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailSrTicketSummaryVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailSrContactVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailSrAddressVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailPmPhaseVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseDetailPmSummaryVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "otherChargesAmountCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "otherChargesAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "otherChargesDescriptionCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "otherChargesDescriptionVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "otherChargesDisplaySixDecimals": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "otherChargesItemIdVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "otherChargesPriceCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "otherChargesPriceVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "otherChargesQuantityCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "otherChargesQuantityVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "otherChargesSerialNumberVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "otherChargesTotalVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "adjustmentDescriptionVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "adjustmentDescriptionCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "adjustmentQuantityVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "adjustmentQuantityCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "adjustmentAmountVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "adjustmentAmountCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "adjustmentAgrTypeVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "adjustmentTotalVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "adjustmentPriceVisibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "adjustmentPriceCaption": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "connectWiseId": {
+      "type": "string"
+    }
+  }
+}

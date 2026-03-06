@@ -1,0 +1,358 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "description": "Time Entry Change Log ID.",
+      "format": "int32"
+    },
+    "partnerId": {
+      "type": "string",
+      "description": "Partner ID."
+    },
+    "productInstanceId": {
+      "type": "string",
+      "description": "Product Instance ID."
+    },
+    "action": {
+      "type": "string",
+      "description": "Action."
+    },
+    "activitySubject": {
+      "type": "string",
+      "description": "Activity Subject."
+    },
+    "actualUtilizedHrs": {
+      "type": "number",
+      "description": "Actual Utilized Hours.",
+      "format": "double",
+      "nullable": true
+    },
+    "agreementAdjustmentFirm": {
+      "type": "number",
+      "description": "Agreement Adjustment Firm.",
+      "format": "double",
+      "nullable": true
+    },
+    "agreementAdjustmentTotal": {
+      "type": "number",
+      "description": "Agreement Adjustment Total.",
+      "format": "double",
+      "nullable": true
+    },
+    "agreementAmountCovered": {
+      "type": "number",
+      "description": "Agreement Amount Covered.",
+      "format": "double",
+      "nullable": true
+    },
+    "agreementHoursCovered": {
+      "type": "number",
+      "description": "Agreement Hours Covered.",
+      "format": "double",
+      "nullable": true
+    },
+    "billableAmount": {
+      "type": "number",
+      "description": "Billable Amount.",
+      "format": "double",
+      "nullable": true
+    },
+    "billableFlag": {
+      "type": "boolean",
+      "description": "Billable Flag.",
+      "nullable": true
+    },
+    "billableHours": {
+      "type": "number",
+      "description": "Billable Hours.",
+      "format": "double",
+      "nullable": true
+    },
+    "billableUtilizedHours": {
+      "type": "number",
+      "description": "Billable Utilized Hours.",
+      "format": "double",
+      "nullable": true
+    },
+    "memberDailyCapacity": {
+      "type": "number",
+      "description": "Member Daily Capacity.",
+      "format": "double",
+      "nullable": true
+    },
+    "billableOption": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "description": "Billable Option.",
+      "nullable": true
+    },
+    "businessGroup": {
+      "type": "string",
+      "description": "Business Group."
+    },
+    "locationName": {
+      "type": "string",
+      "description": "Location Name."
+    },
+    "chargeCode": {
+      "type": "string",
+      "description": "Charge Code."
+    },
+    "chargeTo": {
+      "type": "string",
+      "description": "Charge To."
+    },
+    "chargeToType": {
+      "enum": [
+        "Company",
+        "ServiceTicket",
+        "ProjectTicket",
+        "ChargeCode",
+        "Activity"
+      ],
+      "type": "string",
+      "description": "Charge To Type.",
+      "nullable": true
+    },
+    "chargeToRecId": {
+      "type": "integer",
+      "description": "Charge To Record ID.",
+      "format": "int32",
+      "nullable": true
+    },
+    "companyAndAgreement": {
+      "type": "string",
+      "description": "Company and Agreement."
+    },
+    "companyName": {
+      "type": "string",
+      "description": "Company Name."
+    },
+    "timeStart": {
+      "type": "string",
+      "description": "Time Start."
+    },
+    "timeStartUtc": {
+      "type": "string",
+      "description": "Time Start UTC."
+    },
+    "timeEnd": {
+      "type": "string",
+      "description": "Time End."
+    },
+    "timeEndUtc": {
+      "type": "string",
+      "description": "Time End UTC."
+    },
+    "dateStart": {
+      "type": "string",
+      "description": "Date Start."
+    },
+    "dateInvoice": {
+      "type": "string",
+      "description": "Date Invoice."
+    },
+    "firstName": {
+      "type": "string",
+      "description": "First Name."
+    },
+    "hourlyCost": {
+      "type": "string",
+      "description": "Hourly Cost."
+    },
+    "hourlyCostDecimal": {
+      "type": "number",
+      "description": "Hourly Cost in Decimal.",
+      "format": "double",
+      "nullable": true
+    },
+    "hourlyRate": {
+      "type": "number",
+      "description": "Hourly Rate.",
+      "format": "double",
+      "nullable": true
+    },
+    "hoursActual": {
+      "type": "number",
+      "description": "Actual Hours.",
+      "format": "double",
+      "nullable": true
+    },
+    "internalNote": {
+      "type": "string",
+      "description": "Internal Note."
+    },
+    "invoiceAdjustmentFirm": {
+      "type": "number",
+      "description": "Invoice Adjustment Firm.",
+      "format": "double",
+      "nullable": true
+    },
+    "invoiceAdjustmentTotal": {
+      "type": "number",
+      "description": "Invoice Adjustment Total.",
+      "format": "double",
+      "nullable": true
+    },
+    "invoiceFlag": {
+      "type": "boolean",
+      "description": "Invoice Flag."
+    },
+    "invoiceNumber": {
+      "type": "string",
+      "description": "Invoice Number."
+    },
+    "invoiceReady": {
+      "type": "boolean",
+      "description": "Invoice Ready status."
+    },
+    "lastName": {
+      "type": "string",
+      "description": "Last Name."
+    },
+    "memberId": {
+      "type": "string",
+      "description": "Member ID."
+    },
+    "nonBillableAmt": {
+      "type": "number",
+      "description": "Non-Billable Amount.",
+      "format": "double",
+      "nullable": true
+    },
+    "nonBillableHrs": {
+      "type": "number",
+      "description": "Non-Billable Hours.",
+      "format": "double",
+      "nullable": true
+    },
+    "notes": {
+      "type": "string",
+      "description": "Notes."
+    },
+    "opportunityRecId": {
+      "type": "integer",
+      "description": "Opportunity Record ID.",
+      "format": "int32",
+      "nullable": true
+    },
+    "optionId": {
+      "type": "string",
+      "description": "Option ID."
+    },
+    "projectActivity": {
+      "type": "string",
+      "description": "Project Activity."
+    },
+    "projectName": {
+      "type": "string",
+      "description": "Project Name."
+    },
+    "projectPhase": {
+      "type": "string",
+      "description": "Project Phase."
+    },
+    "serviceRequestStatus": {
+      "type": "string",
+      "description": "Service Request Status."
+    },
+    "serviceRequestSummary": {
+      "type": "string",
+      "description": "Service Request Summary."
+    },
+    "territory": {
+      "type": "string",
+      "description": "Territory."
+    },
+    "timeRecId": {
+      "type": "integer",
+      "description": "Time Record ID.",
+      "format": "int32"
+    },
+    "timeStatus": {
+      "type": "string",
+      "description": "Time Status."
+    },
+    "utilizationFlag": {
+      "type": "boolean",
+      "description": "Utilization Flag.",
+      "nullable": true
+    },
+    "companyType": {
+      "type": "string",
+      "description": "Company Type."
+    },
+    "ticketCurrentBoard": {
+      "type": "string",
+      "description": "Current Board of the Ticket."
+    },
+    "ticketType": {
+      "type": "string",
+      "description": "Type of the Ticket."
+    },
+    "ticketSubtype": {
+      "type": "string",
+      "description": "Subtype of the Ticket."
+    },
+    "agreementType": {
+      "type": "string",
+      "description": "Type of the Agreement."
+    },
+    "billingStatus": {
+      "type": "string",
+      "description": "Billing Status."
+    },
+    "processingStatus": {
+      "type": "string",
+      "description": "Processing Status."
+    },
+    "invoicedhours": {
+      "type": "number",
+      "description": "Invoiced Hours.",
+      "format": "double",
+      "nullable": true
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "workType": {
+      "$ref": "#/components/schemas/WorkTypeReference"
+    },
+    "workRole": {
+      "$ref": "#/components/schemas/WorkRoleReference"
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "invoice": {
+      "$ref": "#/components/schemas/InvoiceReference"
+    },
+    "ticket": {
+      "$ref": "#/components/schemas/TicketReference"
+    },
+    "project": {
+      "$ref": "#/components/schemas/ProjectReference"
+    },
+    "phase": {
+      "$ref": "#/components/schemas/ProjectPhaseReference"
+    },
+    "activity": {
+      "$ref": "#/components/schemas/ActivityReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

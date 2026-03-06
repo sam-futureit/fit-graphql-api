@@ -1,0 +1,94 @@
+{
+  "required": [
+    "defaultFromAddress",
+    "portalUrlOverride",
+    "siteUrl",
+    "serverTimeZone",
+    "defaultCalendar",
+    "defaultAddressFormat",
+    "locale"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "defaultLdap": {
+      "$ref": "#/components/schemas/LdapConfigurationReference"
+    },
+    "defaultFromAddress": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "portalUrlOverride": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "siteUrl": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "logoPath": {
+      "type": "string",
+      "description": " Max length: 200;"
+    },
+    "contactSync": {
+      "enum": [
+        "FL",
+        "LF",
+        "CFL",
+        "CLF"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "serverTimeZone": {
+      "$ref": "#/components/schemas/TimeZoneSetupReference"
+    },
+    "defaultCalendar": {
+      "$ref": "#/components/schemas/CalendarReference"
+    },
+    "defaultAddressFormat": {
+      "$ref": "#/components/schemas/AddressFormatReference"
+    },
+    "useSslFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "syncLeadsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includePortalLinkFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "useExpandedFormatTimeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "useExpandedFormatActivityFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "disableZAdminLoginFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "locale": {
+      "$ref": "#/components/schemas/LocaleReference"
+    },
+    "updateMemberTimeZonesFlag": {
+      "type": "boolean",
+      "description": "If true, all Members time zone will also be set to serverTimeZone. Otherwise, only My Company time zone will be updated.",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

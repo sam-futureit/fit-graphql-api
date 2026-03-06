@@ -1,0 +1,33 @@
+{
+  "required": [
+    "board"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "board": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "serviceType": {
+      "$ref": "#/components/schemas/ServiceTypeReference"
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "agreementId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

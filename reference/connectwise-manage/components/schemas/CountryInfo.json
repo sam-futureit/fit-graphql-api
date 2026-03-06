@@ -1,0 +1,40 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string"
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "cityCaption": {
+      "type": "string"
+    },
+    "stateCaption": {
+      "type": "string"
+    },
+    "zipCaption": {
+      "type": "string"
+    },
+    "dialingPrefix": {
+      "type": "string"
+    },
+    "localizationCaptionOne": {
+      "type": "string"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

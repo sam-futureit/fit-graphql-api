@@ -1,0 +1,29 @@
+{
+  "required": [
+    "kpi"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "kpi": {
+      "$ref": "#/components/schemas/KPIReference"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "reportCard": {
+      "$ref": "#/components/schemas/ReportCardReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

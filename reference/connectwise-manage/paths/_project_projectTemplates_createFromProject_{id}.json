@@ -1,0 +1,53 @@
+{
+  "post": {
+    "tags": [
+      "ProjectTemplates"
+    ],
+    "summary": "Post CreateFromProject",
+    "operationId": "postProjectProjectTemplatesCreateFromProjectById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "projectId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "ProjectTemplate",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/ProjectTemplate"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "201": {
+        "description": "ProjectTemplate",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/ProjectTemplate"
+            }
+          }
+        }
+      }
+    }
+  }
+}

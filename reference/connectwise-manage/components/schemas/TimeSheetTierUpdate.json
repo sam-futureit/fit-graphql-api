@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "approvalType": {
+      "enum": [
+        "DataEntry",
+        "Tier1Update",
+        "Tier2Update",
+        "Billing",
+        "Service",
+        "Project",
+        "MonthlySummary",
+        "SalesActivity",
+        "Schedule"
+      ],
+      "type": "string",
+      "nullable": true
+    }
+  }
+}

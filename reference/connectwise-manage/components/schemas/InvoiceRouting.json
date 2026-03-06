@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "invoice": {
+      "$ref": "#/components/schemas/InvoiceReference"
+    },
+    "sequenceNumber": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "reviewedFlag": {
+      "type": "boolean"
+    },
+    "dateReviewedUTC": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

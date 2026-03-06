@@ -1,0 +1,44 @@
+{
+  "required": [
+    "group"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "group": {
+      "$ref": "#/components/schemas/GroupReference"
+    },
+    "contact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "unsubscribeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "companyUnsubcribedEmailMessage": {
+      "type": "string"
+    },
+    "companyGroupUnsubscribedEmailMessage": {
+      "type": "string"
+    },
+    "contactUnsubscribedEmailMessage": {
+      "type": "string"
+    },
+    "contactGroupUnsubscribedEmailMessage": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

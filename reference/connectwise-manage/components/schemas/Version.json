@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "properties": {
+    "major": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "minor": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "build": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "revision": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "majorRevision": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "minorRevision": {
+      "type": "integer",
+      "format": "int32"
+    }
+  }
+}

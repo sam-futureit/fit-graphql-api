@@ -1,0 +1,43 @@
+{
+  "post": {
+    "tags": [
+      "TimeEntries"
+    ],
+    "summary": "Post TimeEntry",
+    "operationId": "postTimeEntriesDefaults",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "timeEntry",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/TimeEntry"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "TimeEntry",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/TimeEntry"
+            }
+          }
+        }
+      }
+    }
+  }
+}

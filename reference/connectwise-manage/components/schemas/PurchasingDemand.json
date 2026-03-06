@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "properties": {
+    "warehouse": {
+      "$ref": "#/components/schemas/WarehouseReference"
+    },
+    "vendor": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/ProductDemand"
+      }
+    },
+    "purchaseOrder": {
+      "$ref": "#/components/schemas/PurchaseOrder"
+    }
+  }
+}

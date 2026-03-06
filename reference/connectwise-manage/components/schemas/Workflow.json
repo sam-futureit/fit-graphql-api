@@ -1,0 +1,72 @@
+{
+  "required": [
+    "name",
+    "tableType"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "tableType": {
+      "$ref": "#/components/schemas/WorkflowTableTypeReference"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "activateFlag": {
+      "type": "boolean",
+      "description": "Batches can not be turned on until after the workflow is created and it has atleast one event associated with it",
+      "nullable": true
+    },
+    "batchInterval": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "batchFrequencyUnit": {
+      "enum": [
+        "Minutes",
+        "Hours",
+        "Days"
+      ],
+      "type": "string",
+      "description": "If not specified, defaults to Minutes. Months is not supported as month length varies",
+      "nullable": true
+    },
+    "batchLastRan": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "batchSchedule": {
+      "enum": [
+        "AnyTime",
+        "MyCompanyOfficeHours",
+        "SlaHours"
+      ],
+      "type": "string",
+      "description": "If activateFlag is true, batchSchedule is required",
+      "nullable": true
+    },
+    "board": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "connectWiseID": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

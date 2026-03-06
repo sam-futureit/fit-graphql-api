@@ -1,0 +1,46 @@
+{
+  "post": {
+    "tags": [
+      "ProjectTicketNotes"
+    ],
+    "summary": "Post ProjectTicketNote",
+    "operationId": "postProjectTicketNoteByIdMarkAs",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "ticketNoteId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "item",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/ProjectTicketNote"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "default": {
+        "description": "Responses cannot be located for this operation."
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "type": "object",
+  "properties": {
+    "answerId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "questionId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "question": {
+      "type": "string"
+    },
+    "answer": {
+      "type": "object"
+    },
+    "sequenceNumber": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "numberOfDecimals": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "fieldType": {
+      "enum": [
+        "TextArea",
+        "Currency",
+        "Date",
+        "Hyperlink",
+        "IPAddress",
+        "Checkbox",
+        "Number",
+        "Percent",
+        "Text",
+        "Password"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "requiredFlag": {
+      "type": "boolean",
+      "nullable": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "properties": {
+    "paymentDateUtc": {
+      "type": "string"
+    },
+    "wisePayReference": {
+      "type": "string"
+    },
+    "batchPayment": {
+      "$ref": "#/components/schemas/WisePayBatchPayment"
+    },
+    "feeInvoice": {
+      "$ref": "#/components/schemas/WisePayFeeInvoice"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "required": [
+    "type"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "type": {
+      "enum": [
+        "Individual",
+        "Team"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "salesTeam": {
+      "$ref": "#/components/schemas/SalesTeamReference"
+    },
+    "commissionPercent": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "referralFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "opportunityId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "responsibleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

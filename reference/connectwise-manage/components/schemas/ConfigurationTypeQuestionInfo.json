@@ -1,0 +1,65 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "configurationType": {
+      "$ref": "#/components/schemas/ConfigurationTypeReference"
+    },
+    "fieldType": {
+      "enum": [
+        "TextArea",
+        "Currency",
+        "Date",
+        "Hyperlink",
+        "IPAddress",
+        "Checkbox",
+        "Number",
+        "Percent",
+        "Text",
+        "Password"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "entryType": {
+      "enum": [
+        "Date",
+        "EntryField",
+        "List",
+        "Option"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "sequenceNumber": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "question": {
+      "type": "string"
+    },
+    "numberOfDecimals": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "requiredFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

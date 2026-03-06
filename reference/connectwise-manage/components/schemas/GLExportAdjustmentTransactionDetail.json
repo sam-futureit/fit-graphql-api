@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "properties": {
+    "glClass": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "memo": {
+      "type": "string"
+    },
+    "item": {
+      "$ref": "#/components/schemas/IvItemReference"
+    },
+    "quantity": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "total": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "cost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "costAccountNumber": {
+      "type": "string"
+    },
+    "inventoryAccountNumber": {
+      "type": "string"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "productAccountNumber": {
+      "type": "string"
+    }
+  }
+}

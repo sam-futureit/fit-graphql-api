@@ -1,0 +1,43 @@
+{
+  "post": {
+    "tags": [
+      "AccountingBatches"
+    ],
+    "summary": "Post GLExport",
+    "operationId": "postFinanceAccountingExport",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "batchExportParameters",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/ExportAccountingBatchRequest"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "GLExport",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/GLExport"
+            }
+          }
+        }
+      }
+    }
+  }
+}

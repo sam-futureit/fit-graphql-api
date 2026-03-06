@@ -1,0 +1,53 @@
+{
+  "required": [
+    "priority",
+    "parsingVariable",
+    "searchTerm"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "parsingStyle": {
+      "$ref": "#/components/schemas/EmailConnectorParsingStyleReference"
+    },
+    "priority": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "parsingVariable": {
+      "$ref": "#/components/schemas/EmailConnectorParsingVariableReference"
+    },
+    "searchTerm": {
+      "type": "string",
+      "description": " Max length: 250;"
+    },
+    "servicePriority": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "serviceStatus": {
+      "$ref": "#/components/schemas/ServiceStatusReference"
+    },
+    "serviceType": {
+      "$ref": "#/components/schemas/ServiceTypeReference"
+    },
+    "serviceSubType": {
+      "$ref": "#/components/schemas/ServiceSubTypeReference"
+    },
+    "serviceItem": {
+      "$ref": "#/components/schemas/ServiceItemReference"
+    },
+    "serviceBoard": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

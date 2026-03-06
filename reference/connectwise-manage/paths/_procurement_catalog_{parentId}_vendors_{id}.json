@@ -1,0 +1,106 @@
+{
+  "delete": {
+    "tags": [
+      "CatalogsItem"
+    ],
+    "summary": "Delete CatalogItem",
+    "operationId": "deleteProcurementCatalogByParentIdVendorsById",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "catalogId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "id",
+        "in": "path",
+        "description": "vendorId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "No Content"
+      }
+    }
+  },
+  "put": {
+    "tags": [
+      "CatalogsItem"
+    ],
+    "summary": "Put CatalogItem",
+    "operationId": "putProcurementCatalogByParentIdVendorsById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "vendorId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "catalogId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "catalogItem",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/CatalogItem"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "CatalogVendor",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/CatalogVendors"
+            }
+          }
+        }
+      }
+    }
+  }
+}

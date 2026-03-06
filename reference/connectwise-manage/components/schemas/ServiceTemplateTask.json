@@ -1,0 +1,36 @@
+{
+  "required": [
+    "priority",
+    "notes"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "serviceTemplate": {
+      "$ref": "#/components/schemas/ServiceTemplateReference"
+    },
+    "linkedServiceTemplateTask": {
+      "$ref": "#/components/schemas/ServiceTemplateTaskReference"
+    },
+    "priority": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "code": {
+      "$ref": "#/components/schemas/ServiceCodeReference"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

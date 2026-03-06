@@ -1,0 +1,100 @@
+{
+  "type": "object",
+  "properties": {
+    "batchIdentifier": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "glInterfaceIdentifier": {
+      "type": "string"
+    },
+    "thruDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "summarizeInvoices": {
+      "enum": [
+        "Default",
+        "Condensed",
+        "Detailed"
+      ],
+      "type": "string"
+    },
+    "exportInvoicesFlag": {
+      "type": "boolean",
+      "description": "Batch export must include invoices, expenses, or products (procurement).",
+      "nullable": true
+    },
+    "includedInvoiceIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32",
+        "nullable": true
+      }
+    },
+    "excludedInvoiceIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32",
+        "nullable": true
+      }
+    },
+    "exportExpensesFlag": {
+      "type": "boolean",
+      "description": "Batch export must include invoices, expenses, or products (procurement).",
+      "nullable": true
+    },
+    "includedExpenseIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32",
+        "nullable": true
+      }
+    },
+    "excludedExpenseIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32",
+        "nullable": true
+      }
+    },
+    "exportPaymentsFlag": {
+      "type": "boolean",
+      "description": "Batch export must include invoices, expenses, or products (procurement).",
+      "nullable": true
+    },
+    "includedPaymentIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "exportProductsFlag": {
+      "type": "boolean",
+      "description": "Batch export must include invoices, expenses, or products (procurement).",
+      "nullable": true
+    },
+    "includedProductIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "excludedProductIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

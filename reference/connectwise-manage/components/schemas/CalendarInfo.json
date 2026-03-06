@@ -1,0 +1,63 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string"
+    },
+    "holidayList": {
+      "$ref": "#/components/schemas/HolidayListReference"
+    },
+    "mondayStartTime": {
+      "type": "string"
+    },
+    "mondayEndTime": {
+      "type": "string"
+    },
+    "tuesdayStartTime": {
+      "type": "string"
+    },
+    "tuesdayEndTime": {
+      "type": "string"
+    },
+    "wednesdayStartTime": {
+      "type": "string"
+    },
+    "wednesdayEndTime": {
+      "type": "string"
+    },
+    "thursdayStartTime": {
+      "type": "string"
+    },
+    "thursdayEndTime": {
+      "type": "string"
+    },
+    "fridayStartTime": {
+      "type": "string"
+    },
+    "fridayEndTime": {
+      "type": "string"
+    },
+    "saturdayStartTime": {
+      "type": "string"
+    },
+    "saturdayEndTime": {
+      "type": "string"
+    },
+    "sundayStartTime": {
+      "type": "string"
+    },
+    "sundayEndTime": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

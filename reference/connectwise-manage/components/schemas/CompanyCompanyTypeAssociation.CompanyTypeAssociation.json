@@ -1,0 +1,25 @@
+{
+  "required": [
+    "type",
+    "company"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "type": {
+      "$ref": "#/components/schemas/CompanyTypeReference"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

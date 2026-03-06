@@ -1,0 +1,165 @@
+{
+  "required": [
+    "type",
+    "amount",
+    "date"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "expenseReport": {
+      "$ref": "#/components/schemas/ExpenseReportReference"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "chargeToId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "chargeToType": {
+      "enum": [
+        "Company",
+        "ServiceTicket",
+        "ProjectTicket",
+        "ChargeCode",
+        "Activity"
+      ],
+      "type": "string",
+      "description": "Gets or sets\n            company or chargeToType is required.",
+      "nullable": true
+    },
+    "type": {
+      "$ref": "#/components/schemas/ExpenseTypeReference"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "paymentMethod": {
+      "$ref": "#/components/schemas/PaymentMethodReference"
+    },
+    "classification": {
+      "$ref": "#/components/schemas/ClassificationReference"
+    },
+    "amount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "billableOption": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "businessUnitId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "notes": {
+      "type": "string"
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "invoiceAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "mobileGuid": {
+      "type": "string",
+      "format": "uuid",
+      "nullable": true
+    },
+    "taxes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/ExpenseTax"
+      }
+    },
+    "invoice": {
+      "$ref": "#/components/schemas/InvoiceReference"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "status": {
+      "enum": [
+        "Open",
+        "Rejected",
+        "PendingApproval",
+        "ErrorsCorrected",
+        "PendingProjectApproval",
+        "ApprovedByTierOne",
+        "RejectBySecondTier",
+        "ApprovedByTierTwo",
+        "ReadyToBill",
+        "Billed",
+        "WrittenOff",
+        "BilledAgreement"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "agreementAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "odometerStart": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "odometerEnd": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "ticket": {
+      "$ref": "#/components/schemas/TicketReference"
+    },
+    "project": {
+      "$ref": "#/components/schemas/ProjectReference"
+    },
+    "phase": {
+      "$ref": "#/components/schemas/ProjectPhaseReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

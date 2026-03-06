@@ -1,0 +1,64 @@
+{
+  "required": [
+    "name",
+    "imapName",
+    "processedName",
+    "failedFolder",
+    "server",
+    "userName",
+    "port"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 200;"
+    },
+    "imapName": {
+      "type": "string",
+      "description": " Max length: 40;"
+    },
+    "processedName": {
+      "type": "string",
+      "description": " Max length: 40;"
+    },
+    "failedFolder": {
+      "type": "string",
+      "description": " Max length: 40;"
+    },
+    "server": {
+      "type": "string",
+      "description": " Max length: 200;"
+    },
+    "userName": {
+      "type": "string",
+      "description": " Max length: 80;"
+    },
+    "password": {
+      "type": "string",
+      "description": " Max length: 80;"
+    },
+    "port": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "sslFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "emailConnector": {
+      "$ref": "#/components/schemas/EmailConnectorReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

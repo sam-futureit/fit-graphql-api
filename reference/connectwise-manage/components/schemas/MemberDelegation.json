@@ -1,0 +1,43 @@
+{
+  "required": [
+    "delegationType",
+    "delegatedTo",
+    "dateStart",
+    "dateEnd"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "delegationType": {
+      "enum": [
+        "Approval",
+        "Project"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "delegatedTo": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "dateStart": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "dateEnd": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

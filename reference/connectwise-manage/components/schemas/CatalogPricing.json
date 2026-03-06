@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "properties": {
+    "catalogItem": {
+      "$ref": "#/components/schemas/CatalogItemReference"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "quantity": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "date": {
+      "type": "string"
+    },
+    "price": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    }
+  }
+}

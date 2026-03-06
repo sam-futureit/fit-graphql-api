@@ -1,0 +1,25 @@
+{
+  "delete": {
+    "tags": [
+      "M365ContactSyncProperties"
+    ],
+    "summary": "Delete M365ContactSyncProperty",
+    "operationId": "deleteCompanyM365contactsyncProperty",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "No Content"
+      }
+    }
+  }
+}

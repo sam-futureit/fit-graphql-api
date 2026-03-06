@@ -1,0 +1,14 @@
+{
+  "_section": "components",
+  "_items": {
+    "securitySchemes": {
+      "type": "index",
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\securitySchemes.json"
+    },
+    "schemas": {
+      "type": "index",
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas.json"
+    }
+  },
+  "_type": "section_index"
+}

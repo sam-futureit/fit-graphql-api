@@ -1,0 +1,9 @@
+{
+  "_component_type": "securitySchemes",
+  "_items": {
+    "basicAuth": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\securitySchemes\\basicAuth.json"
+    }
+  },
+  "_type": "component_type_index"
+}

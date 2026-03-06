@@ -1,0 +1,63 @@
+{
+  "required": [
+    "internalCompany"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "tier1ApprovalFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "tier2ApprovalFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "disableTimeEntryFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "requireTimeNoteFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "requireExpenseNoteFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "roundingFactor": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "invoiceStart": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "defaultSpecialInvoiceType": {
+      "enum": [
+        "Agreement",
+        "CreditMemo",
+        "DownPayment",
+        "Miscellaneous",
+        "Progress",
+        "Standard"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "internalCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

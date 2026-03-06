@@ -1,0 +1,22 @@
+{
+  "required": [
+    "purchaseHeaderRecId"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "purchaseHeaderRecId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

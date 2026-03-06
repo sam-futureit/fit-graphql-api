@@ -1,0 +1,28 @@
+{
+  "required": [
+    "member",
+    "projectRole"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "projectRole": {
+      "$ref": "#/components/schemas/ProjectRoleReference"
+    },
+    "workRole": {
+      "$ref": "#/components/schemas/WorkRoleReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

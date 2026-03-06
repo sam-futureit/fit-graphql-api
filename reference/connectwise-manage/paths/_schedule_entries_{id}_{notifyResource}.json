@@ -1,0 +1,44 @@
+{
+  "delete": {
+    "tags": [
+      "ScheduleEntries"
+    ],
+    "summary": "Delete ScheduleEntry",
+    "operationId": "deleteScheduleEntriesByIdByNotifyResource",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "entryId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "notifyResource",
+        "in": "path",
+        "description": "notifyResource",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "No Content"
+      }
+    }
+  }
+}

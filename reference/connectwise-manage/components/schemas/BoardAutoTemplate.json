@@ -1,0 +1,167 @@
+{
+  "required": [
+    "type",
+    "subtype",
+    "item",
+    "serviceTemplate"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "type": {
+      "$ref": "#/components/schemas/ServiceTypeReference"
+    },
+    "subtype": {
+      "$ref": "#/components/schemas/ServiceSubTypeReference"
+    },
+    "item": {
+      "$ref": "#/components/schemas/ServiceItemReference"
+    },
+    "serviceTemplate": {
+      "$ref": "#/components/schemas/ServiceTemplateReference"
+    },
+    "board": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "summarySetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "discussionSetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "internalAnalysisSetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "resolutionSetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "tasksSetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "documentsSetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "resourcesSetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "budgetHoursSetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "financeInformationSetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "sendNotesAsEmailSetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "impactUrgencySetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "templatePrioritySetting": {
+      "enum": [
+        "Append",
+        "Overwrite",
+        "Ignore"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "autoApplyFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "connectWiseId": {
+      "type": "string"
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "grandParentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "grandParentConnectWiseId": {
+      "type": "string"
+    }
+  }
+}

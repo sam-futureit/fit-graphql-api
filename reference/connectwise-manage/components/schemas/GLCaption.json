@@ -1,0 +1,175 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "segment1": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment2": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment3": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment4": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment5": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment6": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment7": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment8": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment9": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment10": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "segment1type": {
+      "enum": [
+        "Account",
+        "Class"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "segment2type": {
+      "enum": [
+        "Account",
+        "Class"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "segment3type": {
+      "enum": [
+        "Account",
+        "Class"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "segment4type": {
+      "enum": [
+        "Account",
+        "Class"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "segment5type": {
+      "enum": [
+        "Account",
+        "Class"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "segment6type": {
+      "enum": [
+        "Account",
+        "Class"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "segment7type": {
+      "enum": [
+        "Account",
+        "Class"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "segment8type": {
+      "enum": [
+        "Account",
+        "Class"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "segment9type": {
+      "enum": [
+        "Account",
+        "Class"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "segment10type": {
+      "enum": [
+        "Account",
+        "Class"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "cogs1": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs2": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs3": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs4": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs5": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs6": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs7": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs8": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs9": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "cogs10": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

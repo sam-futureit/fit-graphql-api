@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "childTicketIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    }
+  }
+}

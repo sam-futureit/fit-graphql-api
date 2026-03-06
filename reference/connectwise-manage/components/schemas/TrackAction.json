@@ -1,0 +1,88 @@
+{
+  "required": [
+    "notifyType"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "notifyType": {
+      "enum": [
+        "CreateActivity",
+        "SendEmail",
+        "AddToGroup",
+        "AttachTrack",
+        "ChangeCompanyStatus",
+        "CreateServiceTicket"
+      ],
+      "type": "string"
+    },
+    "serviceTemplate": {
+      "$ref": "#/components/schemas/ServiceTemplateReference"
+    },
+    "specificMemberTo": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "emailRecipient": {
+      "type": "string",
+      "description": " Max length: 250;"
+    },
+    "specificMemberFrom": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "emailFrom": {
+      "type": "string",
+      "description": " Max length: 250;"
+    },
+    "subject": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "activityType": {
+      "$ref": "#/components/schemas/ActivityTypeReference"
+    },
+    "activityStatus": {
+      "$ref": "#/components/schemas/ActivityStatusReference"
+    },
+    "companyStatus": {
+      "$ref": "#/components/schemas/CompanyStatusReference"
+    },
+    "track": {
+      "$ref": "#/components/schemas/TrackReference"
+    },
+    "attachedTrack": {
+      "$ref": "#/components/schemas/TrackReference"
+    },
+    "group": {
+      "$ref": "#/components/schemas/GroupReference"
+    },
+    "ccContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "bccContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "daysToExecute": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "notifyWho": {
+      "$ref": "#/components/schemas/NotificationRecipientReference"
+    },
+    "notifyFrom": {
+      "$ref": "#/components/schemas/NotificationRecipientReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

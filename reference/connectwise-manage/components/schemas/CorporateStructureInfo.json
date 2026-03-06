@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "locationCaption": {
+      "type": "string"
+    },
+    "groupCaption": {
+      "type": "string"
+    },
+    "baseCurrency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

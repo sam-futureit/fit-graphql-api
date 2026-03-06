@@ -1,0 +1,84 @@
+{
+  "required": [
+    "description"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelOne": {
+      "enum": [
+        "NonTaxable",
+        "Taxable"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "levelTwo": {
+      "enum": [
+        "NonTaxable",
+        "Taxable"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "levelThree": {
+      "enum": [
+        "NonTaxable",
+        "Taxable"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "levelFour": {
+      "enum": [
+        "NonTaxable",
+        "Taxable"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "levelFive": {
+      "enum": [
+        "NonTaxable",
+        "Taxable"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "levelSix": {
+      "enum": [
+        "NonTaxable",
+        "Taxable"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "taxableLevels": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

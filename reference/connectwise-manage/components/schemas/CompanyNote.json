@@ -1,0 +1,34 @@
+{
+  "required": [
+    "text"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "text": {
+      "type": "string"
+    },
+    "type": {
+      "$ref": "#/components/schemas/NoteTypeReference"
+    },
+    "flagged": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "enteredBy": {
+      "type": "string"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

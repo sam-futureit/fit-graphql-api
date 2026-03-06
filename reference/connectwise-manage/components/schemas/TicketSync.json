@@ -1,0 +1,63 @@
+{
+  "required": [
+    "name",
+    "vendorType",
+    "integratorLogin",
+    "company",
+    "url"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 80;"
+    },
+    "vendorType": {
+      "enum": [
+        "Zenith"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "integratorLogin": {
+      "$ref": "#/components/schemas/IntegratorLoginReference"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "url": {
+      "type": "string"
+    },
+    "userName": {
+      "type": "string"
+    },
+    "password": {
+      "type": "string"
+    },
+    "psg": {
+      "type": "string"
+    },
+    "problemDescriptionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "internalAnalysisFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "resolutionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

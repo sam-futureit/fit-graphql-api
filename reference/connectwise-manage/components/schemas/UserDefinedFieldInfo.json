@@ -1,0 +1,117 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "description": "ID of the custom user defined field",
+      "format": "int32"
+    },
+    "podId": {
+      "type": "integer",
+      "description": "Id of the Pod where the custom field will be placed",
+      "format": "int32",
+      "nullable": true
+    },
+    "caption": {
+      "type": "string",
+      "description": "Field caption"
+    },
+    "sequenceNumber": {
+      "type": "integer",
+      "description": "Must be between 1 and 500.  This defines the order in which the custom fields will appear",
+      "format": "int32",
+      "nullable": true
+    },
+    "helpText": {
+      "type": "string",
+      "description": "Help text to accompany the custom field"
+    },
+    "fieldTypeIdentifier": {
+      "enum": [
+        "TextArea",
+        "Button",
+        "Currency",
+        "Date",
+        "Hyperlink",
+        "IPAddress",
+        "Checkbox",
+        "Number",
+        "Percent",
+        "PhoneNumber",
+        "Text",
+        "Password"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "numberDecimals": {
+      "type": "integer",
+      "description": "Only valid for Number or percent",
+      "format": "int32",
+      "nullable": true
+    },
+    "entryTypeIdentifier": {
+      "enum": [
+        "Date",
+        "EntryField",
+        "List",
+        "Option"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "requiredFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "displayOnScreenFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "readOnlyFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "listViewFlag": {
+      "type": "boolean",
+      "description": "Denotes that this custom field is included on a list view",
+      "nullable": true
+    },
+    "buttonUrl": {
+      "type": "string",
+      "description": "Only available with Button Field Type. Required when entryTypeIdentifier is button"
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/UserDefinedFieldOption"
+      }
+    },
+    "businessUnitIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      },
+      "description": "List of business unit ids using custom field"
+    },
+    "locationIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      },
+      "description": "List of locations ids using custom field"
+    },
+    "dateCreated": {
+      "type": "string",
+      "description": "Date in UTC the custom field was created"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "required": [
+    "rateType",
+    "billTime"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "workType": {
+      "$ref": "#/components/schemas/WorkTypeReference"
+    },
+    "location": {
+      "$ref": "#/components/schemas/OwnerLevelReference"
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "rateType": {
+      "enum": [
+        "AdjAmount",
+        "Custom",
+        "Multiplier"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billTime": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "rate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "hoursMax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "hoursMin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "roundBillHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "overageRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "overageRateType": {
+      "enum": [
+        "AdjAmount",
+        "Custom",
+        "Multiplier"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "agreementLimit": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "site": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "effectiveDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "endingDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "agreementId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

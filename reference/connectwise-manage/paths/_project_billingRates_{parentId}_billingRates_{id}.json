@@ -1,0 +1,66 @@
+{
+  "patch": {
+    "tags": [
+      "ProjectBillingRates"
+    ],
+    "summary": "Patch ProjectBillingRate",
+    "operationId": "patchProjectBillingRatesByParentIdBillingRatesById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "billingRateId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "projectId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "List of PatchOperation",
+      "content": {
+        "application/json": {
+          "schema": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PatchOperation"
+            }
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "ProjectBillingRate",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/ProjectBillingRate"
+            }
+          }
+        }
+      }
+    }
+  }
+}

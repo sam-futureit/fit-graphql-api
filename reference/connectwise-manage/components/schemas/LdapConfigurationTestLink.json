@@ -1,0 +1,12 @@
+{
+  "required": [
+    "Server"
+  ],
+  "type": "object",
+  "properties": {
+    "server": {
+      "type": "string",
+      "description": " Max length: 200;"
+    }
+  }
+}

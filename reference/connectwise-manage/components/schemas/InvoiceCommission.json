@@ -1,0 +1,73 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "percent": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "splitPercent": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "adjustment": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "netAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "amount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "invoice": {
+      "$ref": "#/components/schemas/InvoiceReference"
+    },
+    "opportunity": {
+      "$ref": "#/components/schemas/OpportunityReference"
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "activity": {
+      "$ref": "#/components/schemas/ActivityReference"
+    },
+    "ticket": {
+      "$ref": "#/components/schemas/TicketReference"
+    },
+    "project": {
+      "$ref": "#/components/schemas/ProjectReference"
+    },
+    "salesOrder": {
+      "$ref": "#/components/schemas/SalesOrderReference"
+    },
+    "adjustedBy": {
+      "type": "string"
+    },
+    "adjustedDate": {
+      "type": "string"
+    },
+    "adjustmentReason": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

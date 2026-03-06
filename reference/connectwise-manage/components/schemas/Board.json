@@ -1,0 +1,309 @@
+{
+  "required": [
+    "name",
+    "location",
+    "department"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "signOffTemplate": {
+      "$ref": "#/components/schemas/ServiceSignoffReference"
+    },
+    "sendToContactFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "contactTemplate": {
+      "$ref": "#/components/schemas/ServiceEmailTemplateReference"
+    },
+    "sendToResourceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "resourceTemplate": {
+      "$ref": "#/components/schemas/ServiceEmailTemplateReference"
+    },
+    "projectFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "showDependenciesFlag": {
+      "type": "boolean",
+      "description": "This field only shows if it is Project Board.",
+      "nullable": true
+    },
+    "showEstimatesFlag": {
+      "type": "boolean",
+      "description": "This field only shows if it is Project Board.",
+      "nullable": true
+    },
+    "boardIcon": {
+      "$ref": "#/components/schemas/DocumentReference"
+    },
+    "billTicketsAfterClosedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billTicketSeparatelyFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billUnapprovedTimeExpenseFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "overrideBillingSetupFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "dispatchMember": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "serviceManagerMember": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "dutyManagerMember": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "oncallMember": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "workRole": {
+      "$ref": "#/components/schemas/WorkRoleReference"
+    },
+    "workType": {
+      "$ref": "#/components/schemas/WorkTypeReference"
+    },
+    "billTime": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billExpense": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billProduct": {
+      "enum": [
+        "Billable",
+        "DoNotBill",
+        "NoCharge",
+        "NoDefault"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "autoCloseStatus": {
+      "$ref": "#/components/schemas/ServiceStatusReference"
+    },
+    "autoAssignNewTicketsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "autoAssignNewECTicketsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "autoAssignNewPortalTicketsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "discussionsLockedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeEntryLockedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "notifyEmailFrom": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "notifyEmailFromName": {
+      "type": "string",
+      "description": " Max length: 60;"
+    },
+    "closedLoopDiscussionsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "closedLoopResolutionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "closedLoopInternalAnalysisFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeEntryDiscussionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeEntryResolutionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeEntryInternalAnalysisFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "problemSort": {
+      "enum": [
+        "Ascending",
+        "Descending"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "resolutionSort": {
+      "enum": [
+        "Ascending",
+        "Descending"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "internalAnalysisSort": {
+      "enum": [
+        "Ascending",
+        "Descending"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "emailConnectorAllowReopenClosedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "emailConnectorReopenStatus": {
+      "$ref": "#/components/schemas/ServiceStatusReference"
+    },
+    "emailConnectorReopenResourcesFlag": {
+      "type": "boolean",
+      "description": "This field can only be set when emailConnectorAllowReopenClosed is true.",
+      "nullable": true
+    },
+    "emailConnectorNewTicketNoMatchFlag": {
+      "type": "boolean",
+      "description": "This field can only be set when emailConnectorAllowReopenClosed is true.",
+      "nullable": true
+    },
+    "emailConnectorNeverReopenByDaysFlag": {
+      "type": "boolean",
+      "description": "This field can only be set when emailConnectorAllowReopenClosed is true.",
+      "nullable": true
+    },
+    "emailConnectorReopenDaysLimit": {
+      "type": "integer",
+      "description": "This field can only be set when emailConnectorNeverReopenByDaysFlag and emailConnectorAllowReopenClosed are both true\n            This field is required when emailConnectorNeverReopenByDaysFlag is true.",
+      "format": "int32",
+      "nullable": true
+    },
+    "emailConnectorNeverReopenByDaysClosedFlag": {
+      "type": "boolean",
+      "description": "This field can only be set when emailConnectorAllowReopenClosed is true.",
+      "nullable": true
+    },
+    "emailConnectorReopenDaysClosedLimit": {
+      "type": "integer",
+      "description": "This field can only be set when emailConnectorNeverReopenByDaysClosedFlag and emailConnectorAllowReopenClosed are both true\n            This field is required when emailConnectorNeverReopenByDaysClosedFlag is true.",
+      "format": "int32",
+      "nullable": true
+    },
+    "useMemberDisplayNameFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "sendToCCFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "autoAssignTicketOwnerFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "autoAssignLimitFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "autoAssignLimitAmount": {
+      "type": "integer",
+      "description": "This field can only be set when autoAssignLimitFlag is true",
+      "format": "int32",
+      "nullable": true
+    },
+    "closedLoopAllFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "percentageCalculation": {
+      "enum": [
+        "ActualHours",
+        "Manual",
+        "ClosedPhases",
+        "ClosedTickets"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "allSort": {
+      "enum": [
+        "Ascending",
+        "Descending"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "markFirstNoteIssueFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictBoardByDefaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "sendToBundledFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "connectWiseId": {
+      "type": "string"
+    }
+  }
+}

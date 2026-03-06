@@ -1,0 +1,33 @@
+{
+  "required": [
+    "username",
+    "member"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "managedDevicesIntegration": {
+      "$ref": "#/components/schemas/ManagedDevicesIntegrationReference"
+    },
+    "username": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "password": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

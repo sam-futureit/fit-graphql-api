@@ -1,0 +1,230 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "departmentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "creditAccount": {
+      "type": "string"
+    },
+    "expenseDetailId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "expenseType": {
+      "$ref": "#/components/schemas/ExpenseTypeReference"
+    },
+    "classification": {
+      "enum": [
+        "NonReimbursable",
+        "Reimbursable",
+        "Personal"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "glType": {
+      "enum": [
+        "AP",
+        "AR",
+        "EE",
+        "EI",
+        "EO",
+        "IA",
+        "IT",
+        "P",
+        "PF",
+        "R",
+        "RA",
+        "RD",
+        "RE",
+        "RP",
+        "ST",
+        "SD",
+        "ET",
+        "FT",
+        "PT",
+        "WP",
+        "WR"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "dateExpense": {
+      "type": "string"
+    },
+    "chargeCode": {
+      "$ref": "#/components/schemas/ChargeCodeReference"
+    },
+    "chargeDescription": {
+      "type": "string"
+    },
+    "inPolicy": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "paymentMethod": {
+      "$ref": "#/components/schemas/PaymentMethodReference"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "total": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "billableAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "nonBillableAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "agreementAmountCovered": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "ticket": {
+      "$ref": "#/components/schemas/TicketReference"
+    },
+    "project": {
+      "$ref": "#/components/schemas/ProjectReference"
+    },
+    "projectPhase": {
+      "$ref": "#/components/schemas/ProjectPhaseReference"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "avalaraTaxFlag": {
+      "type": "boolean",
+      "description": "Used to determine if Avalara tax is enabled.",
+      "nullable": true
+    },
+    "itemTaxableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "salesTaxAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "stateTaxFlag": {
+      "type": "boolean",
+      "description": "Set to true if transaction is taxable at the state level.",
+      "nullable": true
+    },
+    "stateTaxXref": {
+      "type": "string"
+    },
+    "stateTaxAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "countyTaxFlag": {
+      "type": "boolean",
+      "description": "Set to true if transaction is taxable at the county level.",
+      "nullable": true
+    },
+    "countyTaxXref": {
+      "type": "string"
+    },
+    "countyTaxAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "cityTaxFlag": {
+      "type": "boolean",
+      "description": "Set to true if transaction is taxable at the city level.",
+      "nullable": true
+    },
+    "cityTaxXref": {
+      "type": "string"
+    },
+    "cityTaxAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "countryTaxFlag": {
+      "type": "boolean",
+      "description": "Set to true if transaction is taxable at the country level.",
+      "nullable": true
+    },
+    "countryTaxXref": {
+      "type": "string"
+    },
+    "countryTaxAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "compositeTaxFlag": {
+      "type": "boolean",
+      "description": "Set to true if transaction is taxable at the composite level.",
+      "nullable": true
+    },
+    "compositeTaxXref": {
+      "type": "string"
+    },
+    "compositeTaxAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "levelSixTaxFlag": {
+      "type": "boolean",
+      "description": "Set to true if transaction is taxable at level six.",
+      "nullable": true
+    },
+    "levelSixTaxXref": {
+      "type": "string"
+    },
+    "levelSixTaxAmount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "dateClosed": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

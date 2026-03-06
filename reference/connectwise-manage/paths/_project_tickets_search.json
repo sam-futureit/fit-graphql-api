@@ -1,0 +1,46 @@
+{
+  "post": {
+    "tags": [
+      "ProjectTickets"
+    ],
+    "summary": "Post List of ProjectTicket",
+    "operationId": "postProjectTicketsSearch",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "filterValues",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/FilterValues"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "List of ProjectTicket",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/ProjectTicket"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

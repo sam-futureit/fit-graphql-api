@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "documentDate": {
+      "type": "string"
+    },
+    "documentType": {
+      "type": "string"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "glTypeId": {
+      "type": "string"
+    },
+    "glClass": {
+      "type": "string"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "memo": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "total": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    }
+  }
+}

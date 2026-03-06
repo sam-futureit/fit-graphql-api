@@ -1,0 +1,48 @@
+{
+  "required": [
+    "group"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "description": " Required On Updates;",
+      "format": "int32"
+    },
+    "group": {
+      "$ref": "#/components/schemas/GroupReference"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "defaultContactFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "allContactsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "removeAllContactsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "unsubscribeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "contactIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

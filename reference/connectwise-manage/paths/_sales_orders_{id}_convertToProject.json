@@ -1,0 +1,53 @@
+{
+  "post": {
+    "tags": [
+      "Orders"
+    ],
+    "summary": "Post ApiProject",
+    "operationId": "postSalesOrdersByIdConvertToProject",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "orderId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "conversion",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/OrderToProjectConversion"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "201": {
+        "description": "ApiProject",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/Project"
+            }
+          }
+        }
+      }
+    }
+  }
+}

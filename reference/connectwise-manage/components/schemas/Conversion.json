@@ -1,0 +1,29 @@
+{
+  "required": [
+    "uomType"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "quantity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "uomType": {
+      "$ref": "#/components/schemas/UnitOfMeasureReference"
+    },
+    "parentUOM": {
+      "$ref": "#/components/schemas/UnitOfMeasureReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

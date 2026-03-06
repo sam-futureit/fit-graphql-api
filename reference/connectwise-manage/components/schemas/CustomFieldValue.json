@@ -1,0 +1,52 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "caption": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "TextArea",
+        "Button",
+        "Currency",
+        "Date",
+        "Hyperlink",
+        "IPAddress",
+        "Checkbox",
+        "Number",
+        "Percent",
+        "PhoneNumber",
+        "Text",
+        "Password"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "entryMethod": {
+      "enum": [
+        "Date",
+        "EntryField",
+        "List",
+        "Option"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "numberOfDecimals": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "value": {
+      "type": "object"
+    },
+    "connectWiseId": {
+      "type": "string"
+    }
+  }
+}

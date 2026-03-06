@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "srStatusId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "order": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "name": {
+      "type": "string"
+    }
+  }
+}

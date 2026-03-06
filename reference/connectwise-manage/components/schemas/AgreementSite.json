@@ -1,0 +1,35 @@
+{
+  "required": [
+    "company"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "site": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "agreementId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

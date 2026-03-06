@@ -1,0 +1,59 @@
+{
+  "required": [
+    "description"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "description": {
+      "type": "string"
+    },
+    "phoneFlag": {
+      "type": "boolean",
+      "description": "Gets or sets at least one flag is required to be true -- phone, fax, or email.",
+      "nullable": true
+    },
+    "faxFlag": {
+      "type": "boolean",
+      "description": "Gets or sets at least one flag is required to be true -- phone, fax, or email.",
+      "nullable": true
+    },
+    "emailFlag": {
+      "type": "boolean",
+      "description": "Gets or sets at least one flag is required to be true -- phone, fax, or email.",
+      "nullable": true
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "exchangeXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "iphoneXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "androidXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "googleXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "disabled": {
+      "type": "boolean"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

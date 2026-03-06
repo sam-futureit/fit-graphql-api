@@ -1,0 +1,77 @@
+{
+  "type": "object",
+  "properties": {
+    "taxIntegrationType": {
+      "enum": [
+        "Avalara"
+      ],
+      "type": "string"
+    },
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "accountNumber": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "licenseKey": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "serviceUrl": {
+      "type": "string",
+      "description": " Max length: 250;"
+    },
+    "companyCode": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "timeTaxCode": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "expenseTaxCode": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "productTaxCode": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "invoiceAmountTaxCode": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "enabledFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "commitTransactionsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "salesInvoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "freightTaxCode": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "accountingIntegrationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "taxLineFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

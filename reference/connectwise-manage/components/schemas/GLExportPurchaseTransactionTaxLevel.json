@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "taxCodeXref": {
+      "type": "string"
+    },
+    "taxLevel": {
+      "type": "integer",
+      "format": "int32"
+    }
+  }
+}

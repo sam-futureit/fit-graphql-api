@@ -1,0 +1,55 @@
+{
+  "required": [
+    "ticketId"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "ticketId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "emailAddress": {
+      "type": "string"
+    },
+    "footerResponse": {
+      "type": "string"
+    },
+    "contactMeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "contact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/SurveyResultDetail"
+      }
+    },
+    "totalPoints": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "surveyId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

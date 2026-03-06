@@ -1,0 +1,110 @@
+{
+  "required": [
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "description": "Gets or sets and Sets\n            An existing Portal Configuration id is required when copying a Portal Configuration.",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 150;"
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "loginBackgroundColor": {
+      "type": "string",
+      "description": " Max length: 7;"
+    },
+    "portalBackgroundColor": {
+      "type": "string",
+      "description": " Max length: 7;"
+    },
+    "menuColor": {
+      "type": "string",
+      "description": " Max length: 7;"
+    },
+    "buttonColor": {
+      "type": "string",
+      "description": " Max length: 7;"
+    },
+    "headerColor": {
+      "type": "string",
+      "description": " Max length: 7;"
+    },
+    "url": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "language": {
+      "enum": [
+        "English",
+        "Spanish",
+        "French",
+        "British",
+        "Australian",
+        "BrazilianPortuguese",
+        "CanadianFrench",
+        "German",
+        "NewZealand",
+        "Dutch"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "welcomeText": {
+      "type": "string",
+      "description": " Max length: 4000;"
+    },
+    "boardIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "agreementTypeIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "configTypeIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "locationIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "portalImageCopySuccessFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "displayVendorFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

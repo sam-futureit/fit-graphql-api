@@ -1,0 +1,140 @@
+{
+  "delete": {
+    "tags": [
+      "OpportunityForecasts"
+    ],
+    "summary": "Delete Forecast",
+    "operationId": "deleteSalesOpportunitiesByParentIdForecast",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "opportunityId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "No Content"
+      }
+    }
+  },
+  "put": {
+    "tags": [
+      "OpportunityForecasts"
+    ],
+    "summary": "Put Forecast",
+    "operationId": "putSalesOpportunitiesByParentIdForecast",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "opportunityId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "forecast",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/Forecast"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "Forecast",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/Forecast"
+            }
+          }
+        }
+      }
+    }
+  },
+  "patch": {
+    "tags": [
+      "OpportunityForecasts"
+    ],
+    "summary": "Patch Forecast",
+    "operationId": "patchSalesOpportunitiesByParentIdForecast",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "opportunityId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "List of PatchOperation",
+      "content": {
+        "application/json": {
+          "schema": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PatchOperation"
+            }
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "Forecast",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/Forecast"
+            }
+          }
+        }
+      }
+    }
+  }
+}

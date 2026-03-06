@@ -1,0 +1,37 @@
+{
+  "type": "object",
+  "properties": {
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "vendor": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "vendorNumber": {
+      "type": "string"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "contact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "billingTerms": {
+      "$ref": "#/components/schemas/BillingTermsReference"
+    },
+    "dueDays": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "site": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    }
+  }
+}

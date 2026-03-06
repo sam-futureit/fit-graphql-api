@@ -1,0 +1,106 @@
+{
+  "required": [
+    "name",
+    "ssoType",
+    "locationIds"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "description": "Unique identifier of the SSO Configuration",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": "Descriptor of the SSO Configuration Max length: 100;"
+    },
+    "ssoType": {
+      "enum": [
+        "CWSSO",
+        "SAML"
+      ],
+      "type": "string",
+      "description": "Type of SSO Configuration",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "description": "Whether the SSO configuration is not active",
+      "nullable": true
+    },
+    "samlEntityId": {
+      "type": "string",
+      "description": "SAML Identity Provider Id Max length: 1000;"
+    },
+    "samlSignInUrl": {
+      "type": "string",
+      "description": "Sign in url for the SAML Identity Provider Max length: 1000;"
+    },
+    "samlIdpCertificate": {
+      "type": "string",
+      "description": "Public certificate for Identity Provider signatures"
+    },
+    "samlCertificateName": {
+      "type": "string",
+      "description": "Name of the SAML certificate. Metadata on SAML_Idp_Certificate"
+    },
+    "samlCertificateIssuedTo": {
+      "type": "string",
+      "description": "Who the SAML certificate was issued to. Metadata on SAML_Idp_Certificate"
+    },
+    "samlCertificateThumbprint": {
+      "type": "string",
+      "description": "Thumbprint of the SAML certificate. Metadata on SAML_Idp_Certificate"
+    },
+    "samlCertificateValidFrom": {
+      "type": "string",
+      "description": "Date when the SAML certificate becomes valid. Metadata on SAML_Idp_Certificate",
+      "format": "date-time"
+    },
+    "samlCertificateValidTo": {
+      "type": "string",
+      "description": "Date when the SAML certificate is no longer valid. Metadata on SAML_Idp_Certificate",
+      "format": "date-time"
+    },
+    "locationIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      },
+      "description": "The locations where the SAML Idp Configuration is used"
+    },
+    "clientId": {
+      "type": "string",
+      "description": "Client identity for this configuration of ConnectWise SSO Max length: 1000;"
+    },
+    "stsBaseUrl": {
+      "type": "string",
+      "description": "Sign in URL for ConnectWise SSO"
+    },
+    "stsUserAdminUrl": {
+      "type": "string",
+      "description": "User Admin Url for ConnectWise SSO"
+    },
+    "token": {
+      "type": "string"
+    },
+    "submittedMemberCount": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "allMembersSubmitted": {
+      "type": "boolean"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "isSsoOnByDefault": {
+      "type": "boolean"
+    }
+  }
+}

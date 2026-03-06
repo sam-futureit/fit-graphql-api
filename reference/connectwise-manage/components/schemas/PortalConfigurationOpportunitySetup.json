@@ -1,0 +1,151 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "opportunityStatusRecIDs": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "addAllOpportunityStatuses": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "removeAllOpportunityStatuses": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "opportunityTypeRecIDs": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "addAllOpportunityTypes": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "removeAllOpportunityTypes": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictViewByOpportunityStatusFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "restrictViewByOpportunityTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "acceptanceChangeStatusFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "acceptanceCreateActivityFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "acceptanceOpportunityStatus": {
+      "$ref": "#/components/schemas/OpportunityStatusReference"
+    },
+    "acceptanceSendEmailFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "acceptanceEmailFromFirstName": {
+      "type": "string"
+    },
+    "acceptanceEmailFromLastName": {
+      "type": "string"
+    },
+    "acceptanceEmailSubject": {
+      "type": "string"
+    },
+    "acceptanceEmailBody": {
+      "type": "string"
+    },
+    "acceptanceFromEmail": {
+      "type": "string",
+      "description": "Gets or sets\n            required when acceptanceSendEmailFlag is true."
+    },
+    "acceptanceEmailActivityType": {
+      "$ref": "#/components/schemas/ActivityTypeReference"
+    },
+    "acceptanceEmailAssignedByMember": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "rejectionChangeStatusFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "rejectionCreateActivityFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "rejectionOpportunityStatus": {
+      "$ref": "#/components/schemas/OpportunityStatusReference"
+    },
+    "rejectionSendEmailFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "rejectionEmailFromFirstName": {
+      "type": "string"
+    },
+    "rejectionEmailFromLastName": {
+      "type": "string"
+    },
+    "rejectionFromEmail": {
+      "type": "string",
+      "description": "Gets or sets\n            required when rejectionSendEmailFlag is true."
+    },
+    "rejectionEmailSubject": {
+      "type": "string"
+    },
+    "rejectionEmailBody": {
+      "type": "string"
+    },
+    "rejectionEmailActivityType": {
+      "$ref": "#/components/schemas/ActivityTypeReference"
+    },
+    "rejectionEmailAssignedByMember": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "confirmationSendEmailFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "confirmationEmailUseDefaultCompanyEmailAddressFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "confirmationEmailFromFirstName": {
+      "type": "string"
+    },
+    "confirmationEmailFromLastName": {
+      "type": "string"
+    },
+    "confirmationFromEmail": {
+      "type": "string",
+      "description": "Gets or sets\n            required when confirmationSendEmailFlag is true."
+    },
+    "confirmationEmailSubject": {
+      "type": "string"
+    },
+    "confirmationEmailBody": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

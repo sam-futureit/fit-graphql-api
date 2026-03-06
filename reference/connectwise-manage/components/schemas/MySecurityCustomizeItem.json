@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "customizeIdentifier": {
+      "enum": [
+        "CompanyReports",
+        "FinanceReports",
+        "MarketingReports",
+        "ProcurementReports",
+        "ProjectReports",
+        "SalesReports",
+        "ServiceReports",
+        "SystemReports",
+        "TimeAndExpenseReports",
+        "CompanyConfigurations",
+        "FinanceAgreements",
+        "ProjectScheduling",
+        "ServiceResourceScheduling",
+        "SystemManageHostedApi",
+        "SystemMyAccount",
+        "SystemCustomMenuEntry",
+        "SystemMassMaintenance",
+        "SystemTableSetup"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "itemIdentifier": {
+      "type": "string"
+    }
+  }
+}

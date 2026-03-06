@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "fileExtension": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "mimeType": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

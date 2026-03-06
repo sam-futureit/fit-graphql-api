@@ -1,0 +1,52 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "includeExcludeType": {
+      "enum": [
+        "All",
+        "M365Property",
+        "None"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "propertyType": {
+      "enum": [
+        "City",
+        "DepartmentContactSync",
+        "Email",
+        "DistributionGroup",
+        "JobTitle",
+        "AssignedLicenses",
+        "DisplayName",
+        "OfficeLocation",
+        "ReportManager",
+        "State",
+        "EmployeeType",
+        "UserType"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "excludeIncludeFlag": {
+      "type": "boolean"
+    },
+    "wildCard": {
+      "type": "string"
+    },
+    "companyRecID": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

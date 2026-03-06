@@ -1,0 +1,43 @@
+{
+  "post": {
+    "tags": [
+      "PortalConfigurations"
+    ],
+    "summary": "Post PortalConfiguration",
+    "operationId": "postCompanyPortalConfigurationsCopy",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "copy",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/PortalConfiguration"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "PortalConfiguration",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/PortalConfiguration"
+            }
+          }
+        }
+      }
+    }
+  }
+}

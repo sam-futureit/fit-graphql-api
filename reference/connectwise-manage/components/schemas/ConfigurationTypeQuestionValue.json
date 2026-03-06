@@ -1,0 +1,36 @@
+{
+  "required": [
+    "value"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "configurationType": {
+      "$ref": "#/components/schemas/ConfigurationTypeReference"
+    },
+    "question": {
+      "$ref": "#/components/schemas/ConfigurationTypeQuestionReference"
+    },
+    "value": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

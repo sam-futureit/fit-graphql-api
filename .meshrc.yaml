@@ -1,0 +1,40 @@
+sources:
+  - name: ConnectWise
+    handler:
+      openapi:
+        source: ./reference/connectwise-manage/connectwise-manage.json
+    transforms:
+      - filterSchema:
+          mode: bare
+          filters:
+            - Query.{companies, tickets}
+
+  - name: Huntress
+    handler:
+      openapi:
+        source: ./reference/huntress/huntress-api-reference.json
+    transforms:
+      - filterSchema:
+          mode: bare
+          filters:
+            - Query.{organizations, incidents, agents}
+
+  - name: CIPP
+    handler:
+      openapi:
+        source: ./reference/cipp/openapi.json
+    transforms:
+      - filterSchema:
+          mode: bare
+          filters:
+            - Query.{listTenants, listUsers}
+
+  - name: MSGraph
+    handler:
+      openapi:
+        source: ./reference/msgraph/1.0.yml
+    transforms:
+      - filterSchema:
+          mode: bare
+          filters:
+            - Query.{user, users}

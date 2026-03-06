@@ -1,0 +1,24 @@
+{
+  "required": [
+    "type"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "type": {
+      "$ref": "#/components/schemas/ExpenseTypeReference"
+    },
+    "chargeCode": {
+      "$ref": "#/components/schemas/ChargeCodeReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

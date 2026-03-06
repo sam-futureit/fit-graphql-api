@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "properties": {
+    "parentType": {
+      "type": "string"
+    },
+    "convertedTo": {
+      "$ref": "#/components/schemas/ConversionTypeReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

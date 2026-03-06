@@ -1,0 +1,51 @@
+{
+  "required": [
+    "rateType"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "type": {
+      "$ref": "#/components/schemas/AgreementTypeReference"
+    },
+    "workRole": {
+      "$ref": "#/components/schemas/WorkRoleReference"
+    },
+    "effectiveDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "endingDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "rate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "rateType": {
+      "enum": [
+        "AdjAmount",
+        "Custom",
+        "Multiplier"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "limitTo": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

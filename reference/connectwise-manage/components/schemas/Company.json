@@ -1,0 +1,277 @@
+{
+  "required": [
+    "identifier",
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "identifier": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "status": {
+      "$ref": "#/components/schemas/CompanyStatusReference"
+    },
+    "addressLine1": {
+      "type": "string",
+      "description": "Gets or sets at least one address field is required -- addressLine1, addressLine2, city, state, zip and/or country. Max length: 50;"
+    },
+    "addressLine2": {
+      "type": "string",
+      "description": "Gets or sets at least one address field is required -- addressLine1, addressLine2, city, state, zip and/or country. Max length: 50;"
+    },
+    "city": {
+      "type": "string",
+      "description": "Gets or sets at least one address field is required -- addressLine1, addressLine2, city, state, zip and/or country. Max length: 50;"
+    },
+    "state": {
+      "type": "string",
+      "description": "Gets or sets at least one address field is required -- addressLine1, addressLine2, city, state, zip and/or country. Max length: 50;"
+    },
+    "zip": {
+      "type": "string",
+      "description": "Gets or sets at least one address field is required -- addressLine1, addressLine2, city, state, zip and/or country. Max length: 12;"
+    },
+    "country": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "phoneNumber": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "faxNumber": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "website": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "territory": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "market": {
+      "$ref": "#/components/schemas/MarketDescriptionReference"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "defaultContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "dateAcquired": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sicCode": {
+      "$ref": "#/components/schemas/SicCodeReference"
+    },
+    "parentCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "annualRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "creditLimit": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "additionalDebt": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "numberOfEmployees": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "yearEstablished": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "revenueYear": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "ownershipType": {
+      "$ref": "#/components/schemas/OwnershipTypeReference"
+    },
+    "timeZoneSetup": {
+      "$ref": "#/components/schemas/TimeZoneSetupReference"
+    },
+    "leadSource": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "leadFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "unsubscribeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "calendar": {
+      "$ref": "#/components/schemas/CalendarReference"
+    },
+    "userDefinedField1": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField2": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField3": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField4": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField5": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField6": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField7": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField8": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField9": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "userDefinedField10": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "vendorIdentifier": {
+      "type": "string"
+    },
+    "taxIdentifier": {
+      "type": "string"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "billingTerms": {
+      "$ref": "#/components/schemas/BillingTermsReference"
+    },
+    "invoiceTemplate": {
+      "$ref": "#/components/schemas/InvoiceTemplateReference"
+    },
+    "pricingSchedule": {
+      "$ref": "#/components/schemas/PricingScheduleReference"
+    },
+    "companyEntityType": {
+      "$ref": "#/components/schemas/EntityTypeReference"
+    },
+    "billToCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "billingSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "billingContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "invoiceDeliveryMethod": {
+      "$ref": "#/components/schemas/BillingDeliveryReference"
+    },
+    "invoiceToEmailAddress": {
+      "type": "string"
+    },
+    "invoiceCCEmailAddress": {
+      "type": "string"
+    },
+    "deletedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "dateDeleted": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "deletedBy": {
+      "type": "string"
+    },
+    "mobileGuid": {
+      "type": "string",
+      "format": "uuid",
+      "nullable": true
+    },
+    "facebookUrl": {
+      "type": "string"
+    },
+    "twitterUrl": {
+      "type": "string"
+    },
+    "linkedInUrl": {
+      "type": "string"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "territoryManager": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "resellerIdentifier": {
+      "type": "string"
+    },
+    "isVendorFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "types": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CompanyTypeReference"
+      },
+      "description": "Gets or sets integrer array of Company_Type_Recids to be assigned to company that can be passed in only during new company creation (post)\n            To update existing companies type, use the /company/companyTypeAssociations or /company/companies/{ID}/typeAssociations endpoints."
+    },
+    "site": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "integratorTags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

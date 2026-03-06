@@ -1,0 +1,25 @@
+{
+  "required": [
+    "contact"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "projectId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "contact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

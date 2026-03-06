@@ -1,0 +1,25 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "billableAmount": {
+      "type": "number",
+      "format": "double"
+    },
+    "cost": {
+      "type": "number",
+      "format": "double"
+    },
+    "margin": {
+      "type": "number",
+      "format": "double"
+    },
+    "percent": {
+      "type": "number",
+      "format": "double"
+    }
+  }
+}

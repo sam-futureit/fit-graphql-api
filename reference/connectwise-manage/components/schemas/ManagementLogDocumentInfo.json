@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "fullPathFileName": {
+      "type": "string"
+    },
+    "fileSize": {
+      "type": "string"
+    }
+  }
+}

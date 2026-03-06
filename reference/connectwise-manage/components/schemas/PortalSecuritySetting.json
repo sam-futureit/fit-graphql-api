@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "functionIdentifier": {
+      "type": "string"
+    },
+    "functionDescription": {
+      "type": "string"
+    },
+    "levelOne": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelTwo": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelThree": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelFour": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelFive": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "levelSix": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

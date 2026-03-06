@@ -1,0 +1,45 @@
+{
+  "delete": {
+    "tags": [
+      "AgreementWorkRoleExclusions"
+    ],
+    "summary": "Delete AgreementWorkRoleExclusion",
+    "operationId": "deleteFinanceAgreementsByParentIdWorkRoleExclusionsById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "workRoleExclusionId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "agreementId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "No Content"
+      }
+    }
+  }
+}

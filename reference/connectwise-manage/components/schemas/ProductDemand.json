@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "properties": {
+    "productRecId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "quantity": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "cost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    }
+  }
+}

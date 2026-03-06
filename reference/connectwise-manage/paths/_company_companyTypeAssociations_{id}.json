@@ -1,0 +1,250 @@
+{
+  "get": {
+    "tags": [
+      "CompanyTypeAssociations"
+    ],
+    "summary": "Get CompanyTypeAssociation",
+    "operationId": "getCompanyCompanyTypeAssociationsById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "companyTypeAssociationId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "conditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "childConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "customFieldConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "orderBy",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "fields",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "page",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageSize",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageId",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "CompanyTypeAssociation",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/Company.CompanyTypeAssociation"
+            }
+          }
+        }
+      }
+    }
+  },
+  "delete": {
+    "tags": [
+      "CompanyTypeAssociations"
+    ],
+    "summary": "Delete CompanyTypeAssociation",
+    "operationId": "deleteCompanyCompanyTypeAssociationsById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "companyTypeAssociationId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "No Content"
+      }
+    }
+  },
+  "put": {
+    "tags": [
+      "CompanyTypeAssociations"
+    ],
+    "summary": "Put CompanyTypeAssociation",
+    "operationId": "putCompanyCompanyTypeAssociationsById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "companyTypeAssociationId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "companyTypeAssociation",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/Company.CompanyTypeAssociation"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "CompanyTypeAssociation",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/Company.CompanyTypeAssociation"
+            }
+          }
+        }
+      }
+    }
+  },
+  "patch": {
+    "tags": [
+      "CompanyTypeAssociations"
+    ],
+    "summary": "Patch CompanyTypeAssociation",
+    "operationId": "patchCompanyCompanyTypeAssociationsById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "companyTypeAssociationId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "List of PatchOperation",
+      "content": {
+        "application/json": {
+          "schema": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PatchOperation"
+            }
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "CompanyTypeAssociation",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/Company.CompanyTypeAssociation"
+            }
+          }
+        }
+      }
+    }
+  }
+}

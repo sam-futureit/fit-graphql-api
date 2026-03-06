@@ -1,0 +1,47 @@
+{
+  "required": [
+    "processedRecordIds"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "batchIdentifier": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "glInterfaceIdentifier": {
+      "type": "string"
+    },
+    "exportInvoicesFlag": {
+      "type": "boolean",
+      "description": "Batch must export Invoices, Expenses or Products.",
+      "nullable": true
+    },
+    "exportExpensesFlag": {
+      "type": "boolean",
+      "description": "Batch must export Invoices, Expenses or Products.",
+      "nullable": true
+    },
+    "exportProductsFlag": {
+      "type": "boolean",
+      "description": "Batch must export Invoices, Expenses or Products.",
+      "nullable": true
+    },
+    "processedRecordIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32",
+        "nullable": true
+      },
+      "description": "GL Entry RecIDs."
+    },
+    "summarizeExpenses": {
+      "type": "boolean",
+      "nullable": true
+    }
+  }
+}

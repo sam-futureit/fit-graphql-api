@@ -1,0 +1,54 @@
+{
+  "required": [
+    "priority"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "priority": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "respondHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "respondPercent": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "planWithin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "planWithinPercent": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "resolutionHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "resolutionPercent": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "sla": {
+      "$ref": "#/components/schemas/SLAReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

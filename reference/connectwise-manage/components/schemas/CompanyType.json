@@ -1,0 +1,41 @@
+{
+  "required": [
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "vendorFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceAlertFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceAlertMessage": {
+      "type": "string",
+      "description": " Max length: 150;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "connectWiseId": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "post": {
+    "tags": [
+      "Agreements"
+    ],
+    "summary": "Post CopyAgreementAction",
+    "operationId": "postFinanceAgreementsByParentIdCopy",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "agreementId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "201": {
+        "description": "CopyAgreementAction",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/Agreement"
+            }
+          }
+        }
+      }
+    }
+  }
+}

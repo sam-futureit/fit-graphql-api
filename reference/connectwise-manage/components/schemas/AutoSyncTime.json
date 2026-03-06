@@ -1,0 +1,25 @@
+{
+  "required": [
+    "syncTime",
+    "timeZone"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "syncTime": {
+      "type": "string"
+    },
+    "timeZone": {
+      "$ref": "#/components/schemas/TimeZoneSetupReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

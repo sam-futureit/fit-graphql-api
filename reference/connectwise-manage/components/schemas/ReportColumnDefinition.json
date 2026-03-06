@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string"
+    },
+    "isNullable": {
+      "type": "boolean"
+    },
+    "identityColumn": {
+      "type": "boolean"
+    }
+  }
+}

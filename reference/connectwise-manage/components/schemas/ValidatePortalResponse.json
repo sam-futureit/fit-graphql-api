@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "success": {
+      "type": "boolean"
+    },
+    "contactId": {
+      "type": "integer",
+      "format": "int32"
+    }
+  }
+}

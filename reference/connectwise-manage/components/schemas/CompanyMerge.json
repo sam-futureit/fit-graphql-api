@@ -1,0 +1,340 @@
+{
+  "required": [
+    "toCompanyId"
+  ],
+  "type": "object",
+  "properties": {
+    "toCompanyId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "identifier": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "status": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "type": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "primaryAddress": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "primaryContact": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "phone": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "fax": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "website": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "market": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "territory": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "revenue": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "revenueYear": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "numberOfEmployees": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "sicCode": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "dateAcquired": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "timeZone": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "sourceList": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "userDefinedField1": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "userDefinedField2": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "userDefinedField3": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "userDefinedField4": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "userDefinedField5": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "userDefinedField6": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "userDefinedField7": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "userDefinedField8": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "userDefinedField9": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "userDefinedField10": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billingAddress": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billingContact": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "taxCode": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "accountNumber": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "billingTerms": {
+      "enum": [
+        "From",
+        "To"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "notes": {
+      "enum": [
+        "Discard",
+        "Merge"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "sites": {
+      "enum": [
+        "Discard",
+        "Merge"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "activities": {
+      "enum": [
+        "Discard",
+        "Merge"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "opportunities": {
+      "enum": [
+        "Discard",
+        "Merge"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "services": {
+      "enum": [
+        "Discard",
+        "Merge"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "projects": {
+      "enum": [
+        "Discard",
+        "Merge"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "contacts": {
+      "enum": [
+        "Discard",
+        "Merge"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "documents": {
+      "enum": [
+        "Discard",
+        "Merge"
+      ],
+      "type": "string",
+      "nullable": true
+    }
+  }
+}

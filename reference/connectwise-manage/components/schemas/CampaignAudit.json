@@ -1,0 +1,45 @@
+{
+  "required": [
+    "emailsSent"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "emailsSent": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "emailsUnsent": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "documentsCreated": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "emailSubject": {
+      "type": "string",
+      "description": " Max length: 1000;"
+    },
+    "group": {
+      "$ref": "#/components/schemas/GroupReference"
+    },
+    "campaignId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "createdBy": {
+      "type": "string"
+    },
+    "dateCreated": {
+      "type": "string"
+    }
+  }
+}

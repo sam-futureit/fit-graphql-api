@@ -1,0 +1,43 @@
+{
+  "post": {
+    "tags": [
+      "AllowedFileType"
+    ],
+    "summary": "Post AllowedFileType",
+    "operationId": "postSystemAllowedFileTypes",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "allowedFileType",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/AllowedFileType"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "201": {
+        "description": "AllowedFileType",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/AllowedFileType"
+            }
+          }
+        }
+      }
+    }
+  }
+}

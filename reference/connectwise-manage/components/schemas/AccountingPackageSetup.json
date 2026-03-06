@@ -1,0 +1,102 @@
+{
+  "required": [
+    "accountingPackage"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "accountingPackage": {
+      "$ref": "#/components/schemas/AccountingPackageReference"
+    },
+    "directTransferFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeInvoicesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "invoiceFormat": {
+      "enum": [
+        "Default",
+        "Condensed",
+        "Detailed"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "includeExpensesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "transferExpensesAsBillFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseFormat": {
+      "enum": [
+        "Default",
+        "Condensed"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "suppressMemoFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "syncPaymentInfoFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "syncWisePayPaymentInfoFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeSalesTaxFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "enableTaxGroupsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "zeroDollarTaxAmountsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeItemsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inventorySOHFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "sendComponentAmountFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "sendUomFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeCogsEntriesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeCogsDropShipFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

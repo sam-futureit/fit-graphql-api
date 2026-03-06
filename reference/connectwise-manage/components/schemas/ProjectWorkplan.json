@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "properties": {
+    "projectId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "phases": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/ProjectWorkplanProjectPhase"
+      }
+    }
+  }
+}

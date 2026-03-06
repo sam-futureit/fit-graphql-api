@@ -1,0 +1,62 @@
+{
+  "type": "object",
+  "properties": {
+    "projectId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string"
+    },
+    "status": {
+      "$ref": "#/components/schemas/ProjectStatusReference"
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "businessUnitId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "board": {
+      "$ref": "#/components/schemas/ProjectBoardReference"
+    },
+    "manager": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "estimatedStart": {
+      "type": "string"
+    },
+    "estimatedEnd": {
+      "type": "string"
+    },
+    "copyOverNotes": {
+      "type": "boolean"
+    },
+    "includeAllDocumentsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeAllProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeDocumentIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "includeProductIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    }
+  }
+}

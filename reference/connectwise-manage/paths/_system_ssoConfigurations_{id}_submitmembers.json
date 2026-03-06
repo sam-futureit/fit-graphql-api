@@ -1,0 +1,53 @@
+{
+  "post": {
+    "tags": [
+      "SsoConfigurations"
+    ],
+    "summary": "Post SsoConfiguration",
+    "operationId": "postSystemSsoConfigurationsByIdSubmitmembers",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "ssoConfigurationId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "ssoConfiguration",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/SsoConfiguration"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "201": {
+        "description": "SsoConfiguration",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/SsoConfiguration"
+            }
+          }
+        }
+      }
+    }
+  }
+}

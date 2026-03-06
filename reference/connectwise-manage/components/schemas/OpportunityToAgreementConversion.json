@@ -1,0 +1,77 @@
+{
+  "type": "object",
+  "properties": {
+    "agreementId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string"
+    },
+    "type": {
+      "$ref": "#/components/schemas/AgreementTypeReference"
+    },
+    "startDate": {
+      "type": "string"
+    },
+    "endDate": {
+      "type": "string"
+    },
+    "noEndingDateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billCycleId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "billOneTimeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "businessUnitId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "includeAllNotesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeAllDocumentsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeAllProductsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "includeNoteIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "includeDocumentIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "includeProductIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    }
+  }
+}

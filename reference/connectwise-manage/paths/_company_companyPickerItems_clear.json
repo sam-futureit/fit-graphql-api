@@ -1,0 +1,41 @@
+{
+  "post": {
+    "tags": [
+      "CompanyPickerItems"
+    ],
+    "summary": "Post ClearPickerRequest",
+    "operationId": "postCompanyCompanyPickerItemsClear",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "clearPickerRequest",
+        "in": "path",
+        "description": "clearPickerRequest",
+        "required": true,
+        "schema": {
+          "$ref": "#/components/schemas/ClearPickerRequest"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "ClearPickerRequest",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/ClearPickerRequest"
+            }
+          }
+        }
+      }
+    }
+  }
+}

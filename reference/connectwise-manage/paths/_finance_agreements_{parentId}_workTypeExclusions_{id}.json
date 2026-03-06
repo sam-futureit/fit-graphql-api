@@ -1,0 +1,45 @@
+{
+  "delete": {
+    "tags": [
+      "AgreementWorkTypeExclusions"
+    ],
+    "summary": "Delete AgreementWorkTypeExclusion",
+    "operationId": "deleteFinanceAgreementsByParentIdWorkTypeExclusionsById",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "workTypeExclusionId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "agreementId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "No Content"
+      }
+    }
+  }
+}

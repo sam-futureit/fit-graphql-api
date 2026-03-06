@@ -1,0 +1,34 @@
+{
+  "required": [
+    "origin",
+    "description"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "origin": {
+      "type": "string",
+      "description": " Max length: 2000;"
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 2000;"
+    },
+    "lastUpdateUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatedBy": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

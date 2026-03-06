@@ -1,0 +1,34 @@
+{
+  "required": [
+    "identifier",
+    "name",
+    "country"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "identifier": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "country": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "disabled": {
+      "type": "boolean"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

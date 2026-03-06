@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "isCloud": {
+      "type": "boolean"
+    },
+    "serverTimeZone": {
+      "type": "string"
+    },
+    "licenseBits": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/LicenseBit"
+      }
+    },
+    "cloudRegion": {
+      "type": "string"
+    },
+    "maxWorkFlowRecordsAllowed": {
+      "type": "integer",
+      "format": "int32"
+    }
+  }
+}

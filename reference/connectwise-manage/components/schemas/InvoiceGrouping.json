@@ -1,0 +1,40 @@
+{
+  "required": [
+    "name",
+    "customerDescription"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string"
+    },
+    "customerDescription": {
+      "type": "string"
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "showPriceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "showSubItemsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "groupParentChildAdditionsFlag": {
+      "type": "boolean"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

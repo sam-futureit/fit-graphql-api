@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "externalId": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "grandParentId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "entity": {
+      "$ref": "#/components/schemas/IRestIdentifiedItem"
+    },
+    "filters": {
+      "$ref": "#/components/schemas/FilterValues"
+    },
+    "page": {
+      "$ref": "#/components/schemas/PageValues"
+    },
+    "fields": {
+      "type": "string"
+    },
+    "miscProperties": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object"
+      }
+    },
+    "memberContext": {
+      "type": "string"
+    },
+    "updateOnlyCesProperties": {
+      "type": "boolean"
+    }
+  }
+}

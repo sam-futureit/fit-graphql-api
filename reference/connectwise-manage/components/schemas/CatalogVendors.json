@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "catalogItemId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "vendorId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "vendorSku": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "isPreferredVendor": {
+      "type": "boolean"
+    },
+    "vendorName": {
+      "type": "string"
+    }
+  }
+}

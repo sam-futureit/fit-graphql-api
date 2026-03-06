@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "documentDate": {
+      "type": "string"
+    },
+    "glTypeId": {
+      "type": "string"
+    },
+    "memo": {
+      "type": "string"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "expenseClass": {
+      "$ref": "#/components/schemas/ClassificationReference"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "total": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "billable": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "reimbursable": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "companyAdvance": {
+      "type": "boolean",
+      "nullable": true
+    }
+  }
+}

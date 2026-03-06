@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "symbol": {
+      "type": "string"
+    },
+    "currencyCode": {
+      "type": "string"
+    },
+    "decimalSeparator": {
+      "type": "string"
+    },
+    "numberOfDecimals": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "thousandsSeparator": {
+      "type": "string"
+    },
+    "negativeParenthesesFlag": {
+      "type": "boolean"
+    },
+    "displaySymbolFlag": {
+      "type": "boolean"
+    },
+    "currencyIdentifier": {
+      "type": "string"
+    },
+    "displayIdFlag": {
+      "type": "boolean"
+    },
+    "rightAlign": {
+      "type": "boolean"
+    },
+    "name": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

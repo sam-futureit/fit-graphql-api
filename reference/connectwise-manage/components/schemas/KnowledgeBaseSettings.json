@@ -1,0 +1,25 @@
+{
+  "required": [
+    "requireApproval"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "requireApproval": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "defaultApprover": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

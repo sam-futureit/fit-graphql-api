@@ -1,0 +1,43 @@
+{
+  "post": {
+    "tags": [
+      "HolidayLists"
+    ],
+    "summary": "Post HolidayList",
+    "operationId": "postScheduleHolidayListsCopy",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "copy",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/HolidayList"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "200": {
+        "description": "HolidayList",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/HolidayList"
+            }
+          }
+        }
+      }
+    }
+  }
+}

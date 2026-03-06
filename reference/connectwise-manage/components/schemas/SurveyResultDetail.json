@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "properties": {
+    "questionId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "answer": {
+      "type": "object",
+      "description": "If question type is Selection, this should be the option array index."
+    }
+  }
+}

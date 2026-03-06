@@ -1,0 +1,154 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "documentDate": {
+      "type": "string"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "glClass": {
+      "type": "string"
+    },
+    "cost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "salesCode": {
+      "type": "string"
+    },
+    "glTypeId": {
+      "type": "string"
+    },
+    "glItemId": {
+      "type": "string"
+    },
+    "memo": {
+      "type": "string"
+    },
+    "vendorNumber": {
+      "type": "string"
+    },
+    "vendorAccountNumber": {
+      "type": "string"
+    },
+    "costAccountNumber": {
+      "type": "string"
+    },
+    "inventoryAccountNumber": {
+      "type": "string"
+    },
+    "itemTypeXref": {
+      "type": "string"
+    },
+    "inventoryXref": {
+      "type": "string"
+    },
+    "cogsXref": {
+      "type": "string"
+    },
+    "uomScheduleXref": {
+      "type": "string"
+    },
+    "priceLevelXref": {
+      "type": "string"
+    },
+    "locationXref": {
+      "type": "string"
+    },
+    "item": {
+      "$ref": "#/components/schemas/IvItemReference"
+    },
+    "taxableFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "salesDescription": {
+      "type": "string"
+    },
+    "itemDescription": {
+      "type": "string"
+    },
+    "itemPrice": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "itemCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "unitOfMeasure": {
+      "$ref": "#/components/schemas/UnitOfMeasureReference"
+    },
+    "quantity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "total": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "serializedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serialNumbers": {
+      "type": "string"
+    },
+    "dropShippedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "lineNumber": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "warehouseSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "warehouseBin": {
+      "$ref": "#/components/schemas/WarehouseBinReference"
+    },
+    "shipmentMethod": {
+      "$ref": "#/components/schemas/ShipmentMethodReference"
+    },
+    "subCategory": {
+      "$ref": "#/components/schemas/ProductSubCategoryReference"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "taxRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "taxRatePercent": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "taxAgencyXref": {
+      "type": "string"
+    },
+    "taxNote": {
+      "type": "string"
+    },
+    "purchaseHeaderTaxGroup": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "userDefinedFieldRecId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "value": {
+      "type": "string"
+    },
+    "rowNum": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "skipLocationAndBillingUnit": {
+      "type": "boolean"
+    },
+    "filtered": {
+      "type": "boolean"
+    }
+  }
+}

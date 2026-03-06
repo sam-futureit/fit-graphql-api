@@ -1,0 +1,35 @@
+{
+  "post": {
+    "tags": [
+      "ScheduleColors"
+    ],
+    "summary": "Post List of ScheduleColor",
+    "operationId": "postScheduleColorsReset",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "List of ScheduleColor",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/ScheduleColor"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

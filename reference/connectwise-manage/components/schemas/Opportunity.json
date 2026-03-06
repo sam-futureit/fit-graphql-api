@@ -1,0 +1,150 @@
+{
+  "required": [
+    "name",
+    "primarySalesRep",
+    "company",
+    "contact"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "expectedCloseDate": {
+      "type": "string",
+      "description": " Required On Updates;",
+      "format": "date-time"
+    },
+    "type": {
+      "$ref": "#/components/schemas/OpportunityTypeReference"
+    },
+    "stage": {
+      "$ref": "#/components/schemas/OpportunityStageReference"
+    },
+    "status": {
+      "$ref": "#/components/schemas/OpportunityStatusReference"
+    },
+    "priority": {
+      "$ref": "#/components/schemas/OpportunityPriorityReference"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "probability": {
+      "$ref": "#/components/schemas/OpportunityProbabilityReference"
+    },
+    "source": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "rating": {
+      "$ref": "#/components/schemas/OpportunityRatingReference"
+    },
+    "campaign": {
+      "$ref": "#/components/schemas/CampaignReference"
+    },
+    "primarySalesRep": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "secondarySalesRep": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "locationId": {
+      "type": "integer",
+      "description": " Required On Updates;",
+      "format": "int32",
+      "nullable": true
+    },
+    "businessUnitId": {
+      "type": "integer",
+      "description": " Required On Updates;",
+      "format": "int32",
+      "nullable": true
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "contact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "site": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "customerPO": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "pipelineChangeDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "dateBecameLead": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "closedDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "closedBy": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "totalSalesTax": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "shipToCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "shipToContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "shipToSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "billToCompany": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "billToContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "billToSite": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "billingTerms": {
+      "$ref": "#/components/schemas/BillingTermsReference"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "companyLocationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "technicalContact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

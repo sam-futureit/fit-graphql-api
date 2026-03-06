@@ -1,0 +1,73 @@
+function required(name: string): string {
+  const value = process.env[name];
+  if (!value) throw new Error(`Missing required env var: ${name}`);
+  return value;
+}
+
+function optional(name: string, fallback: string): string {
+  return process.env[name] ?? fallback;
+}
+
+// Client portal private keys are loaded from env vars keyed by certificate thumbprint.
+// Multiple client app registrations may share the same certificate/key pair.
+// Env var format: CLIENT_PORTAL_CERT_<THUMBPRINT>=<base64-encoded PEM private key>
+// The thumbprint identifies which key to use (matched against CIPP app registration),
+// and the value is the private key used to sign JWT client assertions for the
+// Microsoft Entra client credentials flow.
+function loadClientPortalCertificates(): Map<string, string> {
+  const prefix = 'CLIENT_PORTAL_CERT_';
+  const certs = new Map<string, string>();
+  for (const [key, value] of Object.entries(process.env)) {
+    if (key.startsWith(prefix) && value) {
+      const thumbprint = key.slice(prefix.length);
+      certs.set(thumbprint, value);
+    }
+  }
+  return certs;
+}
+
+export const config = {
+  mspTenantId: optional('MSP_TENANT_ID', 'MSP_TENANT_ID_HERE'),
+
+  // MSP's own Entra app registration - used only for authenticating MSP staff
+  // (no permissions to modify MSP tenant or client tenants)
+  mspEntra: {
+    clientId: optional('ENTRA_CLIENT_ID', 'CLIENT_ID_HERE'),
+    tenantId: optional('MSP_TENANT_ID', 'MSP_TENANT_ID_HERE'),
+  },
+
+  // ConnectWise Manage - shared MSP-level credentials
+  connectWise: {
+    companyId: required('CONNECTWISE_COMPANY_ID'),
+    publicKey: required('CONNECTWISE_PUBLIC_KEY'),
+    privateKey: required('CONNECTWISE_PRIVATE_KEY'),
+    clientId: required('CONNECTWISE_CLIENT_ID'),
+    baseUrl: optional('CONNECTWISE_BASE_URL', 'https://api-na.myconnectwise.net'),
+  },
+
+  // Huntress - shared MSP-level API credentials
+  huntress: {
+    apiKey: optional('HUNTRESS_API_KEY', ''),
+    apiSecret: optional('HUNTRESS_API_SECRET', ''),
+    accountId: optional('HUNTRESS_ACCOUNT_ID', ''),
+    baseUrl: optional('HUNTRESS_BASE_URL', 'https://api.huntress.io'),
+  },
+
+  // CIPP - shared MSP-level credentials (Entra app registration against CIPP instance)
+  cipp: {
+    apiUrl: required('CIPP_API_URL'),
+    clientId: required('CIPP_CLIENT_ID'),
+    clientSecret: required('CIPP_CLIENT_SECRET'),
+    tenantId: required('CIPP_TENANT_ID'),
+    scope: optional('CIPP_SCOPE', ''),
+  },
+
+  // The Entra app registration display name to look for in each client tenant
+  clientPortalAppName: optional('CLIENT_PORTAL_APP_NAME', 'FIT CLIENT PORTAL'),
+
+  // OAuth redirect URI — localhost for dev, production URL when deployed
+  clientPortalRedirectUri: optional('CLIENT_PORTAL_REDIRECT_URI', 'https://api.futureit.co.nz/auth/callback'),
+
+  // Client portal certificates keyed by thumbprint
+  clientPortalKeys: loadClientPortalCertificates(),
+} as const;

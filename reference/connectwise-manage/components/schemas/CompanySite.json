@@ -1,0 +1,114 @@
+{
+  "required": [
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "addressLine1": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "addressLine2": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "city": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "stateReference": {
+      "$ref": "#/components/schemas/StateReference"
+    },
+    "zip": {
+      "type": "string",
+      "description": " Max length: 12;"
+    },
+    "country": {
+      "$ref": "#/components/schemas/CountryReference"
+    },
+    "addressFormat": {
+      "type": "string"
+    },
+    "phoneNumber": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "phoneNumberExt": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "faxNumber": {
+      "type": "string",
+      "description": " Max length: 30;"
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "entityType": {
+      "$ref": "#/components/schemas/EntityTypeReference"
+    },
+    "expenseReimbursement": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "primaryAddressFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "defaultShippingFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "defaultBillingFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "defaultMailingFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billSeparateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "mobileGuid": {
+      "type": "string",
+      "format": "uuid",
+      "nullable": true
+    },
+    "calendar": {
+      "$ref": "#/components/schemas/CalendarReference"
+    },
+    "timeZone": {
+      "$ref": "#/components/schemas/TimeZoneSetupReference"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "required": [
+    "identifier",
+    "type"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "identifier": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "type": {
+      "$ref": "#/components/schemas/AdjustmentTypeReference"
+    },
+    "reason": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "closedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "closedBy": {
+      "type": "string"
+    },
+    "closedDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "adjustmentDetails": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/AdjustmentDetail"
+      }
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

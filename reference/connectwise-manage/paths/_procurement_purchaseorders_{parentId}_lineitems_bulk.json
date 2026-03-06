@@ -1,0 +1,161 @@
+{
+  "post": {
+    "tags": [
+      "PurchaseOrderLineItems"
+    ],
+    "summary": "Post BulkResult",
+    "operationId": "postProcurementPurchaseordersByParentIdLineitemsBulk",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "purchaseorderId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "List of PurchaseOrderLineItem",
+      "content": {
+        "application/json": {
+          "schema": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PurchaseOrderLineItem"
+            }
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "207": {
+        "description": "BulkResult",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/BulkResult"
+            }
+          }
+        }
+      }
+    }
+  },
+  "delete": {
+    "tags": [
+      "PurchaseOrderLineItems"
+    ],
+    "summary": "Delete BulkResult",
+    "operationId": "deleteProcurementPurchaseordersByParentIdLineitemsBulk",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "purchaseorderId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "purchaseOrderLineItems",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/IdCollection"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "207": {
+        "description": "BulkResult",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/BulkResult"
+            }
+          }
+        }
+      }
+    }
+  },
+  "put": {
+    "tags": [
+      "PurchaseOrderLineItems"
+    ],
+    "summary": "Put BulkResult",
+    "operationId": "putProcurementPurchaseordersByParentIdLineitemsBulk",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "purchaseorderId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "List of PurchaseOrderLineItem",
+      "content": {
+        "application/json": {
+          "schema": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PurchaseOrderLineItem"
+            }
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "207": {
+        "description": "BulkResult",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/BulkResult"
+            }
+          }
+        }
+      }
+    }
+  }
+}

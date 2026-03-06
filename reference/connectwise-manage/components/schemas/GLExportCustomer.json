@@ -1,0 +1,110 @@
+{
+  "type": "object",
+  "properties": {
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "companyType": {
+      "$ref": "#/components/schemas/CompanyTypeReference"
+    },
+    "contact": {
+      "$ref": "#/components/schemas/ContactReference"
+    },
+    "site": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "billingTerms": {
+      "$ref": "#/components/schemas/BillingTermsReference"
+    },
+    "billingTermsXref": {
+      "type": "string"
+    },
+    "dueDays": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "taxable": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "taxCode": {
+      "$ref": "#/components/schemas/TaxCodeReference"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "stateTaxXref": {
+      "type": "string"
+    },
+    "countyTaxXref": {
+      "type": "string"
+    },
+    "cityTaxXref": {
+      "type": "string"
+    },
+    "countryTaxXref": {
+      "type": "string"
+    },
+    "compositeTaxXref": {
+      "type": "string"
+    },
+    "stateTaxRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "countyTaxRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "cityTaxRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "countryTaxRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "compositeTaxRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "taxGroupRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "taxAgencyXref": {
+      "type": "string"
+    },
+    "stateTaxAgencyXref": {
+      "type": "string"
+    },
+    "countyTaxAgencyXref": {
+      "type": "string"
+    },
+    "cityTaxAgencyXref": {
+      "type": "string"
+    },
+    "countryTaxAgencyXref": {
+      "type": "string"
+    },
+    "compositeTaxAgencyXref": {
+      "type": "string"
+    },
+    "taxLevels": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportCustomerTaxLevel"
+      }
+    }
+  }
+}

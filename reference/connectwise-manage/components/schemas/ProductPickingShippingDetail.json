@@ -1,0 +1,72 @@
+{
+  "required": [
+    "warehouse",
+    "warehouseBin"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "pickedQuantity": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "shippedQuantity": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "warehouse": {
+      "$ref": "#/components/schemas/WarehouseReference"
+    },
+    "warehouseBin": {
+      "$ref": "#/components/schemas/WarehouseBinReference"
+    },
+    "shipmentMethod": {
+      "$ref": "#/components/schemas/ShipmentMethodReference"
+    },
+    "serialNumber": {
+      "type": "string"
+    },
+    "serialNumberIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "trackingNumber": {
+      "type": "string"
+    },
+    "productItem": {
+      "$ref": "#/components/schemas/ProductItemReference"
+    },
+    "lineNumber": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "quantity": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "expectedArrivalDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "shipmentDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

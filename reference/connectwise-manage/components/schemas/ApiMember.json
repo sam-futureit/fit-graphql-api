@@ -1,0 +1,80 @@
+{
+  "required": [
+    "identifier"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "identifier": {
+      "type": "string",
+      "description": " Max length: 15;"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 30; Required On Updates;"
+    },
+    "emailAddress": {
+      "type": "string",
+      "description": " Max length: 250;"
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "timeZone": {
+      "$ref": "#/components/schemas/TimeZoneSetupReference"
+    },
+    "securityRole": {
+      "$ref": "#/components/schemas/SecurityRoleReference"
+    },
+    "structureLevel": {
+      "$ref": "#/components/schemas/StructureReference"
+    },
+    "securityLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "defaultLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "defaultDepartment": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "salesDefaultLocation": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "serviceDefaultBoard": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "excludedServiceBoardIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "blockPriceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "blockCostFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

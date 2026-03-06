@@ -1,0 +1,38 @@
+{
+  "required": [
+    "type",
+    "skillCategory",
+    "skill"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "type": {
+      "$ref": "#/components/schemas/ServiceTypeReference"
+    },
+    "subType": {
+      "$ref": "#/components/schemas/ServiceSubTypeReference"
+    },
+    "item": {
+      "$ref": "#/components/schemas/ServiceItemReference"
+    },
+    "skillCategory": {
+      "$ref": "#/components/schemas/SkillCategoryReference"
+    },
+    "skill": {
+      "$ref": "#/components/schemas/SkillReference"
+    },
+    "board": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

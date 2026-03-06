@@ -1,0 +1,43 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "identifier": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "isSetupFlag": {
+      "type": "boolean",
+      "description": "If the current action is available because it is already set up. Pertains to integrations such as Automate",
+      "nullable": true
+    },
+    "externalFlag": {
+      "type": "boolean",
+      "description": "If the current action effects external objects e.g. integrations or sending an email",
+      "nullable": true
+    },
+    "connectWiseID": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "description": "WF_NotifyHeader_RecID",
+      "format": "int32",
+      "nullable": true
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

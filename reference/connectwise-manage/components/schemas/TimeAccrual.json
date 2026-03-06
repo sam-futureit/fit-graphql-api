@@ -1,0 +1,106 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "vacationFlag": {
+      "type": "boolean",
+      "description": "if vacationFlag is set to false, system will clear out or ingore the values of vacationAvailableType, vacationCarryoverAllowedFlag, vacationCarryoverLimit",
+      "nullable": true
+    },
+    "vacationAvailableType": {
+      "enum": [
+        "AnniversaryYear",
+        "CalendarYear"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "vacationCarryoverAllowedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "vacationCarryoverLimit": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "sickFlag": {
+      "type": "boolean",
+      "description": "if sickFlag is set to false, system will clear out or ignore the values of sickAvailableType, sickCarryoverAllowedFlag, sickCarryoverLimit",
+      "nullable": true
+    },
+    "sickAvailableType": {
+      "enum": [
+        "AnniversaryYear",
+        "CalendarYear"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "sickCarryoverAllowedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "sickCarryoverLimit": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "ptoFlag": {
+      "type": "boolean",
+      "description": "if ptoFlag is set to false, system will clear out or ignore the values of ptoAvailableType, ptoCarryoverAllowedFlag, ptoCarryoverLimit",
+      "nullable": true
+    },
+    "ptoAvailableType": {
+      "enum": [
+        "AnniversaryYear",
+        "CalendarYear"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "ptoCarryoverAllowedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "ptoCarryoverLimit": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "holidayFlag": {
+      "type": "boolean",
+      "description": "if holidayFlag is set to false, system will clear out or ignore the values of holidayAvailableType, holidayCarryoverAllowedFlag, holidayCarryoverLimit",
+      "nullable": true
+    },
+    "holidayAvailableType": {
+      "enum": [
+        "AnniversaryYear",
+        "CalendarYear"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "holidayCarryoverAllowedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "holidayCarryoverLimit": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

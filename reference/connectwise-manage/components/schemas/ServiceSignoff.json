@@ -1,0 +1,253 @@
+{
+  "required": [
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "visibleLogoFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "companyInfoFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billingTermsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "summaryFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "discussionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "taskFlag": {
+      "type": "boolean",
+      "description": "On add/post, if this is set to true but no value is set for task, task is defaulted to ServiceTasks.All.",
+      "nullable": true
+    },
+    "task": {
+      "enum": [
+        "All",
+        "Closed",
+        "Open"
+      ],
+      "type": "string",
+      "description": "On add/post, if this is set but no value is set for taskFlag, taskFlag is set to true.",
+      "nullable": true
+    },
+    "configurationsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "internalNotesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "resolutionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeFlag": {
+      "type": "boolean",
+      "description": "On add/post, if any time related flag is set to true, this is also set to true.",
+      "nullable": true
+    },
+    "timeMemberFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeDateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeStartEndFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeBillFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeHoursFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeRateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeExtendedAmountFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeWorkTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeAgreementFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeNotesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeManualFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "timeManualEntry": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "timeTaxFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseFlag": {
+      "type": "boolean",
+      "description": "On add/post, if any expense related flag is set to true, this is also set to true.",
+      "nullable": true
+    },
+    "expenseDateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseMemberFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseBillFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseAmountFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseAgreementFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseNotesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseTaxFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseManualFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "expenseManualEntry": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "productFlag": {
+      "type": "boolean",
+      "description": "On add/post, if any product related flag is set to true, this is also set to true.",
+      "nullable": true
+    },
+    "productDescriptionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "productBillFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "productQuantityFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "productPriceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "productExtendedAmountFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "productAgreementFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "productManualFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "productManualEntry": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "productTaxFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "technicianSignoffFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "customerSignoffTextFlag": {
+      "type": "boolean",
+      "description": "On add/post, if customerSignoffText.Length > 0, this is set to true.",
+      "nullable": true
+    },
+    "customerSignoffText": {
+      "type": "string",
+      "description": " Max length: 4000;"
+    },
+    "customerSignoffFieldsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billingMethodsTextFlag": {
+      "type": "boolean",
+      "description": "On add/post, if billingMethodsText.Length > 0, this is set to true.",
+      "nullable": true
+    },
+    "billingMethodsText": {
+      "type": "string",
+      "description": " Max length: 2000;"
+    },
+    "creditCardFieldsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "defaultFFFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

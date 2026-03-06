@@ -1,0 +1,35 @@
+{
+  "delete": {
+    "tags": [
+      "Members"
+    ],
+    "summary": "Delete Member",
+    "operationId": "deleteSystemMembersByIdUnusedTimeSheets",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "memberId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "204": {
+        "description": "No Content"
+      }
+    }
+  }
+}

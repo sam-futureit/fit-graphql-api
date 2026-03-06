@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "billOverrideFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billSrFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billCompleteSrFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billUnapprovedSrFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billRestrictPmFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billCompletePmFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "billUnapprovedPmFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "emailTemplate": {
+      "$ref": "#/components/schemas/EmailTemplateReference"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "customFields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/CustomFieldValue"
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "required": [
+    "quantity",
+    "catalogItem"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "sequenceNumber": {
+      "type": "integer",
+      "description": " Required On Updates;",
+      "format": "int32",
+      "nullable": true
+    },
+    "quantity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "catalogItem": {
+      "$ref": "#/components/schemas/CatalogItemReference"
+    },
+    "hidePriceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "hideItemIdentifierFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "hideDescriptionFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "hideQuantityFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "hideExtendedPriceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "vendor": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "parentProductItem": {
+      "$ref": "#/components/schemas/ProductItemReference"
+    },
+    "productItem": {
+      "$ref": "#/components/schemas/ProductItemReference"
+    },
+    "price": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "cost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

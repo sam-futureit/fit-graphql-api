@@ -1,0 +1,53 @@
+{
+  "post": {
+    "tags": [
+      "LinkInfos"
+    ],
+    "summary": "Post LinkResolveUrlInfo",
+    "operationId": "postSystemInfoLinksByIdResolveurl",
+    "parameters": [
+      {
+        "name": "id",
+        "in": "path",
+        "description": "linkId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "resolveInfo",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/LinkResolveUrlInfo"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "201": {
+        "description": "LinkResolveUrlInfo",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/LinkResolveUrlInfo"
+            }
+          }
+        }
+      }
+    }
+  }
+}

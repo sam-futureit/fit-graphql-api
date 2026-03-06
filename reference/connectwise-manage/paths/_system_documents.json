@@ -1,0 +1,210 @@
+{
+  "get": {
+    "tags": [
+      "Documents"
+    ],
+    "summary": "Get List of DocumentInfo",
+    "operationId": "getSystemDocuments",
+    "parameters": [
+      {
+        "name": "recordType",
+        "in": "query",
+        "description": "recordType",
+        "schema": {
+          "enum": [
+            "Activity",
+            "Agreement",
+            "Company",
+            "Config",
+            "Configuration",
+            "Contact",
+            "CustomImage",
+            "Document",
+            "Expense",
+            "HTMLTemplate",
+            "Invoice",
+            "Opportunity",
+            "Project",
+            "ProjectActivity",
+            "PurchaseOrder",
+            "Rma",
+            "SalesOrder",
+            "Service",
+            "Ticket",
+            "ProjectTicket",
+            "ServiceTemplate",
+            "StandardServiceTemplate",
+            "SrDetail",
+            "TimeEntry",
+            "JobHeader",
+            "MarketingManagerAudit",
+            "KnowledgeBase",
+            "ToolbarIcon",
+            "Meeting",
+            "MeetingNote",
+            "ProductSetup",
+            "ProjectTemplateTicket",
+            "BillingSetup",
+            "ServiceBoard",
+            "WordTemplate",
+            "Member",
+            "PortalImagePortalLogo",
+            "PortalImageReportLogo",
+            "TopNavigationLogo",
+            "PhaseStatus",
+            "ProjectStatus",
+            "TicketStatus",
+            "Schedule",
+            "Priority",
+            "Unassigned"
+          ],
+          "type": "string"
+        }
+      },
+      {
+        "name": "recordId",
+        "in": "query",
+        "description": "recordId",
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "conditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "childConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "customFieldConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "orderBy",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "fields",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "page",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageSize",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageId",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "List of DocumentInfo",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/DocumentInfo"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "post": {
+    "tags": [
+      "Documents"
+    ],
+    "summary": "Post DocumentInfo",
+    "operationId": "postSystemDocuments",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "Multipart",
+      "content": {
+        "multipart/form-data": {
+          "schema": {
+            "$ref": "#/components/schemas/DocumentFormData"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "201": {
+        "description": "DocumentInfo",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/DocumentInfo"
+            }
+          }
+        }
+      }
+    }
+  }
+}

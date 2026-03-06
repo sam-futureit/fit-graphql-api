@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "managementSolutionName": {
+      "type": "string"
+    },
+    "managedIdentifier": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string"
+    },
+    "childConfigurationsMatchingOn": {
+      "type": "string"
+    },
+    "inactivateConfigurationsMatchingOn": {
+      "type": "string"
+    },
+    "inactiveConfigurationStatusId": {
+      "type": "integer",
+      "format": "int32"
+    }
+  }
+}

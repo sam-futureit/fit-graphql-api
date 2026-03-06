@@ -1,0 +1,28 @@
+{
+  "required": [
+    "notifyWho"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "notifyWho": {
+      "$ref": "#/components/schemas/NotificationRecipientReference"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "email": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

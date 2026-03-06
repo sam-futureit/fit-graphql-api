@@ -1,0 +1,55 @@
+{
+  "required": [
+    "name"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "hourlyRate": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "integrationXref": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "addAllLocations": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "removeAllLocations": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "addAllAgreementExclusions": {
+      "type": "boolean",
+      "description": "Used only on create to add the work role to all agreement and agreement type exclusion lists",
+      "nullable": true
+    },
+    "locationIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "int32"
+      }
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

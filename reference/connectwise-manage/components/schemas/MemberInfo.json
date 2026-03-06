@@ -1,0 +1,51 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "identifier": {
+      "type": "string"
+    },
+    "firstName": {
+      "type": "string"
+    },
+    "middleInitial": {
+      "type": "string"
+    },
+    "lastName": {
+      "type": "string"
+    },
+    "fullName": {
+      "type": "string"
+    },
+    "defaultEmail": {
+      "type": "string"
+    },
+    "photo": {
+      "$ref": "#/components/schemas/DocumentReference"
+    },
+    "licenseClass": {
+      "enum": [
+        "A",
+        "C",
+        "F",
+        "X"
+      ],
+      "type": "string",
+      "description": "F = Full Member, A = API Member, C = StreamlineIT Member, X = Subcontractor Member",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

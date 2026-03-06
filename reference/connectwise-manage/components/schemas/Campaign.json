@@ -1,0 +1,125 @@
+{
+  "required": [
+    "name",
+    "type",
+    "subType",
+    "startDate"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "type": {
+      "$ref": "#/components/schemas/CampaignTypeReference"
+    },
+    "subType": {
+      "$ref": "#/components/schemas/CampaignSubTypeReference"
+    },
+    "status": {
+      "$ref": "#/components/schemas/CampaignStatusReference"
+    },
+    "startDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "endDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "locationId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "inactive": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveDaysAfterEnd": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "notes": {
+      "type": "string"
+    },
+    "defaultGroup": {
+      "$ref": "#/components/schemas/GroupReference"
+    },
+    "marketingManagerDefaultTrackId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "opportunityDefaultTrackId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "impressions": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "budgetRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "budgetCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "actualCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "budgetGrossMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "budgetROI": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "actualRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "actualGrossMargin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "actualROI": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "emailsSent": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

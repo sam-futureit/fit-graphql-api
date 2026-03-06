@@ -1,0 +1,72 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "title": {
+      "type": "string"
+    },
+    "fileName": {
+      "type": "string"
+    },
+    "serverFileName": {
+      "type": "string"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "linkFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "imageFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "publicFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "htmlTemplateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "readOnlyFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "size": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "urlFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "createdOnDate": {
+      "type": "string"
+    },
+    "documentType": {
+      "$ref": "#/components/schemas/DocumentTypeReference"
+    },
+    "guid": {
+      "type": "string",
+      "format": "uuid",
+      "example": "00000000-0000-0000-0000-000000000000"
+    },
+    "guidSecondary": {
+      "type": "string",
+      "format": "uuid",
+      "example": "00000000-0000-0000-0000-000000000000"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

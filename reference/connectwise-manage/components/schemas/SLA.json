@@ -1,0 +1,102 @@
+{
+  "required": [
+    "name",
+    "basedOn"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 25;"
+    },
+    "basedOn": {
+      "enum": [
+        "AllHours",
+        "Customer",
+        "MyCalendar",
+        "Custom"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "customCalendar": {
+      "$ref": "#/components/schemas/CalendarReference"
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "applicationOrder": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "hiImpactHiUrgency": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "hiImpactMedUrgency": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "hiImpactLowUrgency": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "medImpactHiUrgency": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "medImpactMedUrgency": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "medImpactLowUrgency": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "lowImpactHiUrgency": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "lowImpactMedUrgency": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "lowImpactLowUrgency": {
+      "$ref": "#/components/schemas/PriorityReference"
+    },
+    "respondHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "respondPercent": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "planWithin": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "planWithinPercent": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "resolutionHours": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "resolutionPercent": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "deletedContactCount": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "deletedCompanyCount": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "message": {
+      "type": "string"
+    },
+    "success": {
+      "type": "boolean"
+    }
+  }
+}

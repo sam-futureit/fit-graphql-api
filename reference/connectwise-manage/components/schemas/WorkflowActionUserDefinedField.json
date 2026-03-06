@@ -1,0 +1,75 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "eventId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "actionId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "caption": {
+      "type": "string"
+    },
+    "userDefinedFieldId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "value": {
+      "type": "string"
+    },
+    "overwriteFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "podDescription": {
+      "type": "string"
+    },
+    "fieldTypeId": {
+      "type": "string"
+    },
+    "entryTypeId": {
+      "type": "string"
+    },
+    "requiredFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "connectWiseID": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "description": "WF_NotifyActions_RecID",
+      "format": "int32",
+      "nullable": true
+    },
+    "grandParentId": {
+      "type": "integer",
+      "description": "WF_NotifyEvents_RecID",
+      "format": "int32",
+      "nullable": true
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "grandParentConnectWiseId": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

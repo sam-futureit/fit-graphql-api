@@ -1,0 +1,54 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "type": {
+      "type": "string"
+    },
+    "source": {
+      "enum": [
+        "Default",
+        "WisePay"
+      ],
+      "type": "string"
+    },
+    "invoice": {
+      "$ref": "#/components/schemas/InvoiceReference"
+    },
+    "amount": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "paymentDate": {
+      "type": "string"
+    },
+    "appliedBy": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "wisePayPayment": {
+      "$ref": "#/components/schemas/WisePayPayment"
+    },
+    "paymentSyncStatus": {
+      "type": "string"
+    },
+    "paymentSyncDate": {
+      "type": "string"
+    },
+    "paymentAccount": {
+      "type": "string"
+    },
+    "aRPaymentAccount": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "required": [
+    "name",
+    "warehouse"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "warehouse": {
+      "$ref": "#/components/schemas/WarehouseReference"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "minQuantity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "maxQuantity": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "overflowBin": {
+      "$ref": "#/components/schemas/WarehouseBinReference"
+    },
+    "manager": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "length": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "width": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "height": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "weight": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "inactiveFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "quantityOnHand": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "transferBin": {
+      "$ref": "#/components/schemas/WarehouseBinReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

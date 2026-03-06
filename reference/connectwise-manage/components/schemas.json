@@ -1,0 +1,2505 @@
+{
+  "_component_type": "schemas",
+  "_items": {
+    "IRestIdentifiedItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\IRestIdentifiedItem.json"
+    },
+    "TaxCodeLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxCodeLevel.json"
+    },
+    "AdjustmentType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AdjustmentType.json"
+    },
+    "OpenRevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpenRevenueReference.json"
+    },
+    "AccountingBatch": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AccountingBatch.json"
+    },
+    "TimeSheetTierUpdate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeSheetTierUpdate.json"
+    },
+    "ConfigurationStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationStatusReference.json"
+    },
+    "Token": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Token.json"
+    },
+    "WorkRoleLocation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkRoleLocation.json"
+    },
+    "GLExportTransactionTaxLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportTransactionTaxLevel.json"
+    },
+    "ScheduleStopwatch": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleStopwatch.json"
+    },
+    "Agreement": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Agreement.json"
+    },
+    "StateReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\StateReference.json"
+    },
+    "InvoicePayment": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoicePayment.json"
+    },
+    "PricingScheduleReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PricingScheduleReference.json"
+    },
+    "CreateAccountingBatchRequest": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CreateAccountingBatchRequest.json"
+    },
+    "AgreementApplicationAviablePer": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementApplicationAviablePer.json"
+    },
+    "IdCollection": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\IdCollection.json"
+    },
+    "M365Contact": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\M365Contact.json"
+    },
+    "BulkResult": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BulkResult.json"
+    },
+    "OpportunityType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityType.json"
+    },
+    "TimeEntryAudit": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeEntryAudit.json"
+    },
+    "CompanyTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyTypeReference.json"
+    },
+    "ProjectTicketNote": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectTicketNote.json"
+    },
+    "UnpostedProcurementTaxableLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UnpostedProcurementTaxableLevel.json"
+    },
+    "PhaseStatusInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PhaseStatusInfo.json"
+    },
+    "OnHandSerialNumberReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OnHandSerialNumberReference.json"
+    },
+    "KnowledgeBaseSubCategory": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\KnowledgeBaseSubCategory.json"
+    },
+    "ManagedDevicesIntegrationLogin": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagedDevicesIntegrationLogin.json"
+    },
+    "GLExportPurchaseTransaction": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportPurchaseTransaction.json"
+    },
+    "MenuLocationReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MenuLocationReference.json"
+    },
+    "RequestPasswordRequest": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RequestPasswordRequest.json"
+    },
+    "KPI": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\KPI.json"
+    },
+    "CampaignStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CampaignStatus.json"
+    },
+    "BundleRequest": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BundleRequest.json"
+    },
+    "Type.SubType.CampaignSubType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Type.SubType.CampaignSubType.json"
+    },
+    "GLExportPurchaseTransactionTaxLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportPurchaseTransactionTaxLevel.json"
+    },
+    "WarehouseBinInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WarehouseBinInfo.json"
+    },
+    "OpportunityStageReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityStageReference.json"
+    },
+    "M365ContactSyncProperty": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\M365ContactSyncProperty.json"
+    },
+    "EntityType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EntityType.json"
+    },
+    "GLExportVendor": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportVendor.json"
+    },
+    "ScheduleReminderTime": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleReminderTime.json"
+    },
+    "CampaignAudit": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CampaignAudit.json"
+    },
+    "IntegratorLogin": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\IntegratorLogin.json"
+    },
+    "InvoiceReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceReference.json"
+    },
+    "AgreementApplicationLimit": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementApplicationLimit.json"
+    },
+    "InvoiceGrouping": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceGrouping.json"
+    },
+    "ServiceInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceInfo.json"
+    },
+    "OpportunityRatingInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityRatingInfo.json"
+    },
+    "CompanyPickerItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyPickerItem.json"
+    },
+    "CompanyNoteTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyNoteTypeInfo.json"
+    },
+    "PurchaseOrderStatusEmailTemplate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrderStatusEmailTemplate.json"
+    },
+    "InvoiceGroupingReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceGroupingReference.json"
+    },
+    "ManagementItSolutionAgreementInterfaceParameter": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagementItSolutionAgreementInterfaceParameter.json"
+    },
+    "WorkRole": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkRole.json"
+    },
+    "Location": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Location.json"
+    },
+    "Order": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Order.json"
+    },
+    "MarketingCompany": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MarketingCompany.json"
+    },
+    "ServiceSurveyReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceSurveyReference.json"
+    },
+    "UnpostedInvoice": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UnpostedInvoice.json"
+    },
+    "TicketStopwatch": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TicketStopwatch.json"
+    },
+    "TicketSync": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TicketSync.json"
+    },
+    "WorkflowNotifyTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowNotifyTypeInfo.json"
+    },
+    "PatchOperation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PatchOperation.json"
+    },
+    "BatchEntry": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BatchEntry.json"
+    },
+    "OpportunityPriorityReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityPriorityReference.json"
+    },
+    "AutomateScriptReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AutomateScriptReference.json"
+    },
+    "ExpenseTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseTypeInfo.json"
+    },
+    "RmaDispositionReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaDispositionReference.json"
+    },
+    "CategoryInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CategoryInfo.json"
+    },
+    "GenericIdIdentifierReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GenericIdIdentifierReference.json"
+    },
+    "NotificationRecipient": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\NotificationRecipient.json"
+    },
+    "CompanyCustomNote": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyCustomNote.json"
+    },
+    "MemberType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberType.json"
+    },
+    "CampaignType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CampaignType.json"
+    },
+    "ContactDepartmentInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactDepartmentInfo.json"
+    },
+    "SubCategoryInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SubCategoryInfo.json"
+    },
+    "LicenseBit": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LicenseBit.json"
+    },
+    "UnpostedExpense": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UnpostedExpense.json"
+    },
+    "ContactContactTypeAssociation.ContactTypeAssociation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactContactTypeAssociation.ContactTypeAssociation.json"
+    },
+    "ConfigurationTypeQuestionValue": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationTypeQuestionValue.json"
+    },
+    "CustomReport": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CustomReport.json"
+    },
+    "Company.Configuration": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Company.Configuration.json"
+    },
+    "TicketReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TicketReference.json"
+    },
+    "ProjectPhaseReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectPhaseReference.json"
+    },
+    "CountryInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CountryInfo.json"
+    },
+    "ManagedInformation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagedInformation.json"
+    },
+    "ShipmentMethodReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ShipmentMethodReference.json"
+    },
+    "CatalogItemReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CatalogItemReference.json"
+    },
+    "ContactDepartment": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactDepartment.json"
+    },
+    "SalesTeamReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SalesTeamReference.json"
+    },
+    "WorkRoleReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkRoleReference.json"
+    },
+    "StructureReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\StructureReference.json"
+    },
+    "MySecurity": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MySecurity.json"
+    },
+    "BillingCycle": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingCycle.json"
+    },
+    "KnowledgeBaseSettings": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\KnowledgeBaseSettings.json"
+    },
+    "ProjectBoardReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectBoardReference.json"
+    },
+    "M365ContactSyncMonitoring": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\M365ContactSyncMonitoring.json"
+    },
+    "ServiceSignoff": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceSignoff.json"
+    },
+    "PhaseStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PhaseStatus.json"
+    },
+    "MinimumStockByWarehouse": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MinimumStockByWarehouse.json"
+    },
+    "CurrencyCodeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CurrencyCodeReference.json"
+    },
+    "LdapConfigurationReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LdapConfigurationReference.json"
+    },
+    "OpportunityRatingReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityRatingReference.json"
+    },
+    "AgreementRecurringParameters": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementRecurringParameters.json"
+    },
+    "AdjustmentTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AdjustmentTypeInfo.json"
+    },
+    "InventoryOnHand": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InventoryOnHand.json"
+    },
+    "ExpenseReportAudit": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseReportAudit.json"
+    },
+    "NotifyTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\NotifyTypeReference.json"
+    },
+    "DepartmentLocationInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DepartmentLocationInfo.json"
+    },
+    "BoardTeam": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardTeam.json"
+    },
+    "ProductDetach": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductDetach.json"
+    },
+    "ManufacturerInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManufacturerInfo.json"
+    },
+    "ProcurementSetting": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProcurementSetting.json"
+    },
+    "PortalConfigurationPaymentProcessorReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalConfigurationPaymentProcessorReference.json"
+    },
+    "SsoConfiguration": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SsoConfiguration.json"
+    },
+    "GoogleEmailSetupReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GoogleEmailSetupReference.json"
+    },
+    "ScheduleEntryReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleEntryReference.json"
+    },
+    "ContactCommunicationItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactCommunicationItem.json"
+    },
+    "EmailConnectorParsingRule": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailConnectorParsingRule.json"
+    },
+    "InvoiceTemplateReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceTemplateReference.json"
+    },
+    "Service": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Service.json"
+    },
+    "TeamRoleInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TeamRoleInfo.json"
+    },
+    "ServiceRevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceRevenueReference.json"
+    },
+    "Skill": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Skill.json"
+    },
+    "SalesProbabilityInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SalesProbabilityInfo.json"
+    },
+    "CompanyFinance": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyFinance.json"
+    },
+    "BoardType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardType.json"
+    },
+    "SystemDepartmentReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SystemDepartmentReference.json"
+    },
+    "ContactDepartmentReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactDepartmentReference.json"
+    },
+    "ServiceTeam": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTeam.json"
+    },
+    "Workflow": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Workflow.json"
+    },
+    "ConversionTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConversionTypeReference.json"
+    },
+    "TimeZoneSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeZoneSetup.json"
+    },
+    "Member": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Member.json"
+    },
+    "ReminderReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ReminderReference.json"
+    },
+    "Campaign": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Campaign.json"
+    },
+    "WorkTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkTypeInfo.json"
+    },
+    "UserEmail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UserEmail.json"
+    },
+    "FormSubmitted": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\FormSubmitted.json"
+    },
+    "CountryReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CountryReference.json"
+    },
+    "CwTimeZone": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CwTimeZone.json"
+    },
+    "PurchasingDemand": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchasingDemand.json"
+    },
+    "ActivityStatusInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ActivityStatusInfo.json"
+    },
+    "CurrencyCode": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CurrencyCode.json"
+    },
+    "ScheduleEntryDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleEntryDetail.json"
+    },
+    "ReportCard": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ReportCard.json"
+    },
+    "CrmInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CrmInfo.json"
+    },
+    "OpportunityStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityStatus.json"
+    },
+    "SalesTeamMember": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SalesTeamMember.json"
+    },
+    "HttpResponseMessage": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\HttpResponseMessage.json"
+    },
+    "TaxCodeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxCodeReference.json"
+    },
+    "IntegratorTag": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\IntegratorTag.json"
+    },
+    "CommunicationTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CommunicationTypeReference.json"
+    },
+    "AgreementRecap": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementRecap.json"
+    },
+    "CustomReportReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CustomReportReference.json"
+    },
+    "MemberCertification": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberCertification.json"
+    },
+    "WarehouseInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WarehouseInfo.json"
+    },
+    "Company": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Company.json"
+    },
+    "ManagedDevicesIntegrationNotification": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagedDevicesIntegrationNotification.json"
+    },
+    "SubCategory": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SubCategory.json"
+    },
+    "ContactNote": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactNote.json"
+    },
+    "AgreementApplicationBillingCycle": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementApplicationBillingCycle.json"
+    },
+    "DocumentFormData": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DocumentFormData.json"
+    },
+    "PortalConfiguration": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalConfiguration.json"
+    },
+    "ServiceLocationReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceLocationReference.json"
+    },
+    "CompanyStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyStatus.json"
+    },
+    "MemberTemplate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberTemplate.json"
+    },
+    "AgreementWorkTypeExclusion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementWorkTypeExclusion.json"
+    },
+    "WorkRoleExemption": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkRoleExemption.json"
+    },
+    "ProjectStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectStatusReference.json"
+    },
+    "ConfigurationTypeCopy": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationTypeCopy.json"
+    },
+    "ContactRelationship": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactRelationship.json"
+    },
+    "BoardStatusNotification": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardStatusNotification.json"
+    },
+    "SkillCategory": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SkillCategory.json"
+    },
+    "MemberLinkSsoUser": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberLinkSsoUser.json"
+    },
+    "Conversion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Conversion.json"
+    },
+    "BoardTypeSubTypeItemAssociation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardTypeSubTypeItemAssociation.json"
+    },
+    "WorkType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkType.json"
+    },
+    "DocumentType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DocumentType.json"
+    },
+    "ConnectWiseHostedSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConnectWiseHostedSetup.json"
+    },
+    "HttpMethod": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\HttpMethod.json"
+    },
+    "LinkClicked": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LinkClicked.json"
+    },
+    "Impact": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Impact.json"
+    },
+    "AllowedFileType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AllowedFileType.json"
+    },
+    "BillingTerm": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingTerm.json"
+    },
+    "ProjectTemplate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectTemplate.json"
+    },
+    "TimeSheet": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeSheet.json"
+    },
+    "GroupInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GroupInfo.json"
+    },
+    "GLPath": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLPath.json"
+    },
+    "GLCaption": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLCaption.json"
+    },
+    "Holiday": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Holiday.json"
+    },
+    "TeamRoleReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TeamRoleReference.json"
+    },
+    "EmailTemplateReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailTemplateReference.json"
+    },
+    "TicketMerge": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TicketMerge.json"
+    },
+    "EmailOpened": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailOpened.json"
+    },
+    "DepartmentLocation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DepartmentLocation.json"
+    },
+    "ProductTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductTypeInfo.json"
+    },
+    "HttpContent": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\HttpContent.json"
+    },
+    "ExpenseReportReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseReportReference.json"
+    },
+    "OrderStatusEmailTemplateReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OrderStatusEmailTemplateReference.json"
+    },
+    "AccountingPackageReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AccountingPackageReference.json"
+    },
+    "OpportunityStage": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityStage.json"
+    },
+    "PricingSchedule": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PricingSchedule.json"
+    },
+    "KnowledgeBaseCategory": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\KnowledgeBaseCategory.json"
+    },
+    "ReportCardDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ReportCardDetail.json"
+    },
+    "AgreementTypeWorkType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementTypeWorkType.json"
+    },
+    "AgreementTypeWorkRoleExclusion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementTypeWorkRoleExclusion.json"
+    },
+    "OwnerLevelReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OwnerLevelReference.json"
+    },
+    "Crm": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Crm.json"
+    },
+    "Group": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Group.json"
+    },
+    "MemberOffice365": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberOffice365.json"
+    },
+    "CampaignStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CampaignStatusReference.json"
+    },
+    "WorkflowEvent": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowEvent.json"
+    },
+    "OrderStatusNotification": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OrderStatusNotification.json"
+    },
+    "CorporateStructureLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CorporateStructureLevel.json"
+    },
+    "SurveyReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SurveyReference.json"
+    },
+    "Link": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Link.json"
+    },
+    "OwnershipTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OwnershipTypeInfo.json"
+    },
+    "DeliveryMethod": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DeliveryMethod.json"
+    },
+    "BillingSetupRouting": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingSetupRouting.json"
+    },
+    "ProjectStatusInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectStatusInfo.json"
+    },
+    "Severity": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Severity.json"
+    },
+    "Finance.Currency": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Finance.Currency.json"
+    },
+    "GLExportExpenseBill": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportExpenseBill.json"
+    },
+    "PhaseStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PhaseStatusReference.json"
+    },
+    "ForecastRevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ForecastRevenueReference.json"
+    },
+    "OpportunityTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityTypeReference.json"
+    },
+    "ExpenseReportTierUpdate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseReportTierUpdate.json"
+    },
+    "NotificationRecipientReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\NotificationRecipientReference.json"
+    },
+    "InvoiceEmailTemplateInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceEmailTemplateInfo.json"
+    },
+    "ServiceSignoffInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceSignoffInfo.json"
+    },
+    "ImapSetupReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ImapSetupReference.json"
+    },
+    "TimeZoneSetupInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeZoneSetupInfo.json"
+    },
+    "AgreementBatchSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementBatchSetup.json"
+    },
+    "SystemSetting": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SystemSetting.json"
+    },
+    "WorkflowTableTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowTableTypeInfo.json"
+    },
+    "ProjectWorkplanProjectPhase": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectWorkplanProjectPhase.json"
+    },
+    "StatusIndicatorReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\StatusIndicatorReference.json"
+    },
+    "BillingSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingSetup.json"
+    },
+    "ReportColumnDefinition": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ReportColumnDefinition.json"
+    },
+    "Management": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Management.json"
+    },
+    "ProjectNote": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectNote.json"
+    },
+    "PricingBreak": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PricingBreak.json"
+    },
+    "ImportMassMaintenance": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ImportMassMaintenance.json"
+    },
+    "PaymentTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PaymentTypeInfo.json"
+    },
+    "MemberSsoSettingsReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberSsoSettingsReference.json"
+    },
+    "GLExportExpenseBillDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportExpenseBillDetail.json"
+    },
+    "Contact": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Contact.json"
+    },
+    "StandardNote": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\StandardNote.json"
+    },
+    "ConfigurationQuestion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationQuestion.json"
+    },
+    "AgreementApplicationUnit": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementApplicationUnit.json"
+    },
+    "BillingStatusInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingStatusInfo.json"
+    },
+    "TimeSheetAudit": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeSheetAudit.json"
+    },
+    "ConfigurationType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationType.json"
+    },
+    "TemplateGeneratedCountsModel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TemplateGeneratedCountsModel.json"
+    },
+    "BillingCycleReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingCycleReference.json"
+    },
+    "TeamMember": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TeamMember.json"
+    },
+    "RmaStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaStatus.json"
+    },
+    "PersonasInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PersonasInfo.json"
+    },
+    "WarehouseBinReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WarehouseBinReference.json"
+    },
+    "ClosedInvoice": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ClosedInvoice.json"
+    },
+    "InclusiveRevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InclusiveRevenueReference.json"
+    },
+    "Survey": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Survey.json"
+    },
+    "WisePayPayment": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WisePayPayment.json"
+    },
+    "ImapInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ImapInfo.json"
+    },
+    "CatalogVendors": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CatalogVendors.json"
+    },
+    "UserDefinedFieldReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UserDefinedFieldReference.json"
+    },
+    "ManagementReportSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagementReportSetup.json"
+    },
+    "Agreement.Adjustment": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Agreement.Adjustment.json"
+    },
+    "WorkflowNotifyType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowNotifyType.json"
+    },
+    "WisePayBatchPayment": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WisePayBatchPayment.json"
+    },
+    "PortalSecuritySetting": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalSecuritySetting.json"
+    },
+    "PortalSecurity": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalSecurity.json"
+    },
+    "CalendarInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CalendarInfo.json"
+    },
+    "LinkResolveUrlInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LinkResolveUrlInfo.json"
+    },
+    "ExpenseTax": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseTax.json"
+    },
+    "TaxCodeXRef": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxCodeXRef.json"
+    },
+    "AgreementWorkRole": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementWorkRole.json"
+    },
+    "UserDefinedFieldOption": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UserDefinedFieldOption.json"
+    },
+    "FilterValues": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\FilterValues.json"
+    },
+    "ConfigurationTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationTypeInfo.json"
+    },
+    "DepartmentInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DepartmentInfo.json"
+    },
+    "TaxableExpenseTypeLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxableExpenseTypeLevel.json"
+    },
+    "BillableOptionsInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillableOptionsInfo.json"
+    },
+    "CompanyTeam": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyTeam.json"
+    },
+    "MySecurityCustomizeItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MySecurityCustomizeItem.json"
+    },
+    "BoardTeamInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardTeamInfo.json"
+    },
+    "KPICategoryReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\KPICategoryReference.json"
+    },
+    "ResultInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ResultInfo.json"
+    },
+    "ProjectBillingRate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectBillingRate.json"
+    },
+    "CompanyCompanyTypeAssociation.CompanyTypeAssociation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyCompanyTypeAssociation.CompanyTypeAssociation.json"
+    },
+    "StatusIndicator": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\StatusIndicator.json"
+    },
+    "Team": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Team.json"
+    },
+    "BillingTermsReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingTermsReference.json"
+    },
+    "NoteTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\NoteTypeReference.json"
+    },
+    "InvoiceTemplate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceTemplate.json"
+    },
+    "Company.CompanyTypeAssociation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Company.CompanyTypeAssociation.json"
+    },
+    "PurchaseOrderReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrderReference.json"
+    },
+    "EmailToken": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailToken.json"
+    },
+    "PriorityReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PriorityReference.json"
+    },
+    "WorkTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkTypeReference.json"
+    },
+    "BillingTermInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingTermInfo.json"
+    },
+    "Forecast": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Forecast.json"
+    },
+    "MenuEntry": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MenuEntry.json"
+    },
+    "ExistingTenantReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExistingTenantReference.json"
+    },
+    "ServiceCodeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceCodeReference.json"
+    },
+    "Report": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Report.json"
+    },
+    "OnPremiseSearchSetting": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OnPremiseSearchSetting.json"
+    },
+    "ValidationError": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ValidationError.json"
+    },
+    "CorporateStructure": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CorporateStructure.json"
+    },
+    "CalendarSetupReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CalendarSetupReference.json"
+    },
+    "OpportunityToServiceTicketConversion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityToServiceTicketConversion.json"
+    },
+    "AuthAnvil": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AuthAnvil.json"
+    },
+    "CompanySiteInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanySiteInfo.json"
+    },
+    "MemberTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberTypeInfo.json"
+    },
+    "OpportunitySalesRoleReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunitySalesRoleReference.json"
+    },
+    "CompanyGroup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyGroup.json"
+    },
+    "AddressFormat": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AddressFormat.json"
+    },
+    "M365ContactSyncInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\M365ContactSyncInfo.json"
+    },
+    "BillingDeliveryReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingDeliveryReference.json"
+    },
+    "Country": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Country.json"
+    },
+    "WorkflowTableTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowTableTypeReference.json"
+    },
+    "ServiceTemplateReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTemplateReference.json"
+    },
+    "BoardReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardReference.json"
+    },
+    "TrackAction": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TrackAction.json"
+    },
+    "Company.ContactTypeAssociation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Company.ContactTypeAssociation.json"
+    },
+    "ChangeOrder": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ChangeOrder.json"
+    },
+    "Count": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Count.json"
+    },
+    "LdapConfigurationTestLink": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LdapConfigurationTestLink.json"
+    },
+    "SalesConversion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SalesConversion.json"
+    },
+    "RmaStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaStatusReference.json"
+    },
+    "PortalConfigurationPaymentProcessor": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalConfigurationPaymentProcessor.json"
+    },
+    "ExportAccountingBatchRequest": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExportAccountingBatchRequest.json"
+    },
+    "HttpRequestMessage": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\HttpRequestMessage.json"
+    },
+    "WonRevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WonRevenueReference.json"
+    },
+    "Office365EmailSetupReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Office365EmailSetupReference.json"
+    },
+    "Warehouse": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Warehouse.json"
+    },
+    "ProjectBoardKanbanStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectBoardKanbanStatus.json"
+    },
+    "WorkflowTableType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowTableType.json"
+    },
+    "CompanyInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyInfo.json"
+    },
+    "SurveyQuestionReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SurveyQuestionReference.json"
+    },
+    "DocumentInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DocumentInfo.json"
+    },
+    "BillingStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingStatusReference.json"
+    },
+    "LocationInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LocationInfo.json"
+    },
+    "ServiceTask": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTask.json"
+    },
+    "TimeAccrualReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeAccrualReference.json"
+    },
+    "RmaStatusEmailTemplate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaStatusEmailTemplate.json"
+    },
+    "BundleResultsCollection": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BundleResultsCollection.json"
+    },
+    "RelationshipReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RelationshipReference.json"
+    },
+    "BoardDefault": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardDefault.json"
+    },
+    "ManagedDevicesIntegrationCrossReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagedDevicesIntegrationCrossReference.json"
+    },
+    "MemberAccrual": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberAccrual.json"
+    },
+    "BoardStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardStatus.json"
+    },
+    "SicCodeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SicCodeReference.json"
+    },
+    "SecurityRoleInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SecurityRoleInfo.json"
+    },
+    "GLAccount": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLAccount.json"
+    },
+    "GLExportCustomerTaxLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportCustomerTaxLevel.json"
+    },
+    "AgreementWorkRoleExclusion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementWorkRoleExclusion.json"
+    },
+    "PurchaseOrderNote": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrderNote.json"
+    },
+    "ManagedDevicesIntegrationInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagedDevicesIntegrationInfo.json"
+    },
+    "KPICategory": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\KPICategory.json"
+    },
+    "PricingDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PricingDetail.json"
+    },
+    "ProductItemReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductItemReference.json"
+    },
+    "OsGradeWeight": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OsGradeWeight.json"
+    },
+    "PurchaseOrder": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrder.json"
+    },
+    "AgreementReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementReference.json"
+    },
+    "PortalSecurityLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalSecurityLevel.json"
+    },
+    "CommunicationType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CommunicationType.json"
+    },
+    "PortalReport": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalReport.json"
+    },
+    "AgreementTypeWorkRole": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementTypeWorkRole.json"
+    },
+    "SurveyInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SurveyInfo.json"
+    },
+    "PortalConfigurationServiceSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalConfigurationServiceSetup.json"
+    },
+    "Calendar": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Calendar.json"
+    },
+    "CompanyType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyType.json"
+    },
+    "UserDefinedField": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UserDefinedField.json"
+    },
+    "UserDefinedFieldInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UserDefinedFieldInfo.json"
+    },
+    "OrderToProjectConversion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OrderToProjectConversion.json"
+    },
+    "ProductDemand": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductDemand.json"
+    },
+    "ContactTrack": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactTrack.json"
+    },
+    "ProductRecurring": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductRecurring.json"
+    },
+    "ServiceNote": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceNote.json"
+    },
+    "MemberSsoToken": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberSsoToken.json"
+    },
+    "InvoiceInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceInfo.json"
+    },
+    "ProjectStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectStatus.json"
+    },
+    "CorporateStructureInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CorporateStructureInfo.json"
+    },
+    "PortalConfigurationInvoiceSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalConfigurationInvoiceSetup.json"
+    },
+    "SkillReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SkillReference.json"
+    },
+    "Other": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Other.json"
+    },
+    "StateInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\StateInfo.json"
+    },
+    "ScheduleTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleTypeInfo.json"
+    },
+    "BoardExcludedMember": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardExcludedMember.json"
+    },
+    "AdjustmentDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AdjustmentDetail.json"
+    },
+    "ProjectSecurityRoleInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectSecurityRoleInfo.json"
+    },
+    "ConfigurationStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationStatus.json"
+    },
+    "MemberNotificationSetting": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberNotificationSetting.json"
+    },
+    "MyMemberInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MyMemberInfo.json"
+    },
+    "TicketBundle": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TicketBundle.json"
+    },
+    "EmailConnectorParsingStyle": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailConnectorParsingStyle.json"
+    },
+    "SLAPriority": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SLAPriority.json"
+    },
+    "ProjectSecurityRoleSetting": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectSecurityRoleSetting.json"
+    },
+    "RmaActionInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaActionInfo.json"
+    },
+    "ScheduleSpanReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleSpanReference.json"
+    },
+    "ExpenseTaxTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseTaxTypeReference.json"
+    },
+    "MemberDeactivation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberDeactivation.json"
+    },
+    "SuccessResponse": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SuccessResponse.json"
+    },
+    "ReportDataResponse": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ReportDataResponse.json"
+    },
+    "CompanyMerge": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyMerge.json"
+    },
+    "GLExportExpense": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportExpense.json"
+    },
+    "TaxIntegration": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxIntegration.json"
+    },
+    "ManagementBackup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagementBackup.json"
+    },
+    "MemberReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberReference.json"
+    },
+    "TrackReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TrackReference.json"
+    },
+    "State": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\State.json"
+    },
+    "AccountingPackage": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AccountingPackage.json"
+    },
+    "MemberForCalSync": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberForCalSync.json"
+    },
+    "Info": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Info.json"
+    },
+    "ConnectWiseHostedScreen": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConnectWiseHostedScreen.json"
+    },
+    "CatalogInventory": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CatalogInventory.json"
+    },
+    "CommunicationTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CommunicationTypeInfo.json"
+    },
+    "Other1RevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Other1RevenueReference.json"
+    },
+    "BoardSkillMapping": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardSkillMapping.json"
+    },
+    "Addition": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Addition.json"
+    },
+    "LdapConfigurationInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LdapConfigurationInfo.json"
+    },
+    "Code": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Code.json"
+    },
+    "Activity": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Activity.json"
+    },
+    "MemberDeactivationStatusWorkflow": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberDeactivationStatusWorkflow.json"
+    },
+    "ManagementLogDocumentInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagementLogDocumentInfo.json"
+    },
+    "MyAccount": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MyAccount.json"
+    },
+    "InOutBoard": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InOutBoard.json"
+    },
+    "ProjectBoardTeamMember": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectBoardTeamMember.json"
+    },
+    "DirectionalSyncReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DirectionalSyncReference.json"
+    },
+    "BillingCycleInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingCycleInfo.json"
+    },
+    "PurchaseOrderStatusInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrderStatusInfo.json"
+    },
+    "GLExport": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExport.json"
+    },
+    "RmaTag": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaTag.json"
+    },
+    "GLExportInventoryTransferOffset": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportInventoryTransferOffset.json"
+    },
+    "MemberDeactivationItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberDeactivationItem.json"
+    },
+    "Track": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Track.json"
+    },
+    "MarketDescription": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MarketDescription.json"
+    },
+    "OpportunityReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityReference.json"
+    },
+    "Usage": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Usage.json"
+    },
+    "PurchaseOrderLineItemReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrderLineItemReference.json"
+    },
+    "BillingUnitReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingUnitReference.json"
+    },
+    "DocumentSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DocumentSetup.json"
+    },
+    "Experiment": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Experiment.json"
+    },
+    "SalesOrderReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SalesOrderReference.json"
+    },
+    "UserDefinedFieldValueModel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UserDefinedFieldValueModel.json"
+    },
+    "HolidayListInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\HolidayListInfo.json"
+    },
+    "ValidatePortalResponse": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ValidatePortalResponse.json"
+    },
+    "Commission": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Commission.json"
+    },
+    "ConfigurationStatusInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationStatusInfo.json"
+    },
+    "ServiceTicketLink": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTicketLink.json"
+    },
+    "ProductItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductItem.json"
+    },
+    "ManufacturerReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManufacturerReference.json"
+    },
+    "TimePeriodSetupDefaults": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimePeriodSetupDefaults.json"
+    },
+    "ServiceStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceStatusReference.json"
+    },
+    "ProductCategoryReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductCategoryReference.json"
+    },
+    "BillingSetupInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingSetupInfo.json"
+    },
+    "CertificationReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CertificationReference.json"
+    },
+    "ServiceSubTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceSubTypeReference.json"
+    },
+    "EmailConnectorParsingVariableReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailConnectorParsingVariableReference.json"
+    },
+    "SurveyQuestionValue": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SurveyQuestionValue.json"
+    },
+    "InOutType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InOutType.json"
+    },
+    "ProductRevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductRevenueReference.json"
+    },
+    "ManagedDevicesIntegrationReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagedDevicesIntegrationReference.json"
+    },
+    "GLEntry": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLEntry.json"
+    },
+    "TaxableWorkRoleLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxableWorkRoleLevel.json"
+    },
+    "SourceInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SourceInfo.json"
+    },
+    "AgreementWorkType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementWorkType.json"
+    },
+    "ConfigurationTypeQuestionReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationTypeQuestionReference.json"
+    },
+    "AgreementTabsCount": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementTabsCount.json"
+    },
+    "ManagementNetworkSecurity": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagementNetworkSecurity.json"
+    },
+    "ServiceTicketNote": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTicketNote.json"
+    },
+    "CurrencyInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CurrencyInfo.json"
+    },
+    "ExpenseRevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseRevenueReference.json"
+    },
+    "GLExportTransaction": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportTransaction.json"
+    },
+    "AddressFormatInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AddressFormatInfo.json"
+    },
+    "InOutTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InOutTypeReference.json"
+    },
+    "GLExportCustomer": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportCustomer.json"
+    },
+    "TimeExpense": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeExpense.json"
+    },
+    "ProjectTeamMember": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectTeamMember.json"
+    },
+    "ProjectTemplateTicket": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectTemplateTicket.json"
+    },
+    "AgreementType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementType.json"
+    },
+    "CustomReportParameter": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CustomReportParameter.json"
+    },
+    "EmailConnector": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailConnector.json"
+    },
+    "MarketDescriptionInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MarketDescriptionInfo.json"
+    },
+    "TimeRevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeRevenueReference.json"
+    },
+    "PurchaseOrderStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrderStatus.json"
+    },
+    "ContactType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactType.json"
+    },
+    "KnowledgeBaseArticle": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\KnowledgeBaseArticle.json"
+    },
+    "SiteReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SiteReference.json"
+    },
+    "ServiceItemReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceItemReference.json"
+    },
+    "EPayConfiguration": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EPayConfiguration.json"
+    },
+    "Certification": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Certification.json"
+    },
+    "DocumentTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DocumentTypeReference.json"
+    },
+    "OpportunityToAgreementConversion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityToAgreementConversion.json"
+    },
+    "ServiceTemplateInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTemplateInfo.json"
+    },
+    "SalesOrdersLineItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SalesOrdersLineItem.json"
+    },
+    "ExpenseEntryAudit": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseEntryAudit.json"
+    },
+    "ServiceSourceReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceSourceReference.json"
+    },
+    "Other2RevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Other2RevenueReference.json"
+    },
+    "CalendarReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CalendarReference.json"
+    },
+    "ConfigurationTabsCount": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationTabsCount.json"
+    },
+    "AdjustmentDetailReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AdjustmentDetailReference.json"
+    },
+    "RmaStatusInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaStatusInfo.json"
+    },
+    "ServiceTemplateTaskReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTemplateTaskReference.json"
+    },
+    "Board": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Board.json"
+    },
+    "ScheduleEntry": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleEntry.json"
+    },
+    "ProjectBoardKanbanSetting": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectBoardKanbanSetting.json"
+    },
+    "InOutTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InOutTypeInfo.json"
+    },
+    "ApiMember": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ApiMember.json"
+    },
+    "ConvertToProject": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConvertToProject.json"
+    },
+    "Classification": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Classification.json"
+    },
+    "BoardCopy": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardCopy.json"
+    },
+    "AgreementTypeBoardDefault": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementTypeBoardDefault.json"
+    },
+    "Project": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Project.json"
+    },
+    "MappedTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MappedTypeReference.json"
+    },
+    "MemberPersona": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberPersona.json"
+    },
+    "LegacySubCategory": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LegacySubCategory.json"
+    },
+    "HolidayList": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\HolidayList.json"
+    },
+    "InvoiceCommission": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceCommission.json"
+    },
+    "EmailConnectorReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailConnectorReference.json"
+    },
+    "Version": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Version.json"
+    },
+    "AdjustmentReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AdjustmentReference.json"
+    },
+    "ProjectBoardTeamInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectBoardTeamInfo.json"
+    },
+    "BoardInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardInfo.json"
+    },
+    "GLExportTransactionDetailTaxLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportTransactionDetailTaxLevel.json"
+    },
+    "BoardNotification": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardNotification.json"
+    },
+    "ProductType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductType.json"
+    },
+    "OrderStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OrderStatus.json"
+    },
+    "ProjectType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectType.json"
+    },
+    "ProductTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductTypeReference.json"
+    },
+    "TaxableXRefLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxableXRefLevel.json"
+    },
+    "ScheduleType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleType.json"
+    },
+    "MemberDelegation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberDelegation.json"
+    },
+    "CompanyManagementSummary": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyManagementSummary.json"
+    },
+    "ServiceLocation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceLocation.json"
+    },
+    "Category": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Category.json"
+    },
+    "OwnershipTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OwnershipTypeReference.json"
+    },
+    "TimePeriod": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimePeriod.json"
+    },
+    "ActivityReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ActivityReference.json"
+    },
+    "ContactReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactReference.json"
+    },
+    "ChargeCodeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ChargeCodeInfo.json"
+    },
+    "TimeSheetReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeSheetReference.json"
+    },
+    "UnpostedInvoiceTaxableLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UnpostedInvoiceTaxableLevel.json"
+    },
+    "RmaActionReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaActionReference.json"
+    },
+    "LocationWorkRole": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LocationWorkRole.json"
+    },
+    "CampaignTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CampaignTypeReference.json"
+    },
+    "Office365EmailSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Office365EmailSetup.json"
+    },
+    "ConvertItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConvertItem.json"
+    },
+    "PortalConfigurationReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalConfigurationReference.json"
+    },
+    "AgreementBillingInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementBillingInfo.json"
+    },
+    "ProductReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductReference.json"
+    },
+    "OpportunityToSalesOrderConversion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityToSalesOrderConversion.json"
+    },
+    "ManagementItSolution": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagementItSolution.json"
+    },
+    "OwnershipType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OwnershipType.json"
+    },
+    "PurchaseOrderStatusEmailTemplateReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrderStatusEmailTemplateReference.json"
+    },
+    "ServiceEmailTemplateReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceEmailTemplateReference.json"
+    },
+    "ErrorResponseMessage": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ErrorResponseMessage.json"
+    },
+    "Priority": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Priority.json"
+    },
+    "EmailConnectorParsingStyleReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailConnectorParsingStyleReference.json"
+    },
+    "ConfigurationReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationReference.json"
+    },
+    "Source": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Source.json"
+    },
+    "ScheduleDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleDetail.json"
+    },
+    "ProjectSecurityRole": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectSecurityRole.json"
+    },
+    "WorkRoleInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkRoleInfo.json"
+    },
+    "ScheduleTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleTypeReference.json"
+    },
+    "ChargeCodeExpenseType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ChargeCodeExpenseType.json"
+    },
+    "ShipmentMethodInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ShipmentMethodInfo.json"
+    },
+    "SecurityRoleReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SecurityRoleReference.json"
+    },
+    "PortalConfigurationOpportunitySetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalConfigurationOpportunitySetup.json"
+    },
+    "InvoiceTemplateSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceTemplateSetup.json"
+    },
+    "OpportunityStatusInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityStatusInfo.json"
+    },
+    "ForecastItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ForecastItem.json"
+    },
+    "IvItemReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\IvItemReference.json"
+    },
+    "OrderStatusEmailTemplate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OrderStatusEmailTemplate.json"
+    },
+    "ExpenseType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseType.json"
+    },
+    "InvoiceEmailTemplate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceEmailTemplate.json"
+    },
+    "WorkflowTriggerOption": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowTriggerOption.json"
+    },
+    "TaxIntegrationInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxIntegrationInfo.json"
+    },
+    "ProjectRoleReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectRoleReference.json"
+    },
+    "ReportingService": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ReportingService.json"
+    },
+    "ProductComponent": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductComponent.json"
+    },
+    "Office365EmailApplicationInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Office365EmailApplicationInfo.json"
+    },
+    "SurveyOption": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SurveyOption.json"
+    },
+    "GLExportExpenseOffset": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportExpenseOffset.json"
+    },
+    "Opportunity": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Opportunity.json"
+    },
+    "MarketDescriptionReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MarketDescriptionReference.json"
+    },
+    "ProjectPhase": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectPhase.json"
+    },
+    "BundleRequestsCollection": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BundleRequestsCollection.json"
+    },
+    "ConfigurationTypeQuestionInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationTypeQuestionInfo.json"
+    },
+    "ActivityStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ActivityStatusReference.json"
+    },
+    "PurchaseOrderStatusNotification": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrderStatusNotification.json"
+    },
+    "Manufacturer": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Manufacturer.json"
+    },
+    "ProjectTemplateWorkPlan": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectTemplateWorkPlan.json"
+    },
+    "ContactCommunication": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactCommunication.json"
+    },
+    "TimeAccrual": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeAccrual.json"
+    },
+    "AgreementTypeWorkTypeExclusion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementTypeWorkTypeExclusion.json"
+    },
+    "GLExportPurchaseTransactionDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportPurchaseTransactionDetail.json"
+    },
+    "FileUploadSetting": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\FileUploadSetting.json"
+    },
+    "SsoUser": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SsoUser.json"
+    },
+    "ProjectReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectReference.json"
+    },
+    "SurveyResult": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SurveyResult.json"
+    },
+    "MemberInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberInfo.json"
+    },
+    "Campaign.SubType.CampaignSubType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Campaign.SubType.CampaignSubType.json"
+    },
+    "KPIReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\KPIReference.json"
+    },
+    "AddressFormatReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AddressFormatReference.json"
+    },
+    "MappedType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MappedType.json"
+    },
+    "CompanyNote": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyNote.json"
+    },
+    "UnitOfMeasure": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UnitOfMeasure.json"
+    },
+    "TimePeriodSetupReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimePeriodSetupReference.json"
+    },
+    "AllowedOrigin": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AllowedOrigin.json"
+    },
+    "MemberSkill": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberSkill.json"
+    },
+    "QuoteLink": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\QuoteLink.json"
+    },
+    "PaymentType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PaymentType.json"
+    },
+    "ExpenseTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseTypeReference.json"
+    },
+    "SurveyResultDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SurveyResultDetail.json"
+    },
+    "GLExportInventoryTransfer": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportInventoryTransfer.json"
+    },
+    "ReportCardReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ReportCardReference.json"
+    },
+    "DirectionalSyncInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DirectionalSyncInfo.json"
+    },
+    "ExpenseReport": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseReport.json"
+    },
+    "ScheduleStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleStatus.json"
+    },
+    "WorkflowAction": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowAction.json"
+    },
+    "AccountingPackageSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AccountingPackageSetup.json"
+    },
+    "SetupScreen": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SetupScreen.json"
+    },
+    "ChargeCodeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ChargeCodeReference.json"
+    },
+    "ActivityType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ActivityType.json"
+    },
+    "AgreementTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementTypeInfo.json"
+    },
+    "ManagedDevicesIntegration": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagedDevicesIntegration.json"
+    },
+    "ApiRequest": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ApiRequest.json"
+    },
+    "EntityTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EntityTypeInfo.json"
+    },
+    "ConfigurationTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationTypeReference.json"
+    },
+    "MemberTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberTypeReference.json"
+    },
+    "RmaDisposition": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaDisposition.json"
+    },
+    "ActivityTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ActivityTypeReference.json"
+    },
+    "BoardTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardTypeInfo.json"
+    },
+    "BundleResult": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BundleResult.json"
+    },
+    "ProcurementAdjustment": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProcurementAdjustment.json"
+    },
+    "OrderStatusInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OrderStatusInfo.json"
+    },
+    "WorkflowTrigger": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowTrigger.json"
+    },
+    "SalesProbability": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SalesProbability.json"
+    },
+    "GLExportSettings": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportSettings.json"
+    },
+    "GLExportPurchaseTransactionDetailTax": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportPurchaseTransactionDetailTax.json"
+    },
+    "BatchReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BatchReference.json"
+    },
+    "PortalConfigurationProjectSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalConfigurationProjectSetup.json"
+    },
+    "ClearPickerRequest": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ClearPickerRequest.json"
+    },
+    "OpportunityStageInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityStageInfo.json"
+    },
+    "PurchaseOrderStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrderStatusReference.json"
+    },
+    "ServiceSurveyQuestionOption": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceSurveyQuestionOption.json"
+    },
+    "CatalogPricing": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CatalogPricing.json"
+    },
+    "OpportunityTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityTypeInfo.json"
+    },
+    "BoardSubTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardSubTypeInfo.json"
+    },
+    "UnpostedPayments": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UnpostedPayments.json"
+    },
+    "PriorityInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PriorityInfo.json"
+    },
+    "EntityTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EntityTypeReference.json"
+    },
+    "HolidayInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\HolidayInfo.json"
+    },
+    "TicketInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TicketInfo.json"
+    },
+    "ManagementSolutionReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagementSolutionReference.json"
+    },
+    "IntegratorLoginReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\IntegratorLoginReference.json"
+    },
+    "SalesOrderRecap": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SalesOrderRecap.json"
+    },
+    "UnpostedProcurement": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UnpostedProcurement.json"
+    },
+    "RmaStatusNotification": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaStatusNotification.json"
+    },
+    "BillingSetupReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingSetupReference.json"
+    },
+    "WisePayFeeInvoice": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WisePayFeeInvoice.json"
+    },
+    "GroupReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GroupReference.json"
+    },
+    "SalesQuota": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SalesQuota.json"
+    },
+    "LocaleInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LocaleInfo.json"
+    },
+    "TimeEntry": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeEntry.json"
+    },
+    "BoardItemAssociation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardItemAssociation.json"
+    },
+    "MyMember": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MyMember.json"
+    },
+    "ExpenseEntry": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseEntry.json"
+    },
+    "GLExportAdjustmentTransaction": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportAdjustmentTransaction.json"
+    },
+    "SLAInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SLAInfo.json"
+    },
+    "SecurityRoleSetting": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SecurityRoleSetting.json"
+    },
+    "OpportunityNote": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityNote.json"
+    },
+    "ProjectTemplateTask": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectTemplateTask.json"
+    },
+    "HolidayListReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\HolidayListReference.json"
+    },
+    "ContactTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactTypeReference.json"
+    },
+    "ActivityStopwatch": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ActivityStopwatch.json"
+    },
+    "UnitOfMeasureReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UnitOfMeasureReference.json"
+    },
+    "ProjectTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectTypeReference.json"
+    },
+    "CampaignTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CampaignTypeInfo.json"
+    },
+    "InvoiceRouting": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceRouting.json"
+    },
+    "RmaDispositionInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaDispositionInfo.json"
+    },
+    "AdjustmentTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AdjustmentTypeReference.json"
+    },
+    "ConfigurationTypeQuestionValueInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationTypeQuestionValueInfo.json"
+    },
+    "ProductPickingShippingDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductPickingShippingDetail.json"
+    },
+    "WorkflowActionUserDefinedField": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowActionUserDefinedField.json"
+    },
+    "PortalCalendar": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalCalendar.json"
+    },
+    "CompanyReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyReference.json"
+    },
+    "PurchaseOrderLineItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrderLineItem.json"
+    },
+    "SchedulingMemberInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SchedulingMemberInfo.json"
+    },
+    "ProductTypeExemption": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductTypeExemption.json"
+    },
+    "OpportunityContact": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityContact.json"
+    },
+    "PaymentMethodReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PaymentMethodReference.json"
+    },
+    "OrderStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OrderStatusReference.json"
+    },
+    "BoardItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardItem.json"
+    },
+    "Ticket": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Ticket.json"
+    },
+    "LegacySubCategoryInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LegacySubCategoryInfo.json"
+    },
+    "DirectionalSync": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DirectionalSync.json"
+    },
+    "LinkInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LinkInfo.json"
+    },
+    "CatalogItem": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CatalogItem.json"
+    },
+    "ChargeCode": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ChargeCode.json"
+    },
+    "LocaleReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LocaleReference.json"
+    },
+    "OpportunityToProjectConversion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityToProjectConversion.json"
+    },
+    "TimeZoneSetupReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeZoneSetupReference.json"
+    },
+    "MappedRecordReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MappedRecordReference.json"
+    },
+    "MarketingContact": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MarketingContact.json"
+    },
+    "SurveyQuestion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SurveyQuestion.json"
+    },
+    "ContactTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactTypeInfo.json"
+    },
+    "WorkflowActionAutomateParameter": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowActionAutomateParameter.json"
+    },
+    "ServiceSignoffReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceSignoffReference.json"
+    },
+    "ServiceTemplateTask": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTemplateTask.json"
+    },
+    "ManagedDeviceAccount": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagedDeviceAccount.json"
+    },
+    "MemberDeactivationCompanyTeam": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MemberDeactivationCompanyTeam.json"
+    },
+    "ProductSubCategoryReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProductSubCategoryReference.json"
+    },
+    "OpportunityProbabilityReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityProbabilityReference.json"
+    },
+    "AgreementRevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementRevenueReference.json"
+    },
+    "Role": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Role.json"
+    },
+    "TimeAccrualDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeAccrualDetail.json"
+    },
+    "AgreementTypeWorkRoleInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementTypeWorkRoleInfo.json"
+    },
+    "MarketplaceImport": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MarketplaceImport.json"
+    },
+    "OnHandSerialNumber": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OnHandSerialNumber.json"
+    },
+    "BoardAutoTemplate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardAutoTemplate.json"
+    },
+    "SystemMenuEntryReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SystemMenuEntryReference.json"
+    },
+    "LdapConfiguration": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LdapConfiguration.json"
+    },
+    "TeamRole": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TeamRole.json"
+    },
+    "EmailConnectorParsingTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailConnectorParsingTypeReference.json"
+    },
+    "ServiceSurveyQuestion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceSurveyQuestion.json"
+    },
+    "CampaignReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CampaignReference.json"
+    },
+    "ScheduleColor": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleColor.json"
+    },
+    "TicketChangeLog": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TicketChangeLog.json"
+    },
+    "TaxableProductTypeLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxableProductTypeLevel.json"
+    },
+    "CompanyNoteType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyNoteType.json"
+    },
+    "AutoSyncTime": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AutoSyncTime.json"
+    },
+    "AgreementTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementTypeReference.json"
+    },
+    "LocationDepartment": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LocationDepartment.json"
+    },
+    "BoardStatusInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardStatusInfo.json"
+    },
+    "ExpenseDetailReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseDetailReference.json"
+    },
+    "SalesTeam": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SalesTeam.json"
+    },
+    "CompanySite": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanySite.json"
+    },
+    "ParsingVariable": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ParsingVariable.json"
+    },
+    "AgreementApplicationParameters": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementApplicationParameters.json"
+    },
+    "SecurityRole": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SecurityRole.json"
+    },
+    "ShipmentMethod": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ShipmentMethod.json"
+    },
+    "ServiceLocationInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceLocationInfo.json"
+    },
+    "TemplatePhase": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TemplatePhase.json"
+    },
+    "CustomFieldValue": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CustomFieldValue.json"
+    },
+    "TimeZoneReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeZoneReference.json"
+    },
+    "ConfigurationTypeQuestion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ConfigurationTypeQuestion.json"
+    },
+    "PurchaseOrderInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PurchaseOrderInfo.json"
+    },
+    "GenericBoardTeamReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GenericBoardTeamReference.json"
+    },
+    "ValidatePortalRequest": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ValidatePortalRequest.json"
+    },
+    "ExpenseTypeExemption": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseTypeExemption.json"
+    },
+    "InvoiceTemplateDetailReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\InvoiceTemplateDetailReference.json"
+    },
+    "SystemLocationReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SystemLocationReference.json"
+    },
+    "TaxCode": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxCode.json"
+    },
+    "IntegratorTagCollection": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\IntegratorTagCollection.json"
+    },
+    "BoardAutoAssignResource": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardAutoAssignResource.json"
+    },
+    "TimeEntryChangeLog": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeEntryChangeLog.json"
+    },
+    "GLExportAdjustmentTransactionDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportAdjustmentTransactionDetail.json"
+    },
+    "CatalogComponent": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CatalogComponent.json"
+    },
+    "CatalogItemInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CatalogItemInfo.json"
+    },
+    "GoogleEmailSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GoogleEmailSetup.json"
+    },
+    "GLExportTransactionDetail": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GLExportTransactionDetail.json"
+    },
+    "BoardSubType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BoardSubType.json"
+    },
+    "ManagementReportNotification": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ManagementReportNotification.json"
+    },
+    "AuditTrailEntry": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AuditTrailEntry.json"
+    },
+    "ServiceTicketLinkInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTicketLinkInfo.json"
+    },
+    "ActivityStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ActivityStatus.json"
+    },
+    "AgreementSite": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\AgreementSite.json"
+    },
+    "ServiceSurvey": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceSurvey.json"
+    },
+    "ProjectContact": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectContact.json"
+    },
+    "ExpenseTaxTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ExpenseTaxTypeInfo.json"
+    },
+    "Imap": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Imap.json"
+    },
+    "ProjectTicket": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectTicket.json"
+    },
+    "ProjectTemplatePhase": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectTemplatePhase.json"
+    },
+    "ProjectTemplatePhaseReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectTemplatePhaseReference.json"
+    },
+    "SkillCategoryReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SkillCategoryReference.json"
+    },
+    "ReportCardInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ReportCardInfo.json"
+    },
+    "TodayPageCategory": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TodayPageCategory.json"
+    },
+    "ScheduleStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleStatusReference.json"
+    },
+    "ServiceSignoffCustomField": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceSignoffCustomField.json"
+    },
+    "ServiceEmailTemplate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceEmailTemplate.json"
+    },
+    "KBCategoryReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\KBCategoryReference.json"
+    },
+    "EmailConnectorInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailConnectorInfo.json"
+    },
+    "ServiceTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTypeReference.json"
+    },
+    "TicketNote": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TicketNote.json"
+    },
+    "WorkflowAttachment": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WorkflowAttachment.json"
+    },
+    "ClassificationReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ClassificationReference.json"
+    },
+    "ProjectWorkplan": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectWorkplan.json"
+    },
+    "CompanyTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyTypeInfo.json"
+    },
+    "TicketTask": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TicketTask.json"
+    },
+    "OpportunityRating": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityRating.json"
+    },
+    "UnpostedExpenseTaxableLevel": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\UnpostedExpenseTaxableLevel.json"
+    },
+    "MenuEntryLocation": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\MenuEntryLocation.json"
+    },
+    "OpportunityStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\OpportunityStatusReference.json"
+    },
+    "ServiceTeamReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTeamReference.json"
+    },
+    "CorporateStructureLevelReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CorporateStructureLevelReference.json"
+    },
+    "PageValues": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PageValues.json"
+    },
+    "CampaignSubTypeReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CampaignSubTypeReference.json"
+    },
+    "Invoice": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Invoice.json"
+    },
+    "GenericNameIdDTO": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\GenericNameIdDTO.json"
+    },
+    "PortalConfigurationPasswordEmailSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\PortalConfigurationPasswordEmailSetup.json"
+    },
+    "RmaStatusEmailTemplateReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaStatusEmailTemplateReference.json"
+    },
+    "ParsingType": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ParsingType.json"
+    },
+    "WarehouseReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WarehouseReference.json"
+    },
+    "SkillInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SkillInfo.json"
+    },
+    "SLAReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SLAReference.json"
+    },
+    "RmaAction": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\RmaAction.json"
+    },
+    "ContactGroup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactGroup.json"
+    },
+    "CurrencyReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CurrencyReference.json"
+    },
+    "ServiceTemplate": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ServiceTemplate.json"
+    },
+    "ScheduleStatusInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ScheduleStatusInfo.json"
+    },
+    "SLA": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\SLA.json"
+    },
+    "ProjectTypeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectTypeInfo.json"
+    },
+    "TaxCodeInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxCodeInfo.json"
+    },
+    "EmailExclusion": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\EmailExclusion.json"
+    },
+    "BillingStatus": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\BillingStatus.json"
+    },
+    "LostRevenueReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\LostRevenueReference.json"
+    },
+    "CallbackEntry": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CallbackEntry.json"
+    },
+    "StandardNoteInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\StandardNoteInfo.json"
+    },
+    "TimePeriodSetup": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimePeriodSetup.json"
+    },
+    "TimeEntryReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TimeEntryReference.json"
+    },
+    "CompanyStatusReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\CompanyStatusReference.json"
+    },
+    "ContactInfo": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ContactInfo.json"
+    },
+    "ProjectBoardTeam": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\ProjectBoardTeam.json"
+    },
+    "DocumentReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\DocumentReference.json"
+    },
+    "WarehouseBin": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\WarehouseBin.json"
+    },
+    "Department": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\Department.json"
+    },
+    "TaxCodeLevelReference": {
+      "path": ".\\ConnectWiseTicketReview\\api-schema-reference\\components\\schemas\\TaxCodeLevelReference.json"
+    }
+  },
+  "_type": "component_type_index"
+}

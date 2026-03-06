@@ -1,0 +1,59 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "addLevel": {
+      "enum": [
+        "None",
+        "My",
+        "All"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "editLevel": {
+      "enum": [
+        "None",
+        "My",
+        "All"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "deleteLevel": {
+      "enum": [
+        "None",
+        "My",
+        "All"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "inquireLevel": {
+      "enum": [
+        "None",
+        "My",
+        "All"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "moduleIdentifier": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "myFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

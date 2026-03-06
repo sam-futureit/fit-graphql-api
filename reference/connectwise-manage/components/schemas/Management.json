@@ -1,0 +1,56 @@
+{
+  "required": [
+    "addedConfigurationStatus",
+    "deletedConfigurationStatus",
+    "integratorLogin",
+    "scheduleExecutiveSummaryReportFlag"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "runTime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "addedConfigurationStatus": {
+      "$ref": "#/components/schemas/ConfigurationStatusReference"
+    },
+    "deletedConfigurationStatus": {
+      "$ref": "#/components/schemas/ConfigurationStatusReference"
+    },
+    "integratorLogin": {
+      "$ref": "#/components/schemas/IntegratorLoginReference"
+    },
+    "scheduleExecutiveSummaryReportFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "executiveSummaryReportScheduleDay": {
+      "type": "integer",
+      "description": "Gets or sets\n            this is only required when scheduleExecutiveSummaryReportFlag = true.",
+      "format": "int32",
+      "nullable": true
+    },
+    "executiveSummaryReportScheduleHour": {
+      "type": "integer",
+      "description": "Gets or sets\n            this is only required when scheduleExecutiveSummaryReportFlag = true. Input should be in 24 hour format, ie 2pm is 14.",
+      "format": "int32",
+      "nullable": true
+    },
+    "executiveSummaryReportScheduleMinute": {
+      "type": "integer",
+      "description": "Gets or sets\n            this is only required when scheduleExecutiveSummaryReportFlag = true.",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

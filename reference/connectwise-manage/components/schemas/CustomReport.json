@@ -1,0 +1,343 @@
+{
+  "required": [
+    "reportLink",
+    "name",
+    "module",
+    "description"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "reportLink": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "module": {
+      "enum": [
+        "Companies",
+        "Finance",
+        "Marketing",
+        "Procurement",
+        "Project",
+        "Sales",
+        "ServiceDesk",
+        "TimeExpense"
+      ],
+      "type": "string",
+      "description": "The Module Name.",
+      "nullable": true
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 150;"
+    },
+    "generatedFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "parameterPrefix": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "parameterSeparator": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "parameterNameSeparator": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "parameterSuffix": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "locationFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "locationParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Location parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "locationDefaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "locationOverride": {
+      "type": "string"
+    },
+    "departmentFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "departmentParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Department parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "departmentDefaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "departmentOverride": {
+      "type": "string"
+    },
+    "territoryFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "territoryParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Terriroty parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "territoryDefaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "territoryOverride": {
+      "type": "string"
+    },
+    "companyFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "companyParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Company parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "companyOverride": {
+      "type": "string"
+    },
+    "memberFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "memberParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Member parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "memberOverride": {
+      "type": "string"
+    },
+    "startDateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "startDateParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Start Date parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "startDateOverride": {
+      "type": "string"
+    },
+    "endDateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "endDateParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's End Date parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "endDateOverride": {
+      "type": "string"
+    },
+    "oppTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "oppTypeParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Opportunity Type parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "oppTypeOverride": {
+      "type": "string"
+    },
+    "opportunityFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "opportunityParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Opportunity parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "opportunityOverride": {
+      "type": "string"
+    },
+    "marketingCampaignFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "marketingCampaignParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Marketing Campaign parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "marketingCampaignOverride": {
+      "type": "string"
+    },
+    "serviceBoardFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceBoardParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Service Board parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "serviceBoardDefaultFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceBoardOverride": {
+      "type": "string"
+    },
+    "serviceTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceTypeParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Service Type parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "serviceTypeOverride": {
+      "type": "string"
+    },
+    "serviceStatusFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceStatusParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Service Status parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "serviceStatusOverride": {
+      "type": "string"
+    },
+    "agreementTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "agreementTypeParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Agreement Type parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "agreementTypeOverride": {
+      "type": "string"
+    },
+    "agreementFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "agreementParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Agreement parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "agreementOverride": {
+      "type": "string"
+    },
+    "projectTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectTypeParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Project Type parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "projectTypeOverride": {
+      "type": "string"
+    },
+    "projectFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "projectParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Project parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "projectOverride": {
+      "type": "string"
+    },
+    "workRoleFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "workRoleParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Work Role parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "workRoleOverride": {
+      "type": "string"
+    },
+    "workTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "workTypeParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Work Type parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "workTypeOverride": {
+      "type": "string"
+    },
+    "invoiceFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "invoiceParamId": {
+      "type": "integer",
+      "description": "Parameter unique identifier for the Custom Report's Invoice Type parameter.",
+      "format": "int32",
+      "nullable": true
+    },
+    "invoiceOverride": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

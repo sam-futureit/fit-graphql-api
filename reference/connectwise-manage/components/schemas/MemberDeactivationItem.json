@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "count": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "reAssignToMember": {
+      "$ref": "#/components/schemas/MemberReference"
+    }
+  }
+}

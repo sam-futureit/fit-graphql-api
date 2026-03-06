@@ -1,0 +1,130 @@
+{
+  "required": [
+    "opportunity",
+    "status",
+    "forecastType"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "forecastDescription": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "opportunity": {
+      "$ref": "#/components/schemas/OpportunityReference"
+    },
+    "quantity": {
+      "type": "number",
+      "format": "double"
+    },
+    "status": {
+      "$ref": "#/components/schemas/OpportunityStatusReference"
+    },
+    "catalogItem": {
+      "$ref": "#/components/schemas/IvItemReference"
+    },
+    "productDescription": {
+      "type": "string"
+    },
+    "productClass": {
+      "type": "string"
+    },
+    "revenue": {
+      "type": "number",
+      "format": "double"
+    },
+    "cost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "margin": {
+      "type": "number",
+      "format": "double"
+    },
+    "percentage": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "includeFlag": {
+      "type": "boolean"
+    },
+    "quoteWerksDocNo": {
+      "type": "string",
+      "description": " Max length: 20;"
+    },
+    "quoteWerksDocName": {
+      "type": "string",
+      "description": " Max length: 255;"
+    },
+    "quoteWerksQuantity": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "forecastType": {
+      "enum": [
+        "Other1",
+        "Other2",
+        "Agreement",
+        "Product",
+        "Service"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "linkFlag": {
+      "type": "boolean"
+    },
+    "recurringRevenue": {
+      "type": "number",
+      "format": "double"
+    },
+    "recurringCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "recurringDateStart": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "recurringDateEnd": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "billCycle": {
+      "$ref": "#/components/schemas/BillingCycleReference"
+    },
+    "cycleBasis": {
+      "type": "string"
+    },
+    "cycles": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "recurringFlag": {
+      "type": "boolean"
+    },
+    "sequenceNumber": {
+      "type": "number",
+      "format": "double"
+    },
+    "subNumber": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "taxableFlag": {
+      "type": "boolean"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

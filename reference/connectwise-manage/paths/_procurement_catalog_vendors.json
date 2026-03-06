@@ -1,0 +1,43 @@
+{
+  "post": {
+    "tags": [
+      "CatalogsItem"
+    ],
+    "summary": "Post CatalogItem",
+    "operationId": "postProcurementCatalogVendors",
+    "parameters": [
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "catalogVendors",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/CatalogVendors"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "201": {
+        "description": "CatalogVendors",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/CatalogVendors"
+            }
+          }
+        }
+      }
+    }
+  }
+}

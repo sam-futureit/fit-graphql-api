@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "properties": {
+    "sequenceNumber": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "resourceType": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "apiRequest": {
+      "$ref": "#/components/schemas/ApiRequest"
+    }
+  }
+}

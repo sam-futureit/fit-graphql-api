@@ -1,0 +1,16 @@
+{
+  "type": "object",
+  "properties": {
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "type": {
+      "enum": [
+        "Company",
+        "Vendor"
+      ],
+      "type": "string",
+      "nullable": true
+    }
+  }
+}

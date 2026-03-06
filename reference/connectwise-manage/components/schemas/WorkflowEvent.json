@@ -1,0 +1,78 @@
+{
+  "required": [
+    "eventCondition"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string"
+    },
+    "eventCondition": {
+      "type": "string"
+    },
+    "frequencyUnit": {
+      "enum": [
+        "Minutes",
+        "Hours",
+        "Days",
+        "Months"
+      ],
+      "type": "string",
+      "description": "Required when exectionTimes is set to MultipleTimes or Continuously",
+      "nullable": true
+    },
+    "frequencyOfExecution": {
+      "type": "integer",
+      "description": "Required when exectionTimes is set to MultipleTimes or Continuously",
+      "format": "int32",
+      "nullable": true
+    },
+    "maxNumberOfExecution": {
+      "type": "integer",
+      "description": "Required when exectionTimes is set to MultipleTimes",
+      "format": "int32",
+      "nullable": true
+    },
+    "executionTime": {
+      "enum": [
+        "Once",
+        "MultipleTimes",
+        "Continuously"
+      ],
+      "type": "string",
+      "description": "Defaults to Once when not specified",
+      "nullable": true
+    },
+    "dateTestedUTC": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "testRecordsMatched": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "connectWiseID": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "integer",
+      "description": "WF_NotifyHeader_RecID",
+      "format": "int32",
+      "nullable": true
+    },
+    "parentConnectWiseId": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

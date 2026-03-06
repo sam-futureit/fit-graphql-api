@@ -1,0 +1,42 @@
+{
+  "required": [
+    "name",
+    "timeZone"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string",
+      "description": " Max length: 50;"
+    },
+    "timeZone": {
+      "$ref": "#/components/schemas/TimeZoneReference"
+    },
+    "offset": {
+      "type": "number",
+      "description": "The hours offset from UTC (+/-)",
+      "format": "double",
+      "nullable": true
+    },
+    "defaultFlag": {
+      "type": "boolean",
+      "description": "Identifies the default system time zone setup",
+      "nullable": true
+    },
+    "daylightSavingsFlag": {
+      "type": "boolean",
+      "description": "Determined based on system library value for specified timeZone.\n            Not able to be used in query params at this time",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

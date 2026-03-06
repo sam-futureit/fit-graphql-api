@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "properties": {
+    "file": {
+      "type": "string",
+      "format": "binary"
+    },
+    "recordId": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "recordType": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "privateFlag": {
+      "type": "boolean"
+    },
+    "readOnlyFlay": {
+      "type": "boolean"
+    },
+    "isAvatar": {
+      "type": "boolean"
+    }
+  }
+}

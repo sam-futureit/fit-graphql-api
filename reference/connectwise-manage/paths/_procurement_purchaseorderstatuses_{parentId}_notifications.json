@@ -1,0 +1,166 @@
+{
+  "get": {
+    "tags": [
+      "PurchaseOrderStatusNotifications"
+    ],
+    "summary": "Get List of PurchaseOrderStatusNotification",
+    "operationId": "getProcurementPurchaseorderstatusesByParentIdNotifications",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "purchaseorderstatusId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "conditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "childConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "customFieldConditions",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "orderBy",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "fields",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "page",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageSize",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "pageId",
+        "in": "query",
+        "description": "",
+        "schema": {
+          "type": "integer",
+          "format": "int32",
+          "nullable": true
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "responses": {
+      "200": {
+        "description": "List of PurchaseOrderStatusNotification",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/PurchaseOrderStatusNotification"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "post": {
+    "tags": [
+      "PurchaseOrderStatusNotifications"
+    ],
+    "summary": "Post PurchaseOrderStatusNotification",
+    "operationId": "postProcurementPurchaseorderstatusesByParentIdNotifications",
+    "parameters": [
+      {
+        "name": "parentId",
+        "in": "path",
+        "description": "purchaseorderstatusId",
+        "required": true,
+        "schema": {
+          "type": "integer",
+          "format": "int32"
+        }
+      },
+      {
+        "name": "clientId",
+        "in": "header",
+        "description": "",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    ],
+    "requestBody": {
+      "description": "purchaseOrderStatusNotification",
+      "content": {
+        "application/json": {
+          "schema": {
+            "$ref": "#/components/schemas/PurchaseOrderStatusNotification"
+          }
+        }
+      },
+      "required": true
+    },
+    "responses": {
+      "201": {
+        "description": "PurchaseOrderStatusNotification",
+        "content": {
+          "application/vnd.connectwise.com+json; version=2025.8": {
+            "schema": {
+              "$ref": "#/components/schemas/PurchaseOrderStatusNotification"
+            }
+          }
+        }
+      }
+    }
+  }
+}

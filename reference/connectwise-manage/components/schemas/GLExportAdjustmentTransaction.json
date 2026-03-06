@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "documentType": {
+      "type": "string"
+    },
+    "documentDate": {
+      "type": "string"
+    },
+    "glTypeID": {
+      "type": "string"
+    },
+    "accountNumber": {
+      "type": "string"
+    },
+    "memo": {
+      "type": "string"
+    },
+    "glClass": {
+      "type": "string"
+    },
+    "adjustmentDescription": {
+      "type": "string"
+    },
+    "adjustmentDetail": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/GLExportAdjustmentTransactionDetail"
+      }
+    }
+  }
+}

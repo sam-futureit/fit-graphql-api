@@ -1,0 +1,29 @@
+{
+  "required": [
+    "customNote",
+    "status"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "customNote": {
+      "type": "string",
+      "description": " Max length: 1500;"
+    },
+    "status": {
+      "$ref": "#/components/schemas/CompanyStatusReference"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

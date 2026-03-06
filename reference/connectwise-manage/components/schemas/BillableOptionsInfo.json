@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "optionId": {
+      "type": "string"
+    },
+    "billableFlag": {
+      "type": "boolean"
+    },
+    "invoiceFlag": {
+      "type": "boolean"
+    },
+    "timeFlag": {
+      "type": "boolean"
+    },
+    "expenseFlag": {
+      "type": "boolean"
+    },
+    "productFlag": {
+      "type": "boolean"
+    },
+    "defaultFlag": {
+      "type": "boolean"
+    },
+    "includeNoDefaultFlag": {
+      "type": "boolean"
+    },
+    "name": {
+      "type": "string"
+    },
+    "enumId": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "required": [
+    "displayClosedTicketsOption",
+    "timeMaterialsTicketTemplate",
+    "fixedFeeTicketTemplate"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "serviceTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceSubTypeFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceSubTypeItemFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "statusFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "siteNameFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "enteredDateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "lastUpdateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "requiredDateFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "contactFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "assignedResourcesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "slaInfoFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "serviceBoardFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "budgetHoursFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "actualHoursFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "approvalStatusFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "openTasksFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "closedTasksFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "enableChatAssistFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "displayClosedTicketsOption": {
+      "enum": [
+        "DoNotDisplay",
+        "Closed30Days",
+        "Closed60Days",
+        "Closed90Days",
+        "Closed120Days",
+        "AllClosed"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "timeMaterialsTicketTemplate": {
+      "$ref": "#/components/schemas/ServiceSignoffReference"
+    },
+    "fixedFeeTicketTemplate": {
+      "$ref": "#/components/schemas/ServiceSignoffReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

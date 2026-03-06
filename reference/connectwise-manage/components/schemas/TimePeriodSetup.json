@@ -1,0 +1,92 @@
+{
+  "required": [
+    "periodApplyTo",
+    "year",
+    "numberFuturePeriods",
+    "type",
+    "firstPeriodEndDate",
+    "daysPastEndDate"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "periodApplyTo": {
+      "enum": [
+        "Both",
+        "Expense",
+        "Time"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "year": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "numberFuturePeriods": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "type": {
+      "enum": [
+        "Weekly",
+        "BiWeekly",
+        "SemiMonthly",
+        "Monthly"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "description": {
+      "type": "string",
+      "description": " Max length: 100;"
+    },
+    "firstPeriodEndDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "monthlyPeriodEnds": {
+      "type": "integer",
+      "description": "Only needed when type is monthly",
+      "format": "int32",
+      "nullable": true
+    },
+    "semiMonthlyFirstPeriod": {
+      "type": "integer",
+      "description": "Only needed when type is semi-monthly",
+      "format": "int32",
+      "nullable": true
+    },
+    "semiMonthlySecondPeriod": {
+      "type": "integer",
+      "description": "Only needed when type is semi-monthly",
+      "format": "int32",
+      "nullable": true
+    },
+    "semiMonthlyLastDayFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "lastDayFlag": {
+      "type": "boolean",
+      "description": "Only needed when type is monthly",
+      "nullable": true
+    },
+    "daysPastEndDate": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

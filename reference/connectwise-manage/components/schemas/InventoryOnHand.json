@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "catalogItem": {
+      "$ref": "#/components/schemas/CatalogItemReference"
+    },
+    "warehouse": {
+      "$ref": "#/components/schemas/WarehouseReference"
+    },
+    "warehouseBin": {
+      "$ref": "#/components/schemas/WarehouseBinReference"
+    },
+    "onHand": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "serialNumbers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/OnHandSerialNumberReference"
+      }
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

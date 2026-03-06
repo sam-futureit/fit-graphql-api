@@ -1,0 +1,43 @@
+{
+  "required": [
+    "location",
+    "currency",
+    "url",
+    "storeIdentifier"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "currency": {
+      "$ref": "#/components/schemas/CurrencyReference"
+    },
+    "url": {
+      "type": "string",
+      "description": " Max length: 400;"
+    },
+    "storeIdentifier": {
+      "type": "string",
+      "description": " Max length: 500;"
+    },
+    "encryptionKey": {
+      "type": "string",
+      "description": " Max length: 500;"
+    },
+    "initializationVector": {
+      "type": "string",
+      "description": " Max length: 500;"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

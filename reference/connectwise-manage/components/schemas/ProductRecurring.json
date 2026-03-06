@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "properties": {
+    "recurringRevenue": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "recurringCost": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "startDate": {
+      "type": "string"
+    },
+    "endDate": {
+      "type": "string",
+      "description": "The Recurring End Date is calculated based on the\n            start date, number of cycles, and cycle type."
+    },
+    "billCycleId": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "billCycle": {
+      "$ref": "#/components/schemas/BillingCycleReference"
+    },
+    "cycles": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "cycleType": {
+      "enum": [
+        "ContractYear",
+        "CalendarYear"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "agreementType": {
+      "$ref": "#/components/schemas/AgreementTypeReference"
+    }
+  }
+}

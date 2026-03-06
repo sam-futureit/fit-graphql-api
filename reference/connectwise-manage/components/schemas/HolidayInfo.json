@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "name": {
+      "type": "string"
+    },
+    "allDayFlag": {
+      "type": "boolean",
+      "description": "Can be set to false to set a holiday for specific hours (Defaults to True).",
+      "nullable": true
+    },
+    "date": {
+      "type": "string"
+    },
+    "timeStart": {
+      "type": "string"
+    },
+    "timeEnd": {
+      "type": "string"
+    },
+    "holidayList": {
+      "$ref": "#/components/schemas/HolidayListReference"
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

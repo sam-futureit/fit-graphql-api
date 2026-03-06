@@ -1,0 +1,131 @@
+{
+  "required": [
+    "member"
+  ],
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "format": "int32"
+    },
+    "member": {
+      "$ref": "#/components/schemas/MemberReference"
+    },
+    "commissionPercent": {
+      "type": "number",
+      "format": "double",
+      "nullable": true
+    },
+    "dateStart": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "dateEnd": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "location": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "department": {
+      "$ref": "#/components/schemas/SystemDepartmentReference"
+    },
+    "company": {
+      "$ref": "#/components/schemas/CompanyReference"
+    },
+    "site": {
+      "$ref": "#/components/schemas/SiteReference"
+    },
+    "agreement": {
+      "$ref": "#/components/schemas/AgreementReference"
+    },
+    "project": {
+      "$ref": "#/components/schemas/ProjectReference"
+    },
+    "serviceBoard": {
+      "$ref": "#/components/schemas/BoardReference"
+    },
+    "ticket": {
+      "$ref": "#/components/schemas/TicketReference"
+    },
+    "territory": {
+      "$ref": "#/components/schemas/SystemLocationReference"
+    },
+    "billingMethod": {
+      "enum": [
+        "Agreement",
+        "CreditMemo",
+        "DownPayment",
+        "Miscellaneous",
+        "Progress",
+        "Standard"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "serviceType": {
+      "$ref": "#/components/schemas/ServiceTypeReference"
+    },
+    "projectBoard": {
+      "$ref": "#/components/schemas/ProjectBoardReference"
+    },
+    "projectType": {
+      "$ref": "#/components/schemas/ProjectTypeReference"
+    },
+    "agreementType": {
+      "$ref": "#/components/schemas/AgreementTypeReference"
+    },
+    "numberOfMonths": {
+      "type": "integer",
+      "format": "int32",
+      "nullable": true
+    },
+    "productCategory": {
+      "$ref": "#/components/schemas/ProductCategoryReference"
+    },
+    "productSubCategory": {
+      "$ref": "#/components/schemas/ProductSubCategoryReference"
+    },
+    "item": {
+      "$ref": "#/components/schemas/IvItemReference"
+    },
+    "commissionBasis": {
+      "enum": [
+        "GrossProfit",
+        "SalesAmount"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "invoiceOption": {
+      "enum": [
+        "AllInvoices",
+        "PaidInvoices"
+      ],
+      "type": "string",
+      "nullable": true
+    },
+    "servicesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "agreementsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "productsFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "myOpportunitiesFlag": {
+      "type": "boolean",
+      "nullable": true
+    },
+    "_info": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}
