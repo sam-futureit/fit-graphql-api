@@ -56,19 +56,45 @@ export async function exchangeAuthCode(
   code: string,
   connectWiseCompanyId: string,
 ): Promise<TokenExchangeResult> {
-  const mappings = await resolveTenantMappings(connectWiseCompanyId);
+  const isAdmin = connectWiseCompanyId.toUpperCase() === 'ADMIN';
 
-  if (!mappings.clientPortal) {
-    throw new Error(
-      `No client portal app registration for company: ${connectWiseCompanyId}`,
-    );
+  // Resolve credentials: admin uses MSP Entra app, clients use per-tenant CIPP app
+  let clientId: string;
+  let tenantId: string;
+  let certificateThumbprint: string;
+  let cippDomain = '';
+  let huntressOrgId = '';
+
+  if (isAdmin) {
+    clientId = config.mspEntra.clientId;
+    tenantId = config.mspEntra.tenantId;
+    certificateThumbprint = config.mspEntra.certThumbprint;
+
+    if (!clientId || clientId === 'CLIENT_ID_HERE') {
+      throw new Error('Admin login is not configured');
+    }
+    if (!certificateThumbprint) {
+      throw new Error('MSP_CERT_THUMBPRINT is not configured');
+    }
+  } else {
+    const mappings = await resolveTenantMappings(connectWiseCompanyId);
+
+    if (!mappings.clientPortal) {
+      throw new Error(
+        `No client portal app registration for company: ${connectWiseCompanyId}`,
+      );
+    }
+
+    clientId = mappings.clientPortal.clientId;
+    tenantId = mappings.clientPortal.tenantId;
+    certificateThumbprint = mappings.clientPortal.certificateThumbprint;
+    cippDomain = mappings.cippDefaultDomainName;
+    huntressOrgId = mappings.huntressOrganizationId;
   }
-
-  const { clientId, tenantId, certificateThumbprint } = mappings.clientPortal;
 
   if (!certificateThumbprint) {
     throw new Error(
-      `No certificate thumbprint for company: ${connectWiseCompanyId}`,
+      `No certificate thumbprint for ${isAdmin ? 'admin' : `company: ${connectWiseCompanyId}`}`,
     );
   }
 
@@ -153,26 +179,39 @@ export async function exchangeAuthCode(
         `is a guest (home tenant: ${idpTenantGuid}, resource tenant: ${expectedTenantGuid}).`,
       );
       throw new Error(
-        'Access denied: guest accounts are not permitted on the client portal',
+        'Access denied: guest accounts are not permitted',
       );
+    }
+  }
+
+  // Admin flow: strictly reject anyone not from the MSP tenant
+  if (isAdmin) {
+    const mspTenantGuid = await resolveTenantGuid(config.mspTenantId);
+    if (userTid !== mspTenantGuid) {
+      console.warn(
+        `[token-exchange] BLOCKED ADMIN: user ${idTokenPayload.preferred_username} ` +
+        `tid=${userTid} is not from MSP tenant ${mspTenantGuid}`,
+      );
+      throw new Error('Access denied: admin access is restricted to MSP staff');
     }
   }
 
   console.log(
     `[token-exchange] MS validation OK: ${idTokenPayload.name ?? idTokenPayload.preferred_username} ` +
-    `(tenant: ${userTid}, idp: ${identityProvider ?? 'same'})`,
+    `(tenant: ${userTid}, idp: ${identityProvider ?? 'same'}, admin: ${isAdmin})`,
   );
 
-  // Determine if this is an MSP staff member or a client user
-  const isMspStaff = userTid === config.mspTenantId;
+  // Determine scopes: admin gets MSP scopes, client users get client scopes,
+  // MSP staff logging into a client tenant also get MSP scopes
+  const isMspStaff = isAdmin || userTid === (await resolveTenantGuid(config.mspTenantId));
   const scopes = isMspStaff ? [...DEFAULT_MSP_SCOPES] : [...DEFAULT_CLIENT_SCOPES];
 
   // Build tenant grant with non-sensitive mapping data embedded in the JWT
   const tenantGrant: TenantGrant = {
     companyId: connectWiseCompanyId,
     microsoftTenantId: expectedTenantGuid,
-    cippDomain: mappings.cippDefaultDomainName,
-    huntressOrgId: mappings.huntressOrganizationId,
+    cippDomain,
+    huntressOrgId,
   };
 
   const displayName = idTokenPayload.name ?? idTokenPayload.preferred_username ?? '';

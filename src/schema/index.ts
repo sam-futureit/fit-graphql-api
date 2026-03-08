@@ -209,6 +209,31 @@ builder.queryType({
         connectWiseCompanyId: t.arg.string({ required: true }),
       },
       resolve: async (_root, args) => {
+        const redirectUri = encodeURIComponent(config.clientPortalRedirectUri);
+
+        // Admin login uses the MSP's own Entra app registration
+        if (args.connectWiseCompanyId.toUpperCase() === 'ADMIN') {
+          const { clientId, tenantId } = config.mspEntra;
+          if (!clientId || clientId === 'CLIENT_ID_HERE') {
+            throw new GraphQLError('Admin login is not configured');
+          }
+
+          const loginUrl =
+            `https://login.microsoftonline.com/${tenantId}/oauth2/v2.0/authorize` +
+            `?client_id=${clientId}` +
+            `&response_type=code` +
+            `&redirect_uri=${redirectUri}` +
+            `&scope=openid%20profile%20email` +
+            `&state=ADMIN`;
+
+          return {
+            loginUrl,
+            companyName: 'ADMIN',
+            cippDomain: '',
+            hasPortalRegistration: true,
+          };
+        }
+
         const mappings = await resolveTenantMappings(args.connectWiseCompanyId);
 
         if (!mappings.clientPortal) {
@@ -216,8 +241,6 @@ builder.queryType({
             `No client portal app registration found for company: ${args.connectWiseCompanyId}`,
           );
         }
-
-        const redirectUri = encodeURIComponent(config.clientPortalRedirectUri);
 
         const loginUrl =
           `https://login.microsoftonline.com/${mappings.clientPortal.tenantId}/oauth2/v2.0/authorize` +

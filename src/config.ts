@@ -61,11 +61,12 @@ function loadServiceAccounts(): Map<string, ServiceAccountConfig> {
 export const config = {
   mspTenantId: optional('MSP_TENANT_ID', 'MSP_TENANT_ID_HERE'),
 
-  // MSP's own Entra app registration - used only for authenticating MSP staff
-  // (no permissions to modify MSP tenant or client tenants)
+  // MSP's own Entra app registration - used for authenticating MSP staff
+  // and the admin portal login flow
   mspEntra: {
-    clientId: optional('ENTRA_CLIENT_ID', 'CLIENT_ID_HERE'),
+    clientId: optional('MSP_CLIENT_ID', 'CLIENT_ID_HERE'),
     tenantId: optional('MSP_TENANT_ID', 'MSP_TENANT_ID_HERE'),
+    certThumbprint: optional('MSP_CERT_THUMBPRINT', ''),
   },
 
   // ConnectWise Manage - shared MSP-level credentials
