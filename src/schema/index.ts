@@ -15,11 +15,18 @@ import {
   getContacts,
   type ConnectWiseContact as CWContact,
 } from '../services/contacts.js';
+import {
+  getStandards,
+  getDeviceCompliance,
+  type CippStandard as CippStandardShape,
+  type CippDeviceCompliance as CippDeviceComplianceShape,
+} from '../services/cipp.js';
 import type { AssetWarning as AssetWarningShape } from '../services/asset-warnings.js';
 import { Scopes } from '../auth/token.js';
 
 // Register report types & resolvers (modular schema extension)
 import './reports.js';
+import './templates.js';
 
 // -- ConnectWise Ticket type --
 
@@ -202,6 +209,39 @@ Asset.implement({
   }),
 });
 
+// -- CIPP Standard type --
+
+const CippStandard = builder.objectRef<CippStandardShape>('CippStandard');
+
+CippStandard.implement({
+  fields: (t) => ({
+    displayName: t.exposeString('displayName'),
+    standardName: t.exposeString('standardName'),
+    appliedBy: t.exposeString('appliedBy'),
+    settingsJson: t.string({
+      resolve: (p) => JSON.stringify(p.settings ?? {}),
+    }),
+  }),
+});
+
+// -- CIPP Device Compliance type --
+
+const CippDeviceComplianceEntry = builder.objectRef<CippDeviceComplianceShape>('CippDeviceCompliance');
+
+CippDeviceComplianceEntry.implement({
+  fields: (t) => ({
+    deviceId: t.exposeString('deviceId'),
+    deviceName: t.exposeString('deviceName'),
+    userPrincipalName: t.exposeString('userPrincipalName'),
+    complianceState: t.exposeString('complianceState'),
+    operatingSystem: t.exposeString('operatingSystem'),
+    osVersion: t.exposeString('osVersion'),
+    lastSyncDateTime: t.exposeString('lastSyncDateTime'),
+    manufacturer: t.exposeString('manufacturer'),
+    model: t.exposeString('model'),
+  }),
+});
+
 // -- Queries --
 
 builder.queryType({
@@ -336,6 +376,42 @@ builder.queryType({
         // Admin users or missing data in token: resolve from source
         const mappings = await resolveTenantMappings(args.connectWiseCompanyId);
         return getUnifiedAssets(mappings.cippDefaultDomainName, args.connectWiseCompanyId);
+      },
+    }),
+
+    standards: t.field({
+      type: [CippStandard],
+      authScopes: { hasScope: Scopes.ASSETS_READ },
+      args: {
+        connectWiseCompanyId: t.arg.string({ required: true }),
+      },
+      resolve: async (_root, args, context) => {
+        const grant = requireTenantAccess(context, args.connectWiseCompanyId);
+
+        if (grant?.cippDomain) {
+          return getStandards(grant.cippDomain);
+        }
+
+        const mappings = await resolveTenantMappings(args.connectWiseCompanyId);
+        return getStandards(mappings.cippDefaultDomainName);
+      },
+    }),
+
+    deviceCompliance: t.field({
+      type: [CippDeviceComplianceEntry],
+      authScopes: { hasScope: Scopes.ASSETS_READ },
+      args: {
+        connectWiseCompanyId: t.arg.string({ required: true }),
+      },
+      resolve: async (_root, args, context) => {
+        const grant = requireTenantAccess(context, args.connectWiseCompanyId);
+
+        if (grant?.cippDomain) {
+          return getDeviceCompliance(grant.cippDomain);
+        }
+
+        const mappings = await resolveTenantMappings(args.connectWiseCompanyId);
+        return getDeviceCompliance(mappings.cippDefaultDomainName);
       },
     }),
   }),

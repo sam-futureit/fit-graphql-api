@@ -138,6 +138,116 @@ export async function getManagedDevices(
   return devices;
 }
 
+// ---------------------------------------------------------------------------
+// Standards compliance
+// ---------------------------------------------------------------------------
+
+// 15 minutes for standards data (changes infrequently, but we want reasonably fresh data)
+const STANDARDS_CACHE_TTL = 15 * 60 * 1000;
+
+/**
+ * A single CIPP standard applied to a tenant.
+ * The shape is derived from CIPP's /api/ListStandards response.
+ */
+export interface CippStandard {
+  displayName: string;
+  standardName: string;
+  appliedBy: string;
+  settings: Record<string, unknown>;
+}
+
+/**
+ * A device compliance entry from CIPP's /api/ListAllTenantDeviceCompliance.
+ */
+export interface CippDeviceCompliance {
+  deviceName: string;
+  userPrincipalName: string;
+  complianceState: string;
+  operatingSystem: string;
+  osVersion: string;
+  lastSyncDateTime: string;
+  deviceId: string;
+  manufacturer: string;
+  model: string;
+}
+
+/**
+ * Fetch configured CIPP standards for a tenant.
+ * Returns the list of standards applied to this tenant,
+ * each with its settings/policy checks.
+ */
+export async function getStandards(
+  cippDefaultDomainName: string,
+): Promise<CippStandard[]> {
+  const cacheKey = `cipp-standards:${cippDefaultDomainName}`;
+  const cached = await tenantCache.get<CippStandard[]>(cacheKey);
+  if (cached) return cached;
+
+  const standards = await cippLimiter.execute(async () => {
+    const token = await getCippAccessToken();
+
+    const url = new URL('/api/ListStandards', config.cipp.apiUrl);
+    url.searchParams.set('TenantFilter', cippDefaultDomainName);
+
+    const response = await fetch(url, {
+      headers: { Authorization: `Bearer ${token}` },
+    });
+
+    if (!response.ok) {
+      throw new Error(`CIPP standards API error: ${response.status} ${response.statusText}`);
+    }
+
+    const data = await response.json();
+    const results: CippStandard[] = Array.isArray(data)
+      ? data
+      : (data?.value ?? data?.Results ?? []);
+
+    console.log(`[cipp] Fetched ${results.length} standards for ${cippDefaultDomainName}`);
+    return results;
+  });
+
+  await tenantCache.set(cacheKey, standards, STANDARDS_CACHE_TTL);
+  return standards;
+}
+
+/**
+ * Fetch detailed device compliance data for a tenant via CIPP.
+ * This gives richer compliance detail than the basic managedDevices endpoint.
+ */
+export async function getDeviceCompliance(
+  cippDefaultDomainName: string,
+): Promise<CippDeviceCompliance[]> {
+  const cacheKey = `cipp-device-compliance:${cippDefaultDomainName}`;
+  const cached = await tenantCache.get<CippDeviceCompliance[]>(cacheKey);
+  if (cached) return cached;
+
+  const devices = await cippLimiter.execute(async () => {
+    const token = await getCippAccessToken();
+
+    const url = new URL('/api/ListAllTenantDeviceCompliance', config.cipp.apiUrl);
+    url.searchParams.set('TenantFilter', cippDefaultDomainName);
+
+    const response = await fetch(url, {
+      headers: { Authorization: `Bearer ${token}` },
+    });
+
+    if (!response.ok) {
+      throw new Error(`CIPP device compliance API error: ${response.status} ${response.statusText}`);
+    }
+
+    const data = await response.json();
+    const results: CippDeviceCompliance[] = Array.isArray(data)
+      ? data
+      : (data?.value ?? data?.Results ?? []);
+
+    console.log(`[cipp] Fetched ${results.length} device compliance entries for ${cippDefaultDomainName}`);
+    return results;
+  });
+
+  await tenantCache.set(cacheKey, devices, DEVICES_CACHE_TTL);
+  return devices;
+}
+
 export async function getClientAppRegistration(
   cippDefaultDomainName: string,
 ): Promise<CippAppRegistration | null> {
