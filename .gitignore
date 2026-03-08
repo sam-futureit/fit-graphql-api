@@ -4,3 +4,4 @@ local.settings.json
 .env
 .env.*
 !.env.example
+.dev-jwk.json

@@ -13,7 +13,7 @@ interface ConnectWiseCompany {
   }>;
 }
 
-function authHeader(): string {
+export function authHeader(): string {
   const credentials = `${config.connectWise.companyId}+${config.connectWise.publicKey}:${config.connectWise.privateKey}`;
   return `Basic ${Buffer.from(credentials).toString('base64')}`;
 }

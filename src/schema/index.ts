@@ -4,29 +4,118 @@ import { config } from '../config.js';
 import { resolveTenantMappings, requireTenantAccess } from '../context.js';
 import { exchangeAuthCode, authenticateWithCertificate } from '../services/token-exchange.js';
 import { getUnifiedAssets, type UnifiedAsset } from '../services/assets.js';
+import {
+  getTickets,
+  getTicketById,
+  getTicketNotes,
+  type ConnectWiseTicket as CWTicket,
+  type ConnectWiseTicketNote as CWTicketNote,
+} from '../services/tickets.js';
+import {
+  getContacts,
+  type ConnectWiseContact as CWContact,
+} from '../services/contacts.js';
 import type { AssetWarning as AssetWarningShape } from '../services/asset-warnings.js';
 import { Scopes } from '../auth/token.js';
 
 // -- ConnectWise Ticket type --
 
-const ConnectWiseTicket = builder.objectRef<{
-  id: number;
-  summary: string;
-  status: string;
-  internalNotes: string | null;
-}>('ConnectWiseTicket');
+const ConnectWiseTicket = builder.objectRef<CWTicket>('ConnectWiseTicket');
 
 ConnectWiseTicket.implement({
   fields: (t) => ({
     id: t.exposeInt('id'),
     summary: t.exposeString('summary'),
-    status: t.exposeString('status'),
-    internalNotes: t.string({
-      nullable: true,
-      authScopes: { hasScope: Scopes.ADMIN },
-      unauthorizedResolver: () => null,
-      resolve: (parent) => parent.internalNotes,
+    board: t.string({ resolve: (p) => p.board?.name ?? '' }),
+    status: t.string({ resolve: (p) => p.status?.name ?? '' }),
+    priority: t.string({ resolve: (p) => p.priority?.name ?? '' }),
+    severity: t.string({ nullable: true, resolve: (p) => p.severity ?? null }),
+    impact: t.string({ nullable: true, resolve: (p) => p.impact ?? null }),
+    contactName: t.string({ resolve: (p) => p.contactName || p.contact?.name || '' }),
+    contactEmail: t.string({ resolve: (p) => p.contactEmailAddress || '' }),
+    siteName: t.string({ resolve: (p) => p.site?.name ?? '' }),
+    typeName: t.string({ resolve: (p) => p.type?.name ?? '' }),
+    subTypeName: t.string({ resolve: (p) => p.subType?.name ?? '' }),
+    owner: t.string({ resolve: (p) => p.owner?.name ?? '' }),
+    resources: t.string({ resolve: (p) => p.resources ?? '' }),
+    closedFlag: t.boolean({ resolve: (p) => p.closedFlag ?? false }),
+    closedDate: t.string({ nullable: true, resolve: (p) => p.closedDate ?? null }),
+    requiredDate: t.string({ nullable: true, resolve: (p) => p.requiredDate ?? null }),
+    dateEntered: t.string({
+      resolve: (p) => p._info?.dateEntered ?? '',
     }),
+    lastUpdated: t.string({
+      resolve: (p) => p._info?.lastUpdated ?? '',
+    }),
+    actualHours: t.float({ nullable: true, resolve: (p) => p.actualHours ?? null }),
+  }),
+});
+
+// -- Ticket Note type --
+
+const TicketNote = builder.objectRef<CWTicketNote>('TicketNote');
+
+TicketNote.implement({
+  fields: (t) => ({
+    id: t.exposeInt('id'),
+    text: t.string({ resolve: (p) => p.text ?? '' }),
+    createdBy: t.string({ resolve: (p) => p.createdBy ?? '' }),
+    dateCreated: t.string({ resolve: (p) => p.dateCreated ?? '' }),
+    isDescription: t.boolean({ resolve: (p) => p.detailDescriptionFlag ?? false }),
+    isResolution: t.boolean({ resolve: (p) => p.resolutionFlag ?? false }),
+  }),
+});
+
+// -- Contact type --
+
+interface ResolvedContact {
+  id: number;
+  firstName: string;
+  lastName: string;
+  fullName: string;
+  title: string;
+  email: string;
+  phone: string;
+  siteName: string;
+  department: string;
+  types: string[];
+}
+
+function resolveContact(c: CWContact): ResolvedContact {
+  const comms = c.communicationItems ?? [];
+  const email = comms.find((ci) => ci.communicationType === 'Email')?.value ?? '';
+  const phone =
+    comms.find((ci) => ci.communicationType === 'Phone' && ci.defaultFlag)?.value ??
+    comms.find((ci) => ci.communicationType === 'Phone')?.value ??
+    '';
+  return {
+    id: c.id,
+    firstName: c.firstName ?? '',
+    lastName: c.lastName ?? '',
+    fullName: [c.firstName, c.lastName].filter(Boolean).join(' '),
+    title: c.title ?? '',
+    email,
+    phone,
+    siteName: c.site?.name ?? '',
+    department: c.department?.name ?? '',
+    types: c.types?.map((t) => t.name) ?? [],
+  };
+}
+
+const Contact = builder.objectRef<ResolvedContact>('Contact');
+
+Contact.implement({
+  fields: (t) => ({
+    id: t.exposeInt('id'),
+    firstName: t.exposeString('firstName'),
+    lastName: t.exposeString('lastName'),
+    fullName: t.exposeString('fullName'),
+    title: t.exposeString('title'),
+    email: t.exposeString('email'),
+    phone: t.exposeString('phone'),
+    siteName: t.exposeString('siteName'),
+    department: t.exposeString('department'),
+    types: t.exposeStringList('types'),
   }),
 });
 
@@ -150,16 +239,56 @@ builder.queryType({
     tickets: t.field({
       type: [ConnectWiseTicket],
       authScopes: { hasScope: Scopes.TICKETS_READ },
-      resolve: (_root, _args, context) => {
-        // TODO: Replace with real ConnectWise data source
-        return [
-          {
-            id: 1001,
-            summary: `Mock ticket for ${context.currentUser.name ?? context.currentUser.sub}`,
-            status: 'Open',
-            internalNotes: 'Internal: escalation pending',
-          },
-        ];
+      args: {
+        connectWiseCompanyId: t.arg.string({ required: true }),
+        includeClosed: t.arg.boolean({ required: false }),
+      },
+      resolve: async (_root, args, context) => {
+        requireTenantAccess(context, args.connectWiseCompanyId);
+        return getTickets(args.connectWiseCompanyId, {
+          closedFlag: args.includeClosed ?? false,
+        });
+      },
+    }),
+
+    ticket: t.field({
+      type: ConnectWiseTicket,
+      nullable: true,
+      authScopes: { hasScope: Scopes.TICKETS_READ },
+      args: {
+        ticketId: t.arg.int({ required: true }),
+        connectWiseCompanyId: t.arg.string({ required: true }),
+      },
+      resolve: async (_root, args, context) => {
+        requireTenantAccess(context, args.connectWiseCompanyId);
+        return getTicketById(args.ticketId);
+      },
+    }),
+
+    ticketNotes: t.field({
+      type: [TicketNote],
+      authScopes: { hasScope: Scopes.TICKETS_READ },
+      args: {
+        ticketId: t.arg.int({ required: true }),
+        connectWiseCompanyId: t.arg.string({ required: true }),
+      },
+      resolve: async (_root, args, context) => {
+        requireTenantAccess(context, args.connectWiseCompanyId);
+        const isAdmin = context.scopes.includes(Scopes.ADMIN);
+        return getTicketNotes(args.ticketId, { includeInternal: isAdmin });
+      },
+    }),
+
+    contacts: t.field({
+      type: [Contact],
+      authScopes: { hasScope: Scopes.USERS_READ },
+      args: {
+        connectWiseCompanyId: t.arg.string({ required: true }),
+      },
+      resolve: async (_root, args, context) => {
+        requireTenantAccess(context, args.connectWiseCompanyId);
+        const raw = await getContacts(args.connectWiseCompanyId);
+        return raw.map(resolveContact);
       },
     }),
 

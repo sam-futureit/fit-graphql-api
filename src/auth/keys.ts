@@ -1,3 +1,5 @@
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import {
   generateKeyPair,
   importJWK,
@@ -11,11 +13,13 @@ let _publicKey: KeyLike;
 let _publicJwk: JWK;
 let _initialized = false;
 
+const DEV_KEY_FILE = resolve(process.cwd(), '.dev-jwk.json');
+
 /**
  * Initialize JWT signing keys. Must be called once at startup.
  *
  * - Production: set JWT_SIGNING_KEY env var (base64-encoded RSA JWK, private key).
- * - Dev: auto-generates an ephemeral keypair (tokens won't survive restarts).
+ * - Dev: generates an RSA keypair and persists it to .dev-jwk.json so tokens survive restarts.
  */
 export async function initSigningKeys(): Promise<void> {
   if (_initialized) return;
@@ -23,24 +27,31 @@ export async function initSigningKeys(): Promise<void> {
   const envKey = process.env.JWT_SIGNING_KEY;
   if (envKey) {
     const jwk = JSON.parse(Buffer.from(envKey, 'base64').toString()) as JWK;
-    _privateKey = (await importJWK(jwk, 'RS256')) as KeyLike;
-
-    // Extract public components from the private JWK
-    const { d, p, q, dp, dq, qi, ...publicComponents } = jwk;
-    _publicKey = (await importJWK(publicComponents, 'RS256')) as KeyLike;
-    _publicJwk = publicComponents;
+    await loadFromJwk(jwk);
     console.log('[auth] Loaded JWT signing key from environment');
   } else {
-    console.warn(
-      '[auth] No JWT_SIGNING_KEY configured — generating ephemeral keypair (dev only)',
-    );
-    const pair = await generateKeyPair('RS256');
-    _privateKey = pair.privateKey;
-    _publicKey = pair.publicKey;
-    _publicJwk = await exportJWK(pair.publicKey);
+    // Dev mode: persist key to disk so tokens survive restarts
+    let jwk: JWK;
+    if (existsSync(DEV_KEY_FILE)) {
+      jwk = JSON.parse(readFileSync(DEV_KEY_FILE, 'utf-8')) as JWK;
+      console.log('[auth] Loaded dev JWT signing key from .dev-jwk.json');
+    } else {
+      const pair = await generateKeyPair('RS256');
+      jwk = await exportJWK(pair.privateKey);
+      writeFileSync(DEV_KEY_FILE, JSON.stringify(jwk, null, 2), 'utf-8');
+      console.log('[auth] Generated dev JWT signing key → .dev-jwk.json');
+    }
+    await loadFromJwk(jwk);
   }
 
   _initialized = true;
+}
+
+async function loadFromJwk(jwk: JWK): Promise<void> {
+  _privateKey = (await importJWK(jwk, 'RS256')) as KeyLike;
+  const { d, p, q, dp, dq, qi, ...publicComponents } = jwk;
+  _publicKey = (await importJWK(publicComponents, 'RS256')) as KeyLike;
+  _publicJwk = publicComponents;
 }
 
 function assertInitialized() {

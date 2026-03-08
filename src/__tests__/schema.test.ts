@@ -13,10 +13,16 @@ vi.mock('../config.js', () => ({
 
 vi.mock('../services/connectwise.js', () => ({
   getCippDefaultDomainName: vi.fn(),
+  getCompanyByIdentifier: vi.fn(),
+  authHeader: vi.fn(() => 'Basic mock'),
 }));
 
 vi.mock('../services/cipp.js', () => ({
   getClientAppRegistration: vi.fn(),
+}));
+
+vi.mock('../services/tickets.js', () => ({
+  getTickets: vi.fn(),
 }));
 
 const { testCache } = vi.hoisted(() => {
@@ -45,6 +51,7 @@ vi.mock('../cache.js', () => ({
 import { schema } from '../schema/index.js';
 import { getCippDefaultDomainName } from '../services/connectwise.js';
 import { getClientAppRegistration } from '../services/cipp.js';
+import { getTickets } from '../services/tickets.js';
 import type { AppContext } from '../context.js';
 
 function makeContext(overrides: Partial<AppContext> = {}): AppContext {
@@ -164,14 +171,33 @@ describe('GraphQL Schema', () => {
   });
 
   describe('tickets', () => {
-    it('returns tickets for admin user with internalNotes', async () => {
+    const mockTicket = {
+      id: 1001,
+      summary: 'Printer not working',
+      board: { name: 'Service Board' },
+      status: { name: 'New' },
+      priority: { name: 'Priority 3' },
+      severity: 'Medium' as const,
+      contact: { name: 'Jane Doe' },
+      contactName: 'Jane Doe',
+      contactEmailAddress: 'jane@acme.com',
+      site: { name: 'Main Office' },
+      type: { name: 'Issue' },
+      owner: { identifier: 'tech1', name: 'Tech One' },
+      closedFlag: false,
+    };
+
+    it('returns tickets for admin user', async () => {
+      vi.mocked(getTickets).mockResolvedValueOnce([mockTicket]);
+
       const result = await executeQuery(
         `query {
-          tickets {
+          tickets(connectWiseCompanyId: "test-cw") {
             id
             summary
             status
-            internalNotes
+            priority
+            contactName
           }
         }`,
         makeContext({ scopes: [Scopes.ADMIN] }),
@@ -181,46 +207,27 @@ describe('GraphQL Schema', () => {
       const tickets = result.data?.tickets as Array<Record<string, unknown>>;
       expect(tickets).toHaveLength(1);
       expect(tickets[0].id).toBe(1001);
-      expect(tickets[0].internalNotes).toBe('Internal: escalation pending');
-    });
-
-    it('returns null for internalNotes when user only has tickets:read', async () => {
-      const result = await executeQuery(
-        `query {
-          tickets {
-            id
-            summary
-            internalNotes
-          }
-        }`,
-        makeContext({ scopes: [Scopes.TICKETS_READ] }),
-      );
-
-      expect(result.errors).toBeUndefined();
-      const tickets = result.data?.tickets as Array<Record<string, unknown>>;
-      expect(tickets[0].internalNotes).toBeNull();
+      expect(tickets[0].status).toBe('New');
+      expect(tickets[0].priority).toBe('Priority 3');
     });
 
     it('denies access when user lacks tickets:read scope', async () => {
       const result = await executeQuery(
-        `query { tickets { id } }`,
+        `query { tickets(connectWiseCompanyId: "test-cw") { id } }`,
         makeContext({ scopes: [Scopes.ASSETS_READ] }),
       );
 
       expect(result.errors).toBeDefined();
     });
 
-    it('includes user name in ticket summary', async () => {
+    it('denies access to unauthorized tenant', async () => {
       const result = await executeQuery(
-        `query { tickets { summary } }`,
-        makeContext({
-          currentUser: { sub: 'sam', name: 'Sam Staff' },
-          scopes: [Scopes.TICKETS_READ],
-        }),
+        `query { tickets(connectWiseCompanyId: "other-co") { id } }`,
+        makeContext({ scopes: [Scopes.TICKETS_READ] }),
       );
 
-      const tickets = result.data?.tickets as Array<Record<string, string>>;
-      expect(tickets[0].summary).toContain('Sam Staff');
+      expect(result.errors).toBeDefined();
+      expect(result.errors![0].message).toContain('Access denied');
     });
   });
 
@@ -260,7 +267,10 @@ describe('GraphQL Schema', () => {
       expect(fieldNames).toContain('id');
       expect(fieldNames).toContain('summary');
       expect(fieldNames).toContain('status');
-      expect(fieldNames).toContain('internalNotes');
+      expect(fieldNames).toContain('board');
+      expect(fieldNames).toContain('priority');
+      expect(fieldNames).toContain('contactName');
+      expect(fieldNames).toContain('owner');
     });
 
     it('exposes authenticateWithCertificate mutation', async () => {
