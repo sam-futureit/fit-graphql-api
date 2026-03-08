@@ -18,6 +18,9 @@ import {
 import type { AssetWarning as AssetWarningShape } from '../services/asset-warnings.js';
 import { Scopes } from '../auth/token.js';
 
+// Register report types & resolvers (modular schema extension)
+import './reports.js';
+
 // -- ConnectWise Ticket type --
 
 const ConnectWiseTicket = builder.objectRef<CWTicket>('ConnectWiseTicket');

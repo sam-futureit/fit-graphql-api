@@ -106,4 +106,29 @@ export const config = {
 
   // Service accounts for certificate-based automation auth
   serviceAccounts: loadServiceAccounts(),
+
+  // GitHub - reports repository for human-in-the-loop review
+  github: {
+    token: optional('GITHUB_TOKEN', ''),
+    owner: optional('GITHUB_REPO_OWNER', ''),
+    repo: optional('GITHUB_REPORTS_REPO', 'fit-reports'),
+    baseBranch: optional('GITHUB_BASE_BRANCH', 'main'),
+  },
+
+  // OpenRouter - LLM analysis for report generation
+  openRouter: {
+    apiKey: optional('OPENROUTER_API_KEY', ''),
+    model: optional('OPENROUTER_MODEL', 'anthropic/claude-sonnet-4'),
+    maxTokens: parseInt(optional('OPENROUTER_MAX_TOKENS', '4096'), 10),
+    temperature: parseFloat(optional('OPENROUTER_TEMPERATURE', '0.3')),
+  },
+
+  // S3-compatible storage (Backblaze B2 / any S3 provider) for PDF reports
+  s3: {
+    endpoint: optional('S3_ENDPOINT', ''),
+    region: optional('S3_REGION', 'us-west-004'),
+    bucket: optional('S3_BUCKET', 'fit-reports'),
+    accessKeyId: optional('S3_ACCESS_KEY_ID', ''),
+    secretAccessKey: optional('S3_SECRET_ACCESS_KEY', ''),
+  },
 } as const;

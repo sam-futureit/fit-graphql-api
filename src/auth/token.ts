@@ -35,6 +35,9 @@ export const Scopes = {
   TICKETS_WRITE: 'tickets:write',
   USERS_READ: 'users:read',
   FINANCIALS_READ: 'financials:read',
+  REPORTS_READ: 'reports:read',
+  REPORTS_WRITE: 'reports:write',
+  REPORTS_PUBLISH: 'reports:publish',
   ADMIN: 'admin:*',
 } as const;
 
@@ -46,6 +49,7 @@ export const DEFAULT_CLIENT_SCOPES: Scope[] = [
   Scopes.TICKETS_READ,
   Scopes.TICKETS_WRITE,
   Scopes.USERS_READ,
+  Scopes.REPORTS_READ,
 ];
 
 /** Default scopes for MSP staff authenticating via Microsoft SSO. */

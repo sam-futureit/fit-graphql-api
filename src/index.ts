@@ -1,5 +1,6 @@
 import { app, type HttpRequest, type HttpResponseInit, type InvocationContext } from '@azure/functions';
 import { createYoga } from 'graphql-yoga';
+import { GraphQLError } from 'graphql';
 import { useResponseCache } from '@envelop/response-cache';
 import { schema } from './schema/index.js';
 import { createContext, type AppContext } from './context.js';
@@ -10,6 +11,15 @@ const keysReady = initSigningKeys();
 
 const yoga = createYoga<{ req: HttpRequest }>({
   schema,
+  maskedErrors: {
+    maskError(error, message, isDev) {
+      // Let GraphQLError instances pass through with their original message
+      // (these are intentional user-facing errors thrown by resolvers).
+      // Only mask truly unexpected runtime errors.
+      if (error instanceof GraphQLError) return error;
+      return new GraphQLError(isDev ? (error as Error).message : message);
+    },
+  },
   context: async ({ req }) => {
     await keysReady; // Ensure keys are loaded on first request
     return createContext(req as unknown as Request);
