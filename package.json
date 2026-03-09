@@ -11,7 +11,7 @@
     "start": "func start",
     "dev": "npm-run-all --parallel dev:*",
     "dev:tsc": "tsc --watch --preserveWatchOutput",
-    "dev:func": "func start --verbose",
+    "dev:func": "func start --verbose --host 0.0.0.0 --port 7071",
     "prestart": "npm run build",
     "test": "vitest run",
     "test:watch": "vitest"

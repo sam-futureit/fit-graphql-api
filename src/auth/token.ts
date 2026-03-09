@@ -113,6 +113,24 @@ export async function verifyToken(token: string): Promise<FitTokenClaims> {
   return payload as FitTokenClaims;
 }
 
+/**
+ * Verify a token's signature and claims but allow it to be expired.
+ * Used for token refresh — we accept tokens that expired within the grace window.
+ */
+export async function verifyTokenAllowExpired(
+  token: string,
+  maxAgeSeconds: number = 7 * 86400, // 7 days
+): Promise<FitTokenClaims> {
+  const { payload } = await jwtVerify(token, getVerifyKey(), {
+    issuer: ISSUER,
+    audience: AUDIENCE,
+    algorithms: ['RS256'],
+    // Allow expired tokens by setting a generous clockTolerance
+    clockTolerance: maxAgeSeconds,
+  });
+  return payload as FitTokenClaims;
+}
+
 export { ISSUER, AUDIENCE };
 
 // ---------------------------------------------------------------------------

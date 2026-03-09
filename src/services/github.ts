@@ -404,7 +404,8 @@ function parsePR(pr: {
   merged_by?: GHUserPayload;
 }): ReportPR {
   // Parse title: [Report] CompanyId — report-type — 2026-02
-  const titleMatch = pr.title.match(/\[Report\]\s*(.+?)\s*—\s*(.+?)\s*—\s*(.+)/);
+  // Supports both em dash (—) and spaced hyphen ( - ) separators
+  const titleMatch = pr.title.match(/\[Report\]\s*(.+?)\s+[-—]\s+(.+?)\s+[-—]\s+(.+)/);
   return {
     number: pr.number,
     title: pr.title,
@@ -412,7 +413,7 @@ function parsePR(pr: {
     headBranch: pr.head?.ref ?? '',
     createdAt: pr.created_at,
     updatedAt: pr.updated_at,
-    companyId: titleMatch?.[1] ?? '',
+    companyId: titleMatch?.[1]?.toLowerCase() ?? '',
     reportType: titleMatch?.[2] ?? '',
     period: titleMatch?.[3]?.trim() ?? '',
     labels: pr.labels.map((l) => l.name),

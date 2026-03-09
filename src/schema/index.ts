@@ -3,6 +3,7 @@ import { builder } from '../builder.js';
 import { config } from '../config.js';
 import { resolveTenantMappings, requireTenantAccess } from '../context.js';
 import { exchangeAuthCode, authenticateWithCertificate } from '../services/token-exchange.js';
+import { verifyTokenAllowExpired, issueToken } from '../auth/token.js';
 import { getUnifiedAssets, type UnifiedAsset } from '../services/assets.js';
 import {
   getTickets,
@@ -17,9 +18,9 @@ import {
 } from '../services/contacts.js';
 import {
   getStandards,
-  getDeviceCompliance,
+  getManagedDevices,
   type CippStandard as CippStandardShape,
-  type CippDeviceCompliance as CippDeviceComplianceShape,
+  type CippManagedDevice,
 } from '../services/cipp.js';
 import type { AssetWarning as AssetWarningShape } from '../services/asset-warnings.js';
 import { Scopes } from '../auth/token.js';
@@ -226,11 +227,11 @@ CippStandard.implement({
 
 // -- CIPP Device Compliance type --
 
-const CippDeviceComplianceEntry = builder.objectRef<CippDeviceComplianceShape>('CippDeviceCompliance');
+const CippDeviceComplianceEntry = builder.objectRef<CippManagedDevice>('CippDeviceCompliance');
 
 CippDeviceComplianceEntry.implement({
   fields: (t) => ({
-    deviceId: t.exposeString('deviceId'),
+    deviceId: t.string({ resolve: (d) => d.id }),
     deviceName: t.exposeString('deviceName'),
     userPrincipalName: t.exposeString('userPrincipalName'),
     complianceState: t.exposeString('complianceState'),
@@ -407,11 +408,11 @@ builder.queryType({
         const grant = requireTenantAccess(context, args.connectWiseCompanyId);
 
         if (grant?.cippDomain) {
-          return getDeviceCompliance(grant.cippDomain);
+          return getManagedDevices(grant.cippDomain);
         }
 
         const mappings = await resolveTenantMappings(args.connectWiseCompanyId);
-        return getDeviceCompliance(mappings.cippDefaultDomainName);
+        return getManagedDevices(mappings.cippDefaultDomainName);
       },
     }),
   }),
@@ -432,6 +433,37 @@ builder.mutationType({
           return await exchangeAuthCode(args.code, args.connectWiseCompanyId);
         } catch (err) {
           const message = err instanceof Error ? err.message : 'Token exchange failed';
+          throw new GraphQLError(message);
+        }
+      },
+    }),
+
+    refreshToken: t.field({
+      type: AuthResult,
+      args: {
+        token: t.arg.string({ required: true }),
+      },
+      resolve: async (_root, args) => {
+        try {
+          const claims = await verifyTokenAllowExpired(args.token);
+
+          const result = await issueToken({
+            sub: claims.sub!,
+            name: claims.name,
+            email: claims.email,
+            authMethod: claims.authMethod,
+            scopes: claims.scopes,
+            tenants: claims.tenants,
+            expiresIn: claims.authMethod === 'certificate' ? '24h' : '1h',
+          });
+
+          return {
+            accessToken: result.token,
+            expiresIn: result.expiresIn,
+            displayName: claims.name ?? claims.email ?? claims.sub ?? '',
+          };
+        } catch (err) {
+          const message = err instanceof Error ? err.message : 'Token refresh failed';
           throw new GraphQLError(message);
         }
       },
